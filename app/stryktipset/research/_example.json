@@ -1,0 +1,802 @@
+{
+  "product": "Stryktipset",
+  "drawNumber": 4984,
+  "updatedAt": "2026-12-19T09:00:00+01:00",
+  "overview": {
+    "summary": "Fyra Premier League-matcher, sex Championship och tre League One. Spelstopp 15:59, Liverpool–Tottenham spelas först 18:30 så där finns ingen laguppställning vid spelstopp.",
+    "points": [
+      "Manchester City är dagens tryggaste spik: folket ger dem 74 % men oddsen motsvarar ca 80 %.",
+      "Bournemouth och Middlesbrough är rimliga spikar men något överspelade. Middlesbrough saknar Will Lankshear.",
+      "Mest överspelade: Wigan (56 % mot ca 42 %), Southampton (74 % mot 60 %), Liverpool (62 % mot 49 %), Leeds (63 % mot 52 %) och Derby (52 % mot 41 %).",
+      "Bästa skrällkandidater: Peterborough, Tottenham, Fulham, Lincoln och Notts County, samt kryss i Middlesbrough."
+    ]
+  },
+  "skrall": [
+    "Peterborough borta mot Wigan: bara 16 % av folket mot ca 32 % i oddsen. Wigan saknar Weir och Costelloe.",
+    "Tottenham borta mot Liverpool: 14 % mot ca 27 %. Van Dijk och Gravenberch är osäkra och Liverpool har bara vunnit tre av åtta hemma.",
+    "Kryss i Middlesbrough och Southampton: båda hemmalagen backas av 74–75 % trots viktiga frånvarande.",
+    "Lincoln i Derby och Notts County i Leyton Orient: båda underspelade jämfört med oddsen.",
+    "Norwich hemma mot Wolves: 22 % mot ca 31 %. Norwich gör mål i nästan varje hemmamatch."
+  ],
+  "caveats": [
+    "Streck och odds rör sig fram till spelstopp 15:59. Kontrollera den officiella kupongen.",
+    "Källorna spretar på flera punkter (McBurnies skada, Ekdals status, Wolves form, längden på Wigans obesegrade svit). Förhandsartiklar från spelsajter är tolkade som åsikter, inte fakta."
+  ],
+  "sources": [
+    "Premier League och EFL:s klubbsidor",
+    "BBC Sport",
+    "Klubbarnas presskonferenser",
+    "epto.se (streck)",
+    "Svenska Spel/Kambi (odds)"
+  ],
+  "matches": [
+    {
+      "no": 1,
+      "match": "Liverpool - Tottenham",
+      "league": "Premier League",
+      "kickoff": "2026-12-19T18:30:00+01:00",
+      "tip": {
+        "sign": "1",
+        "why": "Hemmaseger är mest sannolikt, men Liverpool kan sakna van Dijk och Gravenberch. Halvgardera med en 2:a: Tottenham är kraftigt underspelade."
+      },
+      "summary": "Liverpool är favoriter men har tappat tempo och kan sakna van Dijk och Gravenberch. Tottenham har förlorat 0–2 i Hull men har fått några extra vilodagar.",
+      "form": {
+        "home": {
+          "name": "Liverpool",
+          "position": "4:a",
+          "points": "26",
+          "record": "7V 5O 3F",
+          "text": "Endast tre vinster på åtta hemmamatcher i ligan (10–7 i mål). Senast 0–0 hemma mot Leeds och 0–3 mot Chelsea. Spelade ligacup i veckan (4–2 mot Bournemouth) med sju ändringar."
+        },
+        "away": {
+          "name": "Tottenham",
+          "position": "12:a",
+          "points": "20",
+          "record": "5V 5O 5F",
+          "text": "Förlorade 0–2 i Hull efter fyra matcher utan förlust (1–1 mot både Fulham och Arsenal). Sju insläppta mål på sju bortamatcher."
+        }
+      },
+      "injuries": {
+        "home": [
+          "Virgil van Dijk (knä): Iraola säger att det blir svårt men inte omöjligt",
+          "Ryan Gravenberch (häl): tränar inte",
+          "Hugo Ekitike och Conor Bradley rapporteras ute",
+          "Mac Allister och Barcola är tillbaka efter avstängning"
+        ],
+        "away": [
+          "Xavi Simons, Wilson Odobert, Savio och Mykhailo Mudryk rapporteras skadade",
+          "Tosin Adarabioyo och Luca Williams-Barnett saknas",
+          "Van Hecke och Tonali är tillgängliga"
+        ]
+      },
+      "news": [
+        "Roberto De Zerbi tyckte att Spurs förtjänade mer än 0–2 i Hull men fick kritik för sena byten.",
+        "Alexander Isak och andra startspelare är tillbaka efter vilan i ligacupen."
+      ],
+      "h2h": "Liverpool har inte förlorat något av de senaste fem mötena (4 segrar, 1 kryss).",
+      "market": {
+        "odds": [
+          1.81,
+          4.2,
+          4.3
+        ],
+        "implied": [
+          49,
+          25,
+          27
+        ],
+        "streck": [
+          62,
+          24,
+          14
+        ],
+        "note": "Största värdet i Premier League-matcherna ligger på Tottenham-segern."
+      },
+      "upset": "Tottenham vinner: 14 % streck mot ca 27 % i oddsen."
+    },
+    {
+      "no": 2,
+      "match": "Manchester City - Hull",
+      "league": "Premier League",
+      "kickoff": "2026-12-19T16:00:00+01:00",
+      "tip": {
+        "sign": "1",
+        "why": "Spik. Folket underspelar City och Hull saknar sin bäste målskytt."
+      },
+      "summary": "City har spelat fyra kryss på fem ligamatcher men Hull saknar sin bäste målskytt och har bara förlorat borta.",
+      "form": {
+        "home": {
+          "name": "Manchester City",
+          "position": "2:a",
+          "points": "28",
+          "record": "Fem vinster på åtta hemma",
+          "text": "Fyra kryss på de senaste fem ligamatcherna (3–3 mot Chelsea, 1–1 mot Brentford). 5–0 mot Bradford i ligacupen i veckan där Haaland vilade."
+        },
+        "away": {
+          "name": "Hull",
+          "position": "6:a",
+          "points": "ca 24",
+          "record": "13 av 15 möjliga poäng nyligen",
+          "text": "Har vunnit 2–0 mot både Tottenham och Manchester United. Färre insläppta än City (14 mot 20) men alla tre förlusterna har kommit borta."
+        }
+      },
+      "injuries": {
+        "home": [
+          "Mateo Kovacic är den enda frånvarande enligt Maresca"
+        ],
+        "away": [
+          "Oli McBurnie (lårmuskel): tre till fyra veckor enligt Jakirovic",
+          "Matt Targett, Tim Iroegbunam, Eliot Matazo, Elliot Stroud och Hidemasa Morita saknas",
+          "Mohamed Belloumi är tillbaka i truppen"
+        ]
+      },
+      "news": [
+        "Maresca varnar för att Hull är farliga: det de gör gör de väldigt bra.",
+        "Jakirovic vill se ett modigt lag."
+      ],
+      "h2h": "Senaste tävlingsmötet var i april 2017 (City vann 3–1). City har inte förlorat något av de senaste fem mötena.",
+      "market": {
+        "odds": [
+          1.24,
+          7.5,
+          12.5
+        ],
+        "implied": [
+          80,
+          13,
+          7
+        ],
+        "streck": [
+          74,
+          17,
+          9
+        ],
+        "note": "Hulls låga block är ett kryssrisk men utan McBurnie försvinner mycket av omställningshotet."
+      }
+    },
+    {
+      "no": 3,
+      "match": "Leeds - Fulham",
+      "league": "Premier League",
+      "kickoff": "2026-12-19T16:00:00+01:00",
+      "tip": {
+        "sign": "1",
+        "why": "Leeds är starka hemma men överspelade. Halvgardera med en X om du kan: Fulham är svåra att slå borta."
+      },
+      "summary": "Leeds i form och obesegrade hemma. Fulham nära nedflyttning men har bara förlorat två av åtta borta.",
+      "form": {
+        "home": {
+          "name": "Leeds",
+          "position": "7:a",
+          "points": "24",
+          "record": "4V 3O hemma, 12–4 i mål",
+          "text": "13 poäng på sex ligamatcher (4–1 borta mot Chelsea, 3–0 mot Coventry, 0–0 på Anfield). Bara 12 insläppta mål, lika få som serieledarna."
+        },
+        "away": {
+          "name": "Fulham",
+          "position": "16:a",
+          "points": "13",
+          "record": "Två vinster på 15",
+          "text": "Vinstlösa på sju ligamatcher efter 0–2 hemma mot Brentford. Oavgjort borta mot både City och Tottenham."
+        }
+      },
+      "injuries": {
+        "home": [
+          "Mateo Joseph, Brenden Aaronson och Noah Okafor saknas",
+          "Calvert-Lewin, Gudmundsson och Justin är sena beslut",
+          "Daniel James är tillbaka i full träning"
+        ],
+        "away": [
+          "Lecomte, Oscar Bobb, Sessegnon och Joshua King saknas",
+          "Emile Smith Rowe och Hugo Larsson är tillbaka i träning",
+          "Calvin Bassey är tillbaka efter avstängning"
+        ]
+      },
+      "news": [
+        "Arbeloa lyfte fram Leeds långa inkast, som gett tre ligamål.",
+        "Fulham har inte vunnit på 11 Premier League-matcher efter insläppt första mål."
+      ],
+      "h2h": "Leeds vann senaste mötet 1–0 hemma i januari 2026, men Fulham vann de andra fyra av de senaste fem.",
+      "market": {
+        "odds": [
+          1.87,
+          3.7,
+          4.6
+        ],
+        "implied": [
+          52,
+          26,
+          21
+        ],
+        "streck": [
+          63,
+          25,
+          12
+        ],
+        "note": "Leeds är överspelade. X2 är det kontrarianska alternativet."
+      }
+    },
+    {
+      "no": 4,
+      "match": "Bournemouth - Coventry",
+      "league": "Premier League",
+      "kickoff": "2026-12-19T16:00:00+01:00",
+      "tip": {
+        "sign": "1",
+        "why": "Spik. Coventrys bortastatistik är mycket svag."
+      },
+      "summary": "Bournemouth är inne i en svacka men möter ett Coventry som tappat 0–6 hemma och bara gjort fyra mål på bortaplan.",
+      "form": {
+        "home": {
+          "name": "Bournemouth",
+          "position": "11:a",
+          "points": "22",
+          "record": "Vinstlösa på fem",
+          "text": "Senaste ligasegern var 2–1 mot Fulham den 29 november. Förlorade 2–4 på Anfield i ligacupen. Bara nio mål på åtta hemmamatcher."
+        },
+        "away": {
+          "name": "Coventry",
+          "position": "15:e",
+          "points": "15",
+          "record": "Bortastatistik: 1V 6F",
+          "text": "Förlorade 0–6 hemma mot Aston Villa, klubbens största hemmaförlust i ligahistorien. Enda laget i Premier League utan kryss. Fyra gjorda och 16 insläppta mål borta."
+        }
+      },
+      "injuries": {
+        "home": [
+          "Juanlu Sanchez, Alex Toth och Julian Araujo saknas",
+          "Veljko Milosavljevic är tveksam",
+          "Alex Scott, Truffert och Petrovic är tillbaka efter vila"
+        ],
+        "away": [
+          "Taiwo Awoniyi (ankelsena): borta till ca februari",
+          "Haji Wright och Josh Eccles saknas",
+          "Amenda och Yirenkyi är tillbaka"
+        ]
+      },
+      "news": [
+        "Marco Rose är ny huvudtränare i Bournemouth.",
+        "Lampard väntas gå tillbaka till backfyra i Coventry."
+      ],
+      "h2h": "Bournemouth leder de senaste fem mötena med 3 vinster, 1 kryss och 1 förlust.",
+      "market": {
+        "odds": [
+          1.4,
+          5.2,
+          8.5
+        ],
+        "implied": [
+          69,
+          19,
+          12
+        ],
+        "streck": [
+          77,
+          14,
+          9
+        ],
+        "note": "Lätt överspelad men motiverad spik."
+      }
+    },
+    {
+      "no": 5,
+      "match": "Burnley - Stoke",
+      "league": "Championship",
+      "kickoff": "2026-12-19T16:00:00+01:00",
+      "tip": {
+        "sign": "1",
+        "why": "Mycket jämn match där Burnley är svag favorit i oddsen. Helgardera om möjligt, annars 1X."
+      },
+      "summary": "Nedflyttningshotade Burnley är oddsfavoriter mot trean Stoke, medan folket föredrar Stoke.",
+      "form": {
+        "home": {
+          "name": "Burnley",
+          "position": "23:a",
+          "points": "16",
+          "record": "2V 10O 9F",
+          "text": "Båda segrarna har kommit borta. Vinstlösa på tio hemmamatcher i ligan, sju av dem oavgjorda. Förlorade 0–3 i Sheffield United och Celestini är ifrågasatt."
+        },
+        "away": {
+          "name": "Stoke",
+          "position": "3:a",
+          "points": "41",
+          "record": "5V 4F borta",
+          "text": "Förlorade de två senaste bortamatcherna utan att göra mål (0–2 mot både Lincoln och West Ham). Bara sju insläppta på 11 hemmamatcher."
+        }
+      },
+      "injuries": {
+        "home": [
+          "Hannibal Mejbri (till januari), Jacob Bruun Larsen, Mike Tresor, Kyle Walker och Andreas Hountondji saknas",
+          "Hjalmar Ekdal: motstridiga uppgifter",
+          "Dastan Satpayev är tillgänglig"
+        ],
+        "away": [
+          "David Ozoh (knä): tre till fyra månader"
+        ]
+      },
+      "news": [
+        "Mark Robins var Championships månadens tränare i november."
+      ],
+      "h2h": "Burnley har inte förlorat något av de senaste fyra ligamötena (2 segrar, 2 kryss).",
+      "market": {
+        "odds": [
+          2.63,
+          3.45,
+          2.8
+        ],
+        "implied": [
+          37,
+          28,
+          35
+        ],
+        "streck": [
+          32,
+          28,
+          40
+        ],
+        "note": "Ovanlig prissättning: nedflyttningshotat hemmalag är favorit."
+      }
+    },
+    {
+      "no": 6,
+      "match": "Derby - Lincoln",
+      "league": "Championship",
+      "kickoff": "2026-12-19T16:00:00+01:00",
+      "tip": {
+        "sign": "1",
+        "why": "Derby är favorit men överspelade. Halvgardera med en 2:a, Lincoln är underspelade."
+      },
+      "summary": "Nedflyttningsmatch: Derby ligger två poäng efter Lincoln. Derby är obesegrade på fyra, men har bara vunnit två av tio hemma.",
+      "form": {
+        "home": {
+          "name": "Derby",
+          "position": "21:a",
+          "record": "Fyra matcher utan förlust",
+          "text": "Vann 3–0 mot Bristol City och 1–0 i Blackburn, vilket lugnat läget för Eustace. Båda lagen har släppt in 36 mål."
+        },
+        "away": {
+          "name": "Lincoln",
+          "position": "Strax ovanför Derby",
+          "record": "En poäng på sex bortamatcher",
+          "text": "Ny tränare Alan Sheehan: fyra poäng på hemmamatcherna mot Stoke (2–0) och Norwich (2–2)."
+        }
+      },
+      "injuries": {
+        "home": [
+          "Matt Clarke och Oscar Fraulo är sena beslut",
+          "David Ozoh, Charlie Taylor och Derry Murkin saknas"
+        ],
+        "away": [
+          "Kaptenen Tendayi Darikwa och Conor McGrandles saknas"
+        ]
+      },
+      "news": [],
+      "h2h": "Lincoln vann 2–1 på Pride Park i ligacupens första omgång i augusti 2026.",
+      "market": {
+        "odds": [
+          2.35,
+          3.45,
+          3.15
+        ],
+        "implied": [
+          41,
+          28,
+          31
+        ],
+        "streck": [
+          52,
+          26,
+          22
+        ],
+        "note": "Derby överspelade, Lincoln underspelade."
+      }
+    },
+    {
+      "no": 7,
+      "match": "Middlesbrough - Portsmouth",
+      "league": "Championship",
+      "kickoff": "2026-12-19T16:00:00+01:00",
+      "tip": {
+        "sign": "1",
+        "why": "Spik, med förbehållet att Lankshear saknas. Vill du vara säker: halvgardera med en X."
+      },
+      "summary": "Serieledande Boro saknar toppskytten Will Lankshear mot en tät Portsmouth-defensiv.",
+      "form": {
+        "home": {
+          "name": "Middlesbrough",
+          "position": "1:a",
+          "points": "42",
+          "record": "7V 3O hemma, 22 mål",
+          "text": "Obesegrade hemma. Vann 2–0 mot West Ham och 3–1 mot Preston. Hade en fri vecka."
+        },
+        "away": {
+          "name": "Portsmouth",
+          "position": "14:e",
+          "record": "Tre förluster på fem",
+          "text": "Förlorade 0–1 hemma mot Birmingham på självmål. Svårslagna borta: åtta gjorda och sju insläppta på tio matcher, fyra kryss och fyra hållna nollor."
+        }
+      },
+      "injuries": {
+        "home": [
+          "Will Lankshear (lårmuskel): ligans bäste målskytt, tillbaka tidigast kring årsskiftet (fyra till fem matcher)",
+          "Alfie Jones, Connor Barron, Rokas Pukstas och Myles Peart-Harris saknas",
+          "Riley McGree är tillbaka i truppen"
+        ],
+        "away": [
+          "Upp till 12 spelare rapporteras saknas, bland annat målvakten Daniel Bielica",
+          "Madiodio Dia är tillbaka efter avstängning"
+        ]
+      },
+      "news": [
+        "Kim Hellberg ger starten betyget 10 av 10."
+      ],
+      "h2h": "Portsmouth har inte förlorat något av de fyra senaste mötena (3 segrar, 1 kryss). Boros senaste ligaförlust hemma kom mot Pompey i april.",
+      "market": {
+        "odds": [
+          1.44,
+          4.8,
+          7.5
+        ],
+        "implied": [
+          67,
+          20,
+          13
+        ],
+        "streck": [
+          75,
+          16,
+          9
+        ],
+        "note": "Överspelade hemmafavoriter utan sin toppskytt är en klassisk skrällrisk."
+      },
+      "upset": "Kryss i Middlesbrough utan Lankshear."
+    },
+    {
+      "no": 8,
+      "match": "Norwich - Wolverhampton",
+      "league": "Championship",
+      "kickoff": "2026-12-19T16:00:00+01:00",
+      "tip": {
+        "sign": "2",
+        "why": "Wolves är favoriter. Halvgardera med en 1:a om du kan: Norwich gör mål och spelar sällan oavgjort hemma."
+      },
+      "summary": "Wolves är tvåa och obesegrade på tolv. Norwich gör mål men håller sällan nollan, och tränaren är sjukskriven.",
+      "form": {
+        "home": {
+          "name": "Norwich",
+          "position": "12:a",
+          "points": "29",
+          "record": "Tio matcher utan förlust, fem kryss i rad",
+          "text": "41 gjorda mål, näst flest i serien, men ingen hemmanolla sedan mars. Bara två av tio hemmamatcher har slutat oavgjort. Philippe Clement är sjukskriven och Ryan Garry leder laget."
+        },
+        "away": {
+          "name": "Wolverhampton",
+          "position": "2:a",
+          "points": "42",
+          "record": "8V 4O senaste 12",
+          "text": "Under César Peixoto. 5V 3O 2F borta men bara 14 mål på tio bortamatcher."
+        }
+      },
+      "injuries": {
+        "home": [
+          "Oscar Schwartau, Ruairi McConville, Anis Ben Slimane, Mohamed Toure och Pelle Mattsson saknas"
+        ],
+        "away": [
+          "Yerson Mosquera och Jean-Ricner Bellegarde är tillgängliga",
+          "Raul Jimenez och Ghislain Konan rapporteras saknas"
+        ]
+      },
+      "news": [],
+      "h2h": "Wolves har inte förlorat något av de senaste sex ligamötena.",
+      "market": {
+        "odds": [
+          3.15,
+          3.7,
+          2.25
+        ],
+        "implied": [
+          31,
+          26,
+          43
+        ],
+        "streck": [
+          22,
+          29,
+          49
+        ],
+        "note": "Folket överspelar både Wolves och kryss, Norwich-seger underspelad."
+      }
+    },
+    {
+      "no": 9,
+      "match": "Southampton - Blackburn",
+      "league": "Championship",
+      "kickoff": "2026-12-19T16:00:00+01:00",
+      "tip": {
+        "sign": "1",
+        "why": "Halvgardera med en X: Blackburn spelar ofta oavgjort borta och Southampton är kraftigt överspelade."
+      },
+      "summary": "En av dagens mest överspelade matcher: 74 % på hemmaseger mot ca 60 % i oddsen.",
+      "form": {
+        "home": {
+          "name": "Southampton",
+          "position": "7:a",
+          "points": "32",
+          "record": "26 av 30 hemmapoäng",
+          "text": "Obesegrade hemma (25 mål) men bara tio poäng på elva bortamatcher. Vinstlösa på tre efter 1–4 i Cardiff. Fyra poängs avdrag ingår i tabellen."
+        },
+        "away": {
+          "name": "Blackburn",
+          "position": "15:e",
+          "points": "29",
+          "record": "Två vinster på tio borta",
+          "text": "Förlorade 0–1 hemma mot Derby. 18 insläppta mål borta men fyra kryss."
+        }
+      },
+      "injuries": {
+        "home": [
+          "Flynn Downes (stressfraktur): borta ett par månader",
+          "Caspar Jander är avstängd efter rött i Cardiff"
+        ],
+        "away": [
+          "Sam Morsy är avstängd",
+          "Mathias Jorgensen saknas",
+          "Adam Forshaw och Ryan Alebiosu är tveksamma",
+          "Oladapo Afolayan är tillbaka"
+        ]
+      },
+      "news": [],
+      "h2h": "Southampton vann båda tidigare hemmamötena utan insläppt mål, bland annat 3–0 i april 2026.",
+      "market": {
+        "odds": [
+          1.6,
+          4.4,
+          5.6
+        ],
+        "implied": [
+          60,
+          23,
+          17
+        ],
+        "streck": [
+          74,
+          16,
+          10
+        ],
+        "note": "Kraftigt överspelat hemmalag."
+      },
+      "upset": "Kryss eller bortaseger i Southampton."
+    },
+    {
+      "no": 10,
+      "match": "Wrexham - QPR",
+      "league": "Championship",
+      "kickoff": "2026-12-19T16:00:00+01:00",
+      "tip": {
+        "sign": "1",
+        "why": "Jämn match utan tydligt värde. Helgardera om möjligt, annars 1X."
+      },
+      "summary": "Stark hemmatabell för Wrexham mot ett QPR med trasigt försvar.",
+      "form": {
+        "home": {
+          "name": "Wrexham",
+          "position": "13:e",
+          "points": "29",
+          "record": "7V 8O 6F",
+          "text": "Fyra vinster på de senaste fem hemma och 0,9 insläppta per match. Förlorade 0–1 i Bolton, första förlusten sedan oktober."
+        },
+        "away": {
+          "name": "QPR",
+          "position": "9:a",
+          "points": "32",
+          "record": "Ett poäng på åtta bortamatcher",
+          "text": "30 gjorda mål, två tredjedelar hemma. 3–2 mot Watford bröt en svit utan seger."
+        }
+      },
+      "injuries": {
+        "home": [
+          "Josh Windass och Callum O'Hare saknas",
+          "Nathan Broadhead och Issa Kabore är tillbaka",
+          "Ollie Rathbone och Zak Vyner nära comeback"
+        ],
+        "away": [
+          "Jake Clarke-Salter, Dennis Cirkin, Jimmy Dunne och Amadou Mbengue saknas",
+          "Kwame Poku saknas"
+        ]
+      },
+      "news": [],
+      "h2h": "Wrexham vann 3–2 på Loftus Road i januari 2026. QPR leder historiskt 10–6 på 20 möten.",
+      "market": {
+        "odds": [
+          2.38,
+          3.35,
+          3.2
+        ],
+        "implied": [
+          41,
+          29,
+          31
+        ],
+        "streck": [
+          46,
+          29,
+          25
+        ],
+        "note": "Streck och odds ligger nära varandra."
+      }
+    },
+    {
+      "no": 11,
+      "match": "Leyton Orient - Notts County",
+      "league": "League One",
+      "kickoff": "2026-12-19T16:00:00+01:00",
+      "tip": {
+        "sign": "1",
+        "why": "Orient är svag favorit men Notts har underspelat värde. Helgardera om möjligt, annars 12 eller X2."
+      },
+      "summary": "Orient har vunnit fyra hemmamatcher i rad medan nyuppflyttade Notts County är obesegrade på fyra.",
+      "form": {
+        "home": {
+          "name": "Leyton Orient",
+          "position": "11:a",
+          "points": "26",
+          "record": "Fyra hemmasegrar i rad",
+          "text": "Gjort minst två mål i alla fyra. Segerrad på fyra bröts med 0–1 mot serieledande Huddersfield."
+        },
+        "away": {
+          "name": "Notts County",
+          "position": "15:e",
+          "points": "22",
+          "record": "Obesegrade på fyra",
+          "text": "Vann 4–1 i Peterborough i tisdags och har släppt in tre mål på sex matcher. Endast två bortaförluster och 13 av 16 matcher under 2,5 mål."
+        }
+      },
+      "injuries": {
+        "home": [
+          "Inga nya skador. Will Forrester och Yusuf Akhamrich kan komma tillbaka"
+        ],
+        "away": [
+          "Finneran är avstängd (femte gula kortet)",
+          "Cal Roberts (korsband): ute för säsongen",
+          "Maz Kouhyar är tveksam"
+        ]
+      },
+      "news": [],
+      "h2h": "Få möten på senare år. I League Two 2016/17 vann Notts båda.",
+      "market": {
+        "odds": [
+          2.45,
+          3.35,
+          2.8
+        ],
+        "implied": [
+          38,
+          28,
+          34
+        ],
+        "streck": [
+          48,
+          27,
+          25
+        ],
+        "note": "Notts-seger underspelad."
+      }
+    },
+    {
+      "no": 12,
+      "match": "Reading - Leicester",
+      "league": "League One",
+      "kickoff": "2026-12-19T16:00:00+01:00",
+      "tip": {
+        "sign": "1",
+        "why": "Dagens jämnaste match. Helgardera om möjligt, annars 12: Readings hemmamatcher slutar sällan oavgjort."
+      },
+      "summary": "Två offensiva lag i övre halvan. Ingen tydlig kant åt något håll.",
+      "form": {
+        "home": {
+          "name": "Reading",
+          "position": "7:a",
+          "points": "28",
+          "record": "36 mål, delat flest i serien",
+          "text": "Vann 5–2 i Burton. Hemmamålskillnad 18–10 med bara ett kryss på nio."
+        },
+        "away": {
+          "name": "Leicester",
+          "position": "6:a",
+          "points": "29",
+          "record": "En förlust på sju · en match mindre spelad",
+          "text": "Under Russell Martin. Förlust 0–3 i Cambridge, men 2–0 mot Sheffield Wednesday. Poäng i sex av nio bortamatcher."
+        }
+      },
+      "injuries": {
+        "home": [
+          "Andy Rinomhota är tillbaka",
+          "Jack Marriott (tio ligamål) och Kyreece Lisbie (fem mål, åtta assist) är nyckelspelare"
+        ],
+        "away": [
+          "Olabade Aluko är tveksam, Caleb Okoli väntas ersätta"
+        ]
+      },
+      "news": [],
+      "h2h": "Första tävlingsmötet sedan april 2014 (1–1).",
+      "market": {
+        "odds": [
+          2.43,
+          3.65,
+          2.63
+        ],
+        "implied": [
+          39,
+          26,
+          36
+        ],
+        "streck": [
+          41,
+          25,
+          34
+        ],
+        "note": "Ingen skillnad mellan streck och odds."
+      }
+    },
+    {
+      "no": 13,
+      "match": "Wigan - Peterborough",
+      "league": "League One",
+      "kickoff": "2026-12-19T16:00:00+01:00",
+      "tip": {
+        "sign": "1",
+        "why": "Dagens största skrällkandidat. Helgardera om möjligt, annars 12 (inte 1X): Peterborough är kraftigt underspelade."
+      },
+      "summary": "Formen talar för Wigan, men priset, Wigans skador och svaga hemmasiffror gör det till dagens främsta skrällplats.",
+      "form": {
+        "home": {
+          "name": "Wigan",
+          "position": "16:e",
+          "points": "22",
+          "record": "4V 2O 3F hemma",
+          "text": "Obesegrade på flera ligamatcher (källorna säger fem till sju) och vann 3–1 i Luton, men negativ hemmamålskillnad."
+        },
+        "away": {
+          "name": "Peterborough",
+          "position": "21:a",
+          "points": "15",
+          "record": "Vinstlösa på fem",
+          "text": "Förlorade 1–4 hemma mot Notts County i tisdags. Robbie Savage har vunnit två av elva ligamatcher. Två av tre segrar har kommit borta."
+        }
+      },
+      "injuries": {
+        "home": [
+          "Jensen Weir är avstängd",
+          "Dara Costelloe (ljumske) saknas",
+          "Ryan Trevitt är sent beslut",
+          "Morgan Fox, Archie Harris och Luke Harris är skadade"
+        ],
+        "away": [
+          "Sam Hughes (åtta veckor), Rio Adebisi (säsongen), Garbett, Mendonca, Johnston, O'Connor och Ormerod saknas",
+          "Ben Woods kan komma tillbaka"
+        ]
+      },
+      "news": [],
+      "h2h": "Wigan har vunnit de tre senaste hemmamötena.",
+      "market": {
+        "odds": [
+          2.25,
+          3.6,
+          2.9
+        ],
+        "implied": [
+          42,
+          26,
+          32
+        ],
+        "streck": [
+          56,
+          28,
+          16
+        ],
+        "note": "Peterborough-seger får bara 16 % av folket mot ca 32 % i oddsen."
+      },
+      "upset": "Peterborough vinner: dagens största glapp mellan folk och odds."
+    }
+  ]
+}

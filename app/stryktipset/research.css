@@ -1,0 +1,84 @@
+/* Research panel: uses the theme variables so it follows Sport and Retro. */
+.research-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 12px;margin:2px 14px 4px;padding:2px 4px;font-size:.82rem;color:var(--muted,#91a8bd)}
+.research-bar[hidden]{display:none}
+.research-link{border:0;background:transparent;color:var(--lime);font:inherit;font-weight:800;text-decoration:underline;cursor:pointer;padding:2px 0}
+html[data-theme="retro"] .research-bar{margin:2px 4px 4px;font-family:Georgia,serif;font-style:italic;color:#385978}
+html[data-theme="retro"] .research-link{color:#a7252c}
+
+.match-name.has-research{pointer-events:auto;cursor:pointer;text-decoration:underline dotted;text-underline-offset:3px}
+.match-name.has-research:hover,.match-name.has-research:focus-visible{text-decoration-style:solid;outline:none}
+.match-name.has-research:focus-visible{box-shadow:0 0 0 2px var(--lime)}
+
+.research-dialog{width:min(780px,calc(100vw - 20px));max-height:calc(100dvh - 24px);padding:0;border:1px solid var(--line,#31577b);border-radius:10px;background:var(--panel,#071d35);color:var(--ink,#eff6ff);box-shadow:0 20px 60px #0009;overflow:hidden}
+.research-dialog[open]{display:flex;flex-direction:column}
+.research-dialog::backdrop{background:#000a}
+.rd-head{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;padding:14px 16px;border-bottom:1px solid var(--line,#31577b);background:var(--panel-deep,#0b2541)}
+.rd-title{margin:0;font-size:1.15rem;line-height:1.2}
+.rd-sub{margin-top:3px;font-size:.82rem;color:var(--muted,#91a8bd)}
+.rd-tools{display:flex;gap:6px;flex:none}
+.rd-btn{min-width:38px;height:38px;border:1px solid var(--line,#31577b);border-radius:6px;background:transparent;color:inherit;font-size:1.3rem;line-height:1;cursor:pointer}
+.rd-btn:hover,.rd-btn:focus-visible{border-color:var(--lime);color:var(--lime);outline:none}
+.rd-scroll{flex:1;min-height:0;overflow:auto}
+.rd-body{position:relative;padding:12px 16px 18px;font-size:.95rem;line-height:1.5}
+.rd-sec{margin:0 0 16px}
+.rd-sec h3{margin:0 0 6px;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--lime)}
+.rd-sec p{margin:0 0 6px}
+.rd-sec ul{margin:0;padding-left:20px}
+.rd-sec li{margin:0 0 4px}
+.rd-cols{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.rd-team h4{margin:0 0 4px;font-size:1rem}
+.rd-muted{color:var(--muted,#91a8bd);font-size:.85rem}
+.rd-warn{margin:0 0 12px;padding:8px 10px;border:1px solid var(--danger,#d44);border-radius:6px;font-size:.88rem}
+.rd-tip{margin-top:6px;display:flex;gap:12px;align-items:center;margin:0 0 14px;padding:10px 12px;border:1px solid var(--lime);border-radius:8px}
+.rd-tipsign{flex:none;min-width:54px;text-align:center;padding:6px 8px;border-radius:6px;background:var(--lime);color:var(--navy,#061529);font-weight:900;font-size:1.25rem}
+html[data-theme="retro"] .rd-tipsign{color:#fff1d6}
+.rd-market{display:grid;gap:8px;margin-bottom:6px}
+.rd-mrow{display:grid;grid-template-columns:22px 1fr auto;gap:8px;align-items:center}
+.rd-sign{font-weight:900;text-align:center}
+.rd-bars{display:grid;gap:3px}
+.rd-bar{height:20px;border-radius:3px;display:flex;align-items:center;min-width:fit-content;padding:0 6px;font-size:.74rem;font-weight:700;white-space:nowrap}
+.rd-bar-odds{background:var(--line,#31577b);color:#fff}
+.rd-bar-folk{background:var(--lime);color:var(--navy,#061529)}
+html[data-theme="retro"] .rd-bar-folk{color:#fff1d6}
+.rd-gap{font-size:.72rem;font-weight:800;padding:2px 6px;border-radius:10px;border:1px solid currentColor;white-space:nowrap}
+.rd-gap-value{color:var(--lime)}
+.rd-gap-over{color:var(--muted,#91a8bd)}
+.rd-sources{margin:6px 0;font-size:.8rem;color:var(--muted,#91a8bd)}
+.rd-sources a{color:inherit}
+.rd-disclaimer{margin:12px 0 0;font-size:.78rem;color:var(--muted,#91a8bd)}
+html[data-theme="retro"] .research-dialog{font-family:Georgia,serif;border:2px solid #bd353a;border-radius:2px}
+html[data-theme="retro"] .rd-head{background:#194b80;color:#fff0d4;border-bottom:0}
+html[data-theme="retro"] .rd-sub{color:#e3d3ae}
+html[data-theme="retro"] .rd-btn{border-color:#f9e9cd;color:#fff2d5;border-radius:0}
+html[data-theme="retro"] .rd-sec h3{color:#a7252c;font-family:Georgia,serif}
+html[data-theme="retro"] .rd-tip{border-color:#a7252c;background:#f4e8d1}
+@media(max-width:560px){.rd-cols{grid-template-columns:1fr}.rd-body{padding:10px 12px 16px}.research-bar{margin:2px 6px}}
+
+/* Structured team cards: data in sans-serif for quick scanning. */
+.rd-card{padding:10px 11px;border:1px solid var(--line-soft,#31577b88);border-radius:8px;background:#ffffff0d}
+html[data-theme="retro"] .rd-card{background:#fff8e9;border-radius:2px}
+.rd-team h4,.rd-stats,.rd-last,.rd-note,.rd-sec h3,.rd-tip strong,.rd-bar,.rd-gap{font-family:"Trebuchet MS",Arial,Helvetica,sans-serif}
+.rd-team h4{margin:0 0 8px;font-size:1rem}
+.rd-stats{display:flex;gap:6px;margin-bottom:8px}
+.rd-stat{flex:1;min-width:0;padding:6px 4px;text-align:center;border-radius:6px;background:#ffffff12}
+html[data-theme="retro"] .rd-stat{background:#efe0c4}
+.rd-stat-v{display:block;font-size:1.05rem;font-weight:800;line-height:1.2;white-space:nowrap}
+.rd-stat-l{display:block;margin-top:1px;font-size:.66rem;letter-spacing:.05em;text-transform:uppercase;color:var(--muted,#91a8bd)}
+.rd-last{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
+.rd-last-label{font-size:.7rem;letter-spacing:.05em;text-transform:uppercase;color:var(--muted,#91a8bd)}
+.rd-badges{display:inline-flex;gap:4px}
+.rd-badge{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;font-size:.78rem;font-weight:800;color:#fff;box-sizing:border-box}
+.rd-badge-V{background:#2f9e44}
+.rd-badge-O{background:#fff3cf;color:#b36b00;border:2px solid #f0a02a}
+.rd-badge-F{background:#d93a2f}
+.rd-note{margin:0 0 6px;font-size:.82rem;font-weight:700}
+.rd-card p{font-size:.9rem}
+
+/* No box around the clicked match name (the generic :focus style looked like a selected input). */
+html[data-theme] .match-name.has-research:focus,html[data-theme] .match-name.has-research:focus-visible{background:transparent;border-color:transparent;box-shadow:none;outline:none}
+html[data-theme] .match-name.has-research:focus-visible{text-decoration-style:solid}
+
+/* Same worn-paper overlay as the coupon, laid over the popup. */
+html[data-theme="retro"] .rd-body::after{content:"";position:absolute;inset:0;z-index:50;pointer-events:none;background:url("paper-texture.jpg") left top / 1024px 1024px repeat;opacity:.45;mix-blend-mode:multiply}
+html[data-theme="retro"] .research-dialog{background:linear-gradient(#f7e9d1,#f4e5cb 60%,#ecd9b8)}
+html[data-theme="retro"] .rd-card{background:#fff8e9b3}
