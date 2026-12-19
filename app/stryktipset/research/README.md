@@ -31,7 +31,7 @@ Per match i `matches[]`:
 - `form`: `{home, away}` med `{name, position, points, record, last, text}`
   - `position` (t.ex. "7:a") och `points` visas som rutor
   - `record`: skriv "7V 5O 3F" för en ruta, annan text visas som en rad under
-  - `last`: senaste fem matcher som bokstäver, t.ex. "VVOFV" (äldst till nyast, V=vinst, O=oavgjort, F=förlust). Ska vara verkliga resultat i rätt ordning; lämna fältet tomt om det inte går att verifiera
+  - `last`: senaste fem matcher som bokstäver, t.ex. "VVOFV" (nyast först, äldst sist (som hos Svenska Spel), V=vinst, O=oavgjort, F=förlust). Ska vara verkliga resultat i rätt ordning; lämna fältet tomt om det inte går att verifiera
 - `injuries`: `{home[], away[]}`
 - `news[]`, `h2h`, `upset`
 - `market`: `{odds[3], implied[3], streck[3], note}`

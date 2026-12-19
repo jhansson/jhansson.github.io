@@ -21,7 +21,7 @@ Att användaren startade den här skillen är deras uppdrag att researcha, skriv
 Använd webbsökning och sidhämtning. Matcherna är oberoende, så du kan dela upp dem på några subagenter (till exempel 3–4 matcher var) och sedan själv sätta ihop och kvalitetsgranska resultatet. Läs det subagenterna skriver kritiskt: motstridiga uppgifter ska lösas eller markeras.
 
 Per match, hitta och fyll i (se README för fältnamn):
-- Tabellplacering och poäng för båda lagen, säsongsrekord, och **de fem senaste ligaresultaten i rätt ordning** (`last`, t.ex. `"VVOFV"`, äldst till nyast). Hittar du inte verkliga resultat i verifierbar ordning: utelämna `last`, hitta aldrig på.
+- Tabellplacering och poäng för båda lagen, säsongsrekord, och **de fem senaste ligaresultaten i rätt ordning** (`last`, t.ex. `"VVOFV"`, nyast först, äldst sist (som hos Svenska Spel)). Hittar du inte verkliga resultat i verifierbar ordning: utelämna `last`, hitta aldrig på.
 - Kort text om form och spelsätt (hemma/borta-siffror, målskillnad).
 - Skador, avstängningar och sena besked för båda lagen.
 - Relevanta nyheter och uttalanden (tränarkonferenser, byten, rotation, kalenderbelastning).

@@ -117,7 +117,7 @@
     if(vof){tiles.append(stat('V-O-F',vof[1]+'-'+vof[2]+'-'+vof[3]));note=''}
     if(tiles.children.length)card.append(tiles);
     const last=Array.isArray(info.last)?info.last.join(''):String(info.last||'');
-    const seq=last.toUpperCase().replace(/[^VOF]/g,'').slice(-5);
+    const seq=last.toUpperCase().replace(/[^VOF]/g,'').slice(0,5);
     if(seq){
       const row=h('div','rd-last',null,h('span','rd-last-label','Senaste fem'));
       const badges=h('span','rd-badges');
