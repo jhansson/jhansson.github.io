@@ -122,3 +122,13 @@ html[data-theme="retro"] fieldset legend,
 html[data-theme="retro"] #install-banner .install-copy span,
 html[data-theme="retro"] #install-guide{font-size:.82rem}
 html[data-theme="retro"] #install-banner .install-copy strong{font-size:.94rem}
+
+/* Closed round: no coupon, just a notice */
+.matches-panel.round-closed .sign-legend,
+.matches-panel.round-closed .panel-foot,
+.matches-panel.round-closed #reset-signs{display:none}
+.round-closed-note{margin:10px 0;padding:18px 14px;text-align:center;display:grid;gap:6px;border:1px dashed currentColor;border-radius:4px}
+.round-closed-note strong{font-size:1.1rem}
+.round-closed-note span{font-size:.94rem;line-height:1.35;opacity:.85}
+html[data-theme="retro"] .round-closed-note strong{font-family:var(--f-sans);font-style:italic;font-weight:700}
+html[data-theme="retro"] .round-closed-note span{font-family:var(--f-sans)}

@@ -24,7 +24,11 @@
   async function currentDraw(s){
     const res=await fetch('./fixtures.json',{cache:'no-cache'});
     if(!res.ok)throw Error('fixtures '+res.status);
-    return (await res.json()).products?.[PRODUCT_NAMES[s]]?.drawNumber;
+    const f=(await res.json()).products?.[PRODUCT_NAMES[s]];
+    if(!f)return undefined;
+    const close=new Date(f.regCloseTime).getTime();
+    if(!Number.isNaN(close)&&close<Date.now())return undefined; // closed round: no research
+    return f.drawNumber;
   }
   async function load(){
     const token=++loadToken,s=slug();

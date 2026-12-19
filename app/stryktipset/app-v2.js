@@ -85,7 +85,7 @@
     const updated=new Date(fixture.fetchedAt);
     const updateText=Number.isNaN(updated.getTime())?'okänt':new Intl.DateTimeFormat('sv-SE',{dateStyle:'medium',timeStyle:'short'}).format(updated);
     let message=`Omgång ${fixture.drawNumber} · spelstopp ${closeText} · matchfil ${updateText}.`;
-    if(close.getTime()<Date.now())message+=' Spelstopp har passerat – invänta ny omgång.';
+    if(close.getTime()<Date.now())message=`Omgång ${fixture.drawNumber} stängde ${closeText}. Ingen ny omgång är öppen just nu.`;
     if(fixtureStatus==='error')message+=' Senaste kontrollen misslyckades.';
     if(saved.drawNumber!==fixture.drawNumber)message+=' Dina sparade matchnamn visas.';
     $('fixture-info').textContent=message;
@@ -280,8 +280,23 @@
     button.addEventListener('dblclick',event=>event.preventDefault());
     return button;
   }
+  function roundClosed(){
+    const fixture=fixtures[app.activeProduct];
+    if(!fixture)return false;
+    const close=new Date(fixture.regCloseTime).getTime();
+    return !Number.isNaN(close)&&close<Date.now();
+  }
   function renderMatches(){
     const root=$('match-list');root.replaceChildren();
+    const closed=roundClosed();
+    document.querySelector('.matches-panel').classList.toggle('round-closed',closed);
+    const researchBar=$('research-bar');if(closed&&researchBar)researchBar.hidden=true;
+    if(closed){
+      const note=document.createElement('p');note.className='round-closed-note';
+      const title=document.createElement('strong');title.textContent='Ingen öppen omgång just nu';
+      const text=document.createElement('span');text.textContent='Förra omgången har stängt. Kupongen dyker upp här så fort nästa omgång är öppen för spel.';
+      note.append(title,text);root.append(note);return;
+    }
     current().matches.forEach((match,i)=>{
       const row=document.createElement('div');row.className='match-row';
       const num=document.createElement('span');num.className='match-no';num.textContent=String(i+1).padStart(2,'0');
