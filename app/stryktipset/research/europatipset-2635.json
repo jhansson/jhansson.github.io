@@ -1,0 +1,942 @@
+{
+  "product": "Europatipset",
+  "drawNumber": 2635,
+  "updatedAt": "2026-12-20T00:37:31+01:00",
+  "overview": {
+    "summary": "Fyra matcher från Premier League, tre vardera från Serie A och La Liga, två från Bundesliga och toppmötet i Belgien. Spelstopp 14:59. Fyra matcher börjar 15:00 och en 15:30. För de åtta senare matcherna finns inga startelvor vid spelstopp.",
+    "points": [
+      "Real Madrid, Brighton och Arsenal är de tre spikarna. Alla är något överspelade, men inget annat tecken är nära i oddsen.",
+      "Mest överspelade favoriter: Freiburg (70 % mot 48 % i oddsen), Atlético Madrid (65 % mot 48 %), Genoa (57 % mot 43 %), Torino (59 % mot 47 %) och Union SG (53 % mot 43 %).",
+      "Svårast att tippa: Sunderland–Crystal Palace, Atalanta–Napoli, Getafe–Levante och Schalke–Mönchengladbach.",
+      "Lägg helgarderingarna där folket är för säkert, främst Freiburg–Stuttgart, Celta–Atlético och Genoa–Udinese."
+    ]
+  },
+  "skrall": [
+    "Celta hemma mot Atlético Madrid: 11 % av folket mot ca 25 % i oddsen. Atlético saknar Álvarez, Sørloth, Baena, Lookman och Hjulmand.",
+    "Stuttgart borta mot Freiburg: 14 % mot ca 27 %. Freiburg spelade i Litauen i torsdags medan Stuttgart var ledigt.",
+    "Udinese borta mot Genoa: 15 % mot ca 27 %. Genoa har inte vunnit på fyra matcher.",
+    "Club Brügge borta mot Union SG: 20 % mot ca 32 %.",
+    "Napoli borta mot Atalanta (25 % mot ca 36 %) och Levante borta mot Getafe (19 % mot ca 30 %)."
+  ],
+  "caveats": [
+    "Streck och odds är avlästa kl. 00:11 natten till söndag och rör sig fram till spelstopp 14:59. Kontrollera den officiella kupongen.",
+    "Skadelägena bygger på presskonferenser och förhandsartiklar, inte på startelvor.",
+    "Källorna går isär om De Bruyne, Anguissa och Rrahmani (Napoli), Østigård (Genoa), Sadiki (Sunderland) och Union SG:s skadelista.",
+    "Placeringarna räknar in lördagens matcher. Därför kan till exempel Brighton, Freiburg och Stuttgart stå en placering högre i förhandsartiklar.",
+    "Brighton, Everton, Atalanta, Getafe, Freiburg och Real Madrid spelade i torsdags och kan rotera."
+  ],
+  "sources": [
+    "ESPN (resultat, tabeller och inbördes möten)",
+    "Probet och epto.se (streck och odds)",
+    "The False 9",
+    "Sports Mole",
+    "The Hard Tackle",
+    "DAZN Italia",
+    "Sky Sport Italia",
+    "EFE och Europa Press via Infobae",
+    "FútbolFantasy",
+    "Comunio Magazin",
+    "Schalke Total",
+    "La DH",
+    "Voetbalkrant"
+  ],
+  "matches": [
+    {
+      "no": 1,
+      "match": "Arsenal - Manchester United",
+      "league": "Premier League",
+      "kickoff": "2026-12-20T17:30:00+01:00",
+      "tip": {
+        "sign": "1",
+        "why": "Spik. Arsenal är obesegrade hemma i ligan och United har inte vunnit borta eller hållit nollan i serien."
+      },
+      "summary": "Serieledaren möter nittonde laget. Arsenal bröt en svit på sex matcher utan seger med 4–1 mot Bournemouth, medan United föll i bottenmötet mot Crystal Palace.",
+      "form": {
+        "home": {
+          "name": "Arsenal",
+          "position": "1:a",
+          "points": "34",
+          "record": "10V 4O 1F",
+          "last": "VOOOO",
+          "text": "Hemma 6V 1O 0F med 16–5 i mål. Fyra raka kryss i ligan före 4–1 mot Bournemouth senast. Förlorade 2–4 hemma mot Real Madrid i Champions League den 9 december."
+        },
+        "away": {
+          "name": "Manchester United",
+          "position": "19:e",
+          "points": "11",
+          "record": "2V 5O 8F",
+          "last": "FVFFF",
+          "text": "Borta 0V 3O 5F med 6–16 i mål. Ligasegrarna har kommit mot nykomlingarna Ipswich och Coventry. Skjuter mest i serien men är svaga i avsluten."
+        }
+      },
+      "injuries": {
+        "home": [
+          "Bukayo Saka: närmar sig träning, men matchen kommer troligen för tidigt",
+          "Martin Zubimendi (hamstring): sent beslut"
+        ],
+        "away": [
+          "Leny Yoro, Carlos Baleba, Manuel Ugarte och Benjamin Sesko saknas",
+          "Matthijs de Ligt, Lisandro Martinez och Matheus Cunha är osäkra och bedöms sent"
+        ]
+      },
+      "news": [
+        "Mauricio Pochettino har tagit över United efter Michael Carrick. Han har aldrig vunnit en ligamatch borta mot Arsenal på Emirates (åtta försök).",
+        "Mikel Arteta anser att United har fått ut mindre än spelet förtjänat på sistone."
+      ],
+      "h2h": "United vann med 3–2 på Emirates i januari 2026. Arsenal vann det andra ligamötet förra säsongen med 1–0 på Old Trafford.",
+      "market": {
+        "odds": [
+          1.38,
+          5.75,
+          8.0
+        ],
+        "implied": [
+          71,
+          17,
+          12
+        ],
+        "streck": [
+          78,
+          13,
+          9
+        ],
+        "note": "Arsenal är något överspelade, men favoritskapet är tydligt."
+      },
+      "sources": [
+        "Arsenal FC",
+        "The Hard Tackle",
+        "ESPN (resultat och tabell)"
+      ]
+    },
+    {
+      "no": 2,
+      "match": "Brighton - Ipswich",
+      "league": "Premier League",
+      "kickoff": "2026-12-20T15:00:00+01:00",
+      "tip": {
+        "sign": "1",
+        "why": "Spik. Brighton har seriens tätaste försvar, och Ipswich har inte vunnit på nio ligamatcher."
+      },
+      "summary": "Brighton har bara släppt in tre mål på sju hemmamatcher i ligan. Frågetecknet är orken efter torsdagens Europamatch i Aten.",
+      "form": {
+        "home": {
+          "name": "Brighton",
+          "position": "4:a",
+          "points": "27",
+          "record": "8V 3O 4F",
+          "last": "VOOFF",
+          "text": "Hemma 5V 1O 1F med 17–3 i mål. 2–1 mot Everton senast, efter två raka 0–0. Bara 11 insläppta mål totalt."
+        },
+        "away": {
+          "name": "Ipswich",
+          "position": "18:e",
+          "points": "12",
+          "record": "3V 3O 9F",
+          "last": "FFFOF",
+          "text": "Borta 1V 1O 6F med 10–19 i mål. Låg under med tre mål redan efter nio minuter mot Newcastle senast (0–3)."
+        }
+      },
+      "injuries": {
+        "home": [
+          "Lewis Dunk (höftböjare) saknas",
+          "Kaoru Mitoma, Malick Yalcouyé, Evan Ferguson och Zadok Yohanna saknas",
+          "Pascal Struijk är osäker men väntas kunna spela; Stefanos Tzimas är tveksam"
+        ],
+        "away": [
+          "Darnell Furlong (knä) och Exequiel Palacios (hamstring) saknas",
+          "Sjukdom i truppen: ett par namnlösa spelare missade fredagens träning"
+        ]
+      },
+      "news": [
+        "Brighton spelade 1–1 mot Panathinaikos i torsdags och vilade sex spelare från startelvan mot Everton.",
+        "Gary O'Neils tränarjobb i Ipswich är ifrågasatt enligt brittiska medier."
+      ],
+      "h2h": "Brighton vann 2–0 borta och spelade 0–0 hemma när lagen möttes i Premier League 2024/25.",
+      "market": {
+        "odds": [
+          1.33,
+          6.0,
+          10.0
+        ],
+        "implied": [
+          74,
+          16,
+          10
+        ],
+        "streck": [
+          83,
+          12,
+          5
+        ],
+        "note": "Ettan är överspelad med knappt tio procentenheter."
+      },
+      "sources": [
+        "The False 9",
+        "The Hard Tackle",
+        "ESPN (resultat och tabell)"
+      ]
+    },
+    {
+      "no": 3,
+      "match": "Nottingham - Everton",
+      "league": "Premier League",
+      "kickoff": "2026-12-20T15:00:00+01:00",
+      "tip": {
+        "sign": "1",
+        "why": "Svagt favoritskap för Forest. Halvgardera med en X: Forest har kryssat tre raka och är ofta mållösa hemma."
+      },
+      "summary": "Två målsnåla lag i tabellens nedre halva. Everton har en bortaseger på åtta försök, men Forest har gått mållösa från fem av sju hemmamatcher.",
+      "form": {
+        "home": {
+          "name": "Nottingham Forest",
+          "position": "15:e",
+          "points": "15",
+          "record": "3V 6O 6F",
+          "last": "OOOVF",
+          "text": "Hemma 2V 2O 3F med 6–6 i mål. Alla sex hemmamålen kom i segrarna mot Manchester City (3–1) och Chelsea (3–2). 2–2 i Sunderland senast."
+        },
+        "away": {
+          "name": "Everton",
+          "position": "13:e",
+          "points": "18",
+          "record": "4V 6O 5F",
+          "last": "FOFOF",
+          "text": "Borta 1V 3O 4F med 6–13 i mål. Utan seger på fem ligamatcher, senast 1–2 mot Brighton. Vann 4–0 mot Fleetwood i ligacupen i torsdags."
+        }
+      },
+      "injuries": {
+        "home": [
+          "Murillo är avstängd (fem gula kort)",
+          "Chris Wood (hamstring): borta två till tre veckor",
+          "James McAtee och Nicolás Domínguez saknas",
+          "Igor Jesus är tillbaka efter sjukdom"
+        ],
+        "away": [
+          "Christian Nørgaard (hälsena) saknas",
+          "Hayden Hackney har en smäll och är ett sent beslut"
+        ]
+      },
+      "news": [
+        "Murillo hade startat säsongens samtliga 15 ligamatcher. Nikola Milenkovic är närmast att ersätta.",
+        "Thierno Barry gjorde två mål i cupen och är uppe i 13 mål för säsongen i alla tävlingar."
+      ],
+      "h2h": "Everton vann båda mötena förra säsongen: 3–0 hemma och 2–0 på City Ground.",
+      "market": {
+        "odds": [
+          2.23,
+          3.5,
+          3.5
+        ],
+        "implied": [
+          44,
+          28,
+          28
+        ],
+        "streck": [
+          45,
+          30,
+          25
+        ],
+        "note": "Streck och odds följs åt, så inget tecken sticker ut."
+      },
+      "sources": [
+        "The False 9",
+        "The Sports Bank",
+        "ESPN (resultat och tabell)"
+      ]
+    },
+    {
+      "no": 4,
+      "match": "Sunderland - Crystal Palace",
+      "league": "Premier League",
+      "kickoff": "2026-12-20T15:00:00+01:00",
+      "tip": {
+        "sign": "1",
+        "why": "Knapp favorit på hemmaplan men mycket osäkert med Sunderlands skadeläge. Helgardera om möjligt, annars 12."
+      },
+      "summary": "Bottenmöte med bara två poäng mellan lagen. Palace slog Sunderland med 1–0 i ligacupen i onsdags och är obesegrade på fyra matcher, men har seriens sämsta försvar.",
+      "form": {
+        "home": {
+          "name": "Sunderland",
+          "position": "17:e",
+          "points": "13",
+          "record": "3V 4O 8F",
+          "last": "OVFFO",
+          "text": "Hemma 2V 2O 3F med 4–8 i mål. Fyra poäng på de två senaste ligamatcherna, bland annat 1–0 borta mot Newcastle. Bara 12 gjorda ligamål."
+        },
+        "away": {
+          "name": "Crystal Palace",
+          "position": "20:e",
+          "points": "11",
+          "record": "3V 2O 10F",
+          "last": "VOFFF",
+          "text": "Borta 1V 2O 5F med 9–19 i mål. 2–1 mot Manchester United och 3–3 mot Aston Villa senast. 36 insläppta är flest i ligan."
+        }
+      },
+      "injuries": {
+        "home": [
+          "Granit Xhaka, Daniel Ballard, Enzo Le Fée, Omar Alderete och Alan Browne uppges saknas",
+          "Wilson Isidor och Chemsdine Talbi saknas",
+          "Noah Sadiki (vad) är osäker; uppgifterna går isär"
+        ],
+        "away": [
+          "Ismaïla Sarr (ljumske) kommer troligen inte till spel",
+          "Chadi Riad, Quinten Timber och Tyrick Mitchell saknas"
+        ]
+      },
+      "news": [
+        "Thomas Frank har fått fart på Palace sedan han tog över som tränare.",
+        "Jean-Philippe Mateta gjorde båda målen mot Manchester United."
+      ],
+      "h2h": "Palace vann cupmötet 1–0 den 16 december. I ligan förra säsongen vann Sunderland 2–1 hemma och spelade 0–0 borta.",
+      "market": {
+        "odds": [
+          2.35,
+          3.55,
+          3.2
+        ],
+        "implied": [
+          42,
+          28,
+          31
+        ],
+        "streck": [
+          38,
+          29,
+          33
+        ],
+        "note": "En av få matcher där ettan är svagt underspelad."
+      },
+      "sources": [
+        "Sports Mole",
+        "Khel Now",
+        "ESPN (resultat och tabell)"
+      ]
+    },
+    {
+      "no": 5,
+      "match": "Atalanta - Napoli",
+      "league": "Serie A",
+      "kickoff": "2026-12-20T20:45:00+01:00",
+      "tip": {
+        "sign": "1",
+        "why": "Jämnt i oddsen. Halvgardera med en 2:a: Napoli är tydligt underspelade och släpper in lite."
+      },
+      "summary": "Två poäng skiljer lagen. Atalanta har tre segrar och två kryss på de fem senaste i ligan, Napoli har svårt att göra mål och många skador.",
+      "form": {
+        "home": {
+          "name": "Atalanta",
+          "position": "9:a",
+          "points": "22",
+          "record": "6V 4O 5F",
+          "last": "VOVOV",
+          "text": "Hemma 4V 2O 2F med 18–15 i mål. 3–0 mot Genoa och 2–2 borta mot serieledande Lazio senast. Vann 4–0 mot Mjällby i Conference League i torsdags."
+        },
+        "away": {
+          "name": "Napoli",
+          "position": "10:a",
+          "points": "20",
+          "record": "5V 5O 5F",
+          "last": "OFOVO",
+          "text": "Borta 2V 2O 3F med 9–8 i mål. Bara tre gjorda mål på de fem senaste ligamatcherna. Åkte ur Coppa Italia mot Fiorentina i onsdags."
+        }
+      },
+      "injuries": {
+        "home": [
+          "Marco Carnesecchi (knä) saknas; Marco Sportiello vaktar målet",
+          "Isak Hien är på väg tillbaka men osäker",
+          "Franck Kessié och Giacomo Raspadori är osäkra"
+        ],
+        "away": [
+          "Alex Meret, Sam Beukema, Alessandro Buongiorno, Antonio Vergara, David Neres och Giovane saknas",
+          "Kevin De Bruyne (fotled): borta enligt Sky, tveksam enligt DAZN",
+          "Frank Anguissa är osäker; uppgifterna om Amir Rrahmani går isär"
+        ]
+      },
+      "news": [
+        "Scott McTominay är avstängd tre matcher, men bara i cupen, och får spela.",
+        "Gianluca Scamacca gjorde fyra mål mot Mjällby men väntas ändå börja bakom Nikola Krstovic.",
+        "Napoli har samlats på läger i förtid efter cuputtåget."
+      ],
+      "h2h": "Hemmalaget har vunnit de två senaste mötena: Atalanta 2–1 i februari 2026 och Napoli 3–1 i november 2025.",
+      "market": {
+        "odds": [
+          2.5,
+          3.95,
+          2.7
+        ],
+        "implied": [
+          39,
+          25,
+          36
+        ],
+        "streck": [
+          46,
+          29,
+          25
+        ],
+        "note": "Napoli är underspelade med elva procentenheter."
+      },
+      "upset": "Napoli vinner: 25 % av folket mot ca 36 % i oddsen.",
+      "sources": [
+        "DAZN Italia",
+        "Sky Sport Italia",
+        "ESPN (resultat och tabell)"
+      ]
+    },
+    {
+      "no": 6,
+      "match": "Genoa - Udinese",
+      "league": "Serie A",
+      "kickoff": "2026-12-20T18:00:00+01:00",
+      "tip": {
+        "sign": "1",
+        "why": "Genoa är favoriter mot jumbon men klart överspelade. Helgardera om möjligt, annars 1X."
+      },
+      "summary": "Udinese ligger sist, men Genoa har inte vunnit på fyra matcher i alla tävlingar och saknar Lorenzo Colombo resten av säsongen.",
+      "form": {
+        "home": {
+          "name": "Genoa",
+          "position": "11:a",
+          "points": "17",
+          "record": "5V 2O 8F",
+          "last": "FOFVF",
+          "text": "Hemma 3V 2O 3F med 10–12 i mål. 0–3 mot Atalanta, 2–2 mot Torino och 0–4 mot Inter i de tre senaste ligamatcherna."
+        },
+        "away": {
+          "name": "Udinese",
+          "position": "20:e",
+          "points": "9",
+          "record": "2V 3O 10F",
+          "last": "FFVOF",
+          "text": "Borta 1V 2O 4F med 9–16 i mål. 2–3 hemma mot Frosinone senast. Enda segern på de tio senaste ligamatcherna kom mot Fiorentina (1–0)."
+        }
+      },
+      "injuries": {
+        "home": [
+          "Lorenzo Colombo (korsband) och Joi Nuredini saknas",
+          "Leo Østigård: tveksam enligt DAZN, borta till januari enligt Sky"
+        ],
+        "away": [
+          "Keinan Davis, Idrissa Gueye och Alessandro Zanoli saknas",
+          "Nicolò Bertola och Jakub Piotrowski är på väg tillbaka och kan finnas med i truppen"
+        ]
+      },
+      "news": [
+        "Paolo Zanetti tog över Udinese i början av november.",
+        "Udinese vilade i veckan och har haft nio dagar sedan senaste matchen, mot sex för Genoa."
+      ],
+      "h2h": "Udinese vann 2–0 i Genua i mars 2026. Genoa vann de fyra mötena dessförinnan.",
+      "market": {
+        "odds": [
+          2.28,
+          3.25,
+          3.6
+        ],
+        "implied": [
+          43,
+          30,
+          27
+        ],
+        "streck": [
+          57,
+          28,
+          15
+        ],
+        "note": "Ettan är överspelad med 14 procentenheter. Tvåan har bästa spelvärdet."
+      },
+      "upset": "Udinese vinner: 15 % av folket mot ca 27 % i oddsen.",
+      "sources": [
+        "DAZN Italia",
+        "Sky Sport Italia",
+        "ESPN (resultat och tabell)"
+      ]
+    },
+    {
+      "no": 7,
+      "match": "Torino - Cagliari",
+      "league": "Serie A",
+      "kickoff": "2026-12-20T15:00:00+01:00",
+      "tip": {
+        "sign": "1",
+        "why": "Torino är mest sannolika vinnare men överspelade och svaga hemma. Halvgardera med en X."
+      },
+      "summary": "Torino visade fin offensiv i 3–3 borta mot Inter men har inte vunnit på sju ligamatcher. Cagliari har gjort ett mål på de fyra senaste och saknar avstängde Mendy.",
+      "form": {
+        "home": {
+          "name": "Torino",
+          "position": "13:e",
+          "points": "16",
+          "record": "4V 4O 7F",
+          "last": "OOFFO",
+          "text": "Hemma 2V 1O 4F med 9–13 i mål. Kryss i de två senaste matcherna: 3–3 mot Inter och 2–2 mot Genoa, båda borta."
+        },
+        "away": {
+          "name": "Cagliari",
+          "position": "12:a",
+          "points": "17",
+          "record": "5V 2O 8F",
+          "last": "OFFFV",
+          "text": "Borta 3V 0O 5F med 8–16 i mål. 0–0 hemma mot Venezia senast efter tre raka förluster. Bara 11 ligamål på 15 matcher."
+        }
+      },
+      "injuries": {
+        "home": [
+          "Pietro Comuzzo är avstängd",
+          "Rafik Belghali (axel) och Ricardo Rodríguez saknas",
+          "Målvakten Lucas Perri är tillbaka i träning enligt DAZN; tidigare i veckan var han mycket tveksam"
+        ],
+        "away": [
+          "Anfallaren Mendy är avstängd; M'Bala Nzola väntas ersätta",
+          "Mattia Felici, Kofler och Liteta saknas",
+          "Yerry Mina och Alessandro Deiola är tillbaka i träning"
+        ]
+      },
+      "news": [
+        "Tränaren Ignazio Abate väntas återgå till trebackslinje i Torino."
+      ],
+      "h2h": "Cagliari vann båda mötena förra säsongen med 2–1, även i Turin i december 2025.",
+      "market": {
+        "odds": [
+          2.08,
+          3.35,
+          3.95
+        ],
+        "implied": [
+          47,
+          29,
+          25
+        ],
+        "streck": [
+          59,
+          26,
+          15
+        ],
+        "note": "Ettan är överspelad med tolv procentenheter."
+      },
+      "upset": "Cagliari tar poäng: X2 har 41 % av folket mot ca 54 % i oddsen.",
+      "sources": [
+        "DAZN Italia",
+        "Sky Sport Italia",
+        "ESPN (resultat och tabell)"
+      ]
+    },
+    {
+      "no": 8,
+      "match": "Celta de Vigo - Atlético Madrid",
+      "league": "La Liga",
+      "kickoff": "2026-12-20T16:15:00+01:00",
+      "tip": {
+        "sign": "2",
+        "why": "Atlético är bäst på bortaplan men saknar fem viktiga spelare och är kraftigt överspelade. Helgardera om möjligt, annars X2."
+      },
+      "summary": "Atlético har sju segrar på nio bortamatcher men bara en poäng på tre omgångar och ett decimerat anfall. Celta är också skadedrabbade och utan seger på sju matcher i alla tävlingar.",
+      "form": {
+        "home": {
+          "name": "Celta de Vigo",
+          "position": "16:e",
+          "points": "14",
+          "record": "2V 8O 6F",
+          "last": "OFFFO",
+          "text": "Hemma 2V 3O 3F med 10–8 i mål. Förlorade mot Barcelona, Villarreal och Real Madrid innan det blev 1–1 borta mot Espanyol. Flest kryss i ligan."
+        },
+        "away": {
+          "name": "Atlético Madrid",
+          "position": "3:a",
+          "points": "35",
+          "record": "11V 2O 4F",
+          "last": "OFFVV",
+          "text": "Borta 7V 0O 2F med 18–9 i mål. 2–2 mot Valencia, 5–6 mot Betis och 1–2 mot Barcelona i de tre senaste."
+        }
+      },
+      "injuries": {
+        "home": [
+          "Aleix Febas är avstängd",
+          "Borja Iglesias (vad) klarade inte lördagens test",
+          "Iago Aspas, Sebastián Cáceres, Álvaro Núñez, Carl Starfelt och Bernard Somuah saknas"
+        ],
+        "away": [
+          "Julián Álvarez (fot), Alexander Sørloth, Álex Baena och Ademola Lookman saknas",
+          "Morten Hjulmand (muskelskada): borta omkring tre veckor",
+          "Alejandro Grimaldo är tillbaka efter vila"
+        ]
+      },
+      "news": [
+        "Diego Simeone bekräftade de fem frånvarande på lördagen.",
+        "Arnau Ortiz gjorde fyra mål i cupen mot Arosa (5–0) och slåss om en startplats."
+      ],
+      "h2h": "Celta vann senaste mötet 1–0 i Madrid i maj 2026. Förra mötet i Vigo slutade 1–1.",
+      "market": {
+        "odds": [
+          3.85,
+          3.55,
+          2.04
+        ],
+        "implied": [
+          25,
+          27,
+          48
+        ],
+        "streck": [
+          11,
+          24,
+          65
+        ],
+        "note": "Tvåan är överspelad med 17 procentenheter och hemmasegern kraftigt underspelad."
+      },
+      "upset": "Celta vinner: 11 % av folket mot ca 25 % i oddsen.",
+      "sources": [
+        "EFE via Infobae",
+        "FútbolFantasy",
+        "ESPN (resultat och tabell)"
+      ]
+    },
+    {
+      "no": 9,
+      "match": "Deportivo A Coruña - Real Madrid",
+      "league": "La Liga",
+      "kickoff": "2026-12-20T21:00:00+01:00",
+      "tip": {
+        "sign": "2",
+        "why": "Spik. Real Madrid har 16 poäng på de sju senaste ligamatcherna och ställer upp med starkast möjliga elva."
+      },
+      "summary": "Real Madrid måste vinna för att hålla kontakt med Barcelona, som är elva poäng före med en match mer spelad. Deportivo har varit stabila som nykomling men har bara två hemmasegrar.",
+      "form": {
+        "home": {
+          "name": "Deportivo",
+          "position": "12:a",
+          "points": "19",
+          "record": "4V 7O 5F",
+          "last": "OVFFO",
+          "text": "Hemma 2V 4O 2F med 10–12 i mål. 1–1 mot Athletic och 2–1 borta mot Racing Santander senast, efter 1–5 mot Barcelona."
+        },
+        "away": {
+          "name": "Real Madrid",
+          "position": "2:a",
+          "points": "40",
+          "record": "13V 1O 3F",
+          "last": "VOVFV",
+          "text": "Borta 6V 1O 2F med 19–8 i mål. 5–0 mot Osasuna senast. Enda förlusten på de tio senaste ligamatcherna kom hemma mot Alavés (1–2)."
+        }
+      },
+      "injuries": {
+        "home": [
+          "José María Giménez är avstängd (fem gula kort)",
+          "Noé Carrillo (vad) saknas",
+          "Zakaria Eddahchouri (hamstring) är osäker",
+          "Pierre-Emerick Aubameyang tränade i fredags och väntas spela"
+        ],
+        "away": [
+          "Raúl Asencio (opererad i underbenet) och Dean Huijsen (knä) saknas",
+          "Rodrygo är tillbaka i träning men inte uttagen"
+        ]
+      },
+      "news": [
+        "José Mourinho vilade nästan hela förstaelvan i cupen mot Real Ávila i torsdags (3–1).",
+        "Matchen är Real Madrids första ligamatch på Riazor sedan 2017."
+      ],
+      "h2h": "Real Madrid har vunnit de fem senaste mötena, senast 1–0 i Riazor i försäsongsturneringen Teresa Herrera i augusti 2026.",
+      "market": {
+        "odds": [
+          13.0,
+          7.0,
+          1.24
+        ],
+        "implied": [
+          7,
+          14,
+          79
+        ],
+        "streck": [
+          5,
+          9,
+          86
+        ],
+        "note": "Tvåan är lätt överspelad men ändå omgångens tydligaste favorit."
+      },
+      "sources": [
+        "Europa Press via Infobae",
+        "FútbolFantasy",
+        "ESPN (resultat och tabell)"
+      ]
+    },
+    {
+      "no": 10,
+      "match": "Getafe - Levante",
+      "league": "La Liga",
+      "kickoff": "2026-12-20T18:30:00+01:00",
+      "tip": {
+        "sign": "1",
+        "why": "Svag favorit på hemmaplan. Helgardera om möjligt, annars 1X: båda lagen har svårt att vinna."
+      },
+      "summary": "Två lag på 13 poäng runt nedflyttningsstrecket. Getafe har gjort åtta ligamål, alla hemma, och Levante är utan bortaseger.",
+      "form": {
+        "home": {
+          "name": "Getafe",
+          "position": "18:e",
+          "points": "13",
+          "record": "3V 4O 9F",
+          "last": "FFOFF",
+          "text": "Hemma 3V 3O 2F med 8–10 i mål. Ett poäng på de fem senaste ligamatcherna och mållösa i alla fem. Vann 2–1 borta mot Ajax i Conference League i torsdags."
+        },
+        "away": {
+          "name": "Levante",
+          "position": "17:e",
+          "points": "13",
+          "record": "2V 7O 7F",
+          "last": "OFFOO",
+          "text": "Borta 0V 4O 4F med 4–11 i mål. 3–3 hemma mot Alavés senast, då Petar Ratkov gjorde tre mål."
+        }
+      },
+      "injuries": {
+        "home": [
+          "Davinchi är avstängd; Juanmi och Christantus Uche saknas",
+          "Djené, Dani Carvajal, Ramón Terrats och Orel Mangala är osäkra och avgörs på matchdagen",
+          "Sebastián Boselli är tillbaka efter avstängning"
+        ],
+        "away": [
+          "Dani Requena är avstängd",
+          "Manu Sánchez, Jeremy Toljan och Oriol Rey saknas",
+          "Iván Romero är uttagen trots en smäll i torsdags"
+        ]
+      },
+      "news": [
+        "Getafe har kort vila efter resan till Amsterdam, medan Levante inte har spelat sedan den 12 december.",
+        "Enes Ünal, Martín Satriano och Iván Azón kan starta tillsammans i Getafes anfall."
+      ],
+      "h2h": "Levante vann senaste mötet 1–0 hemma i april 2026. I Getafe blev det 1–1 i september 2025.",
+      "market": {
+        "odds": [
+          2.43,
+          3.25,
+          3.3
+        ],
+        "implied": [
+          40,
+          30,
+          30
+        ],
+        "streck": [
+          45,
+          36,
+          19
+        ],
+        "note": "Krysset är överspelat. Bortasegern är det underspelade tecknet."
+      },
+      "upset": "Levante vinner: 19 % av folket mot ca 30 % i oddsen.",
+      "sources": [
+        "FútbolFantasy",
+        "Jornada Perfecta",
+        "ESPN (resultat och tabell)"
+      ]
+    },
+    {
+      "no": 11,
+      "match": "Freiburg - Stuttgart",
+      "league": "Bundesliga",
+      "kickoff": "2026-12-20T15:30:00+01:00",
+      "tip": {
+        "sign": "1",
+        "why": "Freiburg är bättre i år, men ettan är omgångens mest överspelade tecken. Helgardera om möjligt, annars 1X."
+      },
+      "summary": "Freiburg är obesegrade på sex ligamatcher och tio poäng före Stuttgart. Stuttgart har haft en hel vecka på sig, medan Freiburg spelade i Litauen i torsdags.",
+      "form": {
+        "home": {
+          "name": "Freiburg",
+          "position": "4:a",
+          "points": "27",
+          "record": "8V 3O 2F",
+          "last": "VOOVV",
+          "text": "Hemma 4V 2O 1F med 17–8 i mål. 4–1 borta mot Mainz senast. Vann 3–0 mot Kauno Zalgiris i Conference League i torsdags."
+        },
+        "away": {
+          "name": "Stuttgart",
+          "position": "11:a",
+          "points": "17",
+          "record": "5V 2O 6F",
+          "last": "VFOOV",
+          "text": "Borta 2V 1O 4F med 10–15 i mål. 2–1 mot Union Berlin senast, men 2–5 mot Elversberg i den senaste bortamatchen."
+        }
+      },
+      "injuries": {
+        "home": [
+          "Florent Muslija (korsband) och Derry Scherhant (tå) saknas",
+          "Igor Matanovic (foten) missade torsdagens match men hoppas kunna spela"
+        ],
+        "away": [
+          "Jeff Chabot (lår), Ramon Hendriks (fot) och Yanik Spalt saknas",
+          "Målvakten Dennis Seimen är tillbaka och väntas starta"
+        ]
+      },
+      "news": [
+        "Deniz Undav satt på bänken hela matchen mot Union Berlin och har tre mål på 21 tävlingsmatcher.",
+        "Julian Schuster säger att Freiburg kunde spara krafter i Kaunas."
+      ],
+      "h2h": "Hemmalaget har vunnit de fem senaste mötena. I Freiburg slutade det 3–1 både i september 2025 och i augusti 2024.",
+      "market": {
+        "odds": [
+          2.02,
+          3.95,
+          3.65
+        ],
+        "implied": [
+          48,
+          25,
+          27
+        ],
+        "streck": [
+          70,
+          16,
+          14
+        ],
+        "note": "Ettan är överspelad med 22 procentenheter, mest på kupongen."
+      },
+      "upset": "Stuttgart vinner: 14 % av folket mot ca 27 % i oddsen.",
+      "sources": [
+        "Comunio Magazin",
+        "Wochenblatt",
+        "Goal.com",
+        "ESPN (resultat och tabell)"
+      ]
+    },
+    {
+      "no": 12,
+      "match": "Schalke 04 - Mönchengladbach",
+      "league": "Bundesliga",
+      "kickoff": "2026-12-20T19:30:00+01:00",
+      "tip": {
+        "sign": "1",
+        "why": "Schalke är svaga favoriter men har inte gjort ett enda hemmamål i ligan. Helgardera om möjligt, annars 1X."
+      },
+      "summary": "Kellermöte mellan plats 16 och 18. Schalke vann 3–1 i Hamburg senast, men hemma står laget på 0–4 i mål. Gladbach har bara en seger på hela säsongen.",
+      "form": {
+        "home": {
+          "name": "Schalke 04",
+          "position": "16:e",
+          "points": "10",
+          "record": "2V 4O 7F",
+          "last": "VFFOF",
+          "text": "Hemma 0V 3O 3F med 0–4 i mål. Segern i Hamburg kom efter 0–1 mot Dortmund och 1–8 mot Paderborn."
+        },
+        "away": {
+          "name": "Borussia Mönchengladbach",
+          "position": "18:e",
+          "points": "6",
+          "record": "1V 3O 9F",
+          "last": "OFOFF",
+          "text": "Borta 1V 1O 5F med 9–21 i mål. 2–2 mot Frankfurt och 3–3 mot Bremen i två av de tre senaste. Enda segern kom borta mot Stuttgart (3–2)."
+        }
+      },
+      "injuries": {
+        "home": [
+          "Maximilian Wöber, Junior Dina Ebimbe, Emil Højlund och Bryan Lasme saknas",
+          "Ron Schallenberg, Luca Vozar och Satoshi Tanaka är tillbaka i träning"
+        ],
+        "away": [
+          "Enzo Leopold (korsband), Lukas Ullrich (nyckelben) och Daiki Hashioka saknas",
+          "Philipp Sander (sjuk tidigare i veckan) är osäker",
+          "Jan Leszczynski kan vara med i truppen igen"
+        ]
+      },
+      "news": [
+        "Tim Kleindienst kan få starta för Gladbach.",
+        "Alexander Blessin vill inte kalla matchen för en final."
+      ],
+      "h2h": "Båda mötena 2022/23 slutade oavgjort, 2–2 i Gelsenkirchen och 0–0 i Mönchengladbach. Lagen har inte mötts i ligan sedan dess.",
+      "market": {
+        "odds": [
+          2.18,
+          3.85,
+          3.25
+        ],
+        "implied": [
+          45,
+          25,
+          30
+        ],
+        "streck": [
+          47,
+          30,
+          23
+        ],
+        "note": "Krysset är lätt överspelat och bortasegern underspelad."
+      },
+      "sources": [
+        "Schalke Total",
+        "Gladbach Total",
+        "Comunio Magazin",
+        "ESPN (resultat och tabell)"
+      ]
+    },
+    {
+      "no": 13,
+      "match": "Royale Union SG - Club Brügge",
+      "league": "Pro League",
+      "kickoff": "2026-12-20T18:30:00+01:00",
+      "tip": {
+        "sign": "1",
+        "why": "Union är obesegrade i ligan, men folket spelar dem för hårt. Halvgardera med en 2:a, helgardera om det finns plats."
+      },
+      "summary": "Toppmöte mellan ettan och tvåan, där Union kan dra ifrån till sju poäng. Club Brügge kommer från en svag period, och tränaren Ivan Lekos framtid är ifrågasatt.",
+      "form": {
+        "home": {
+          "name": "Union SG",
+          "position": "1:a",
+          "points": "38",
+          "record": "12V 2O 0F",
+          "last": "VVVVV",
+          "text": "Hemma 5V 2O 0F med 18–4 i mål. 4–0 borta mot Mechelen och 3–1 hemma mot Gent senast. Spelade 2–2 i Lyon i Europa League den 10 december."
+        },
+        "away": {
+          "name": "Club Brügge",
+          "position": "2:a",
+          "points": "34",
+          "record": "11V 1O 2F",
+          "last": "VFVOV",
+          "text": "Borta 5V 0O 2F med 19–9 i mål. 2–1 mot Westerlo senast, efter fyra raka förluster i alla tävlingar enligt belgisk press."
+        }
+      },
+      "injuries": {
+        "home": [
+          "Kevin Mac Allister och Mateo Biondic är långtidsskadade",
+          "Ross Sykes, Nikki Havenaar och Vic Chambaere är tillbaka",
+          "FotMob listar fler skadade, men tränaren David Hubert nämner bara de två långtidsskadade"
+        ],
+        "away": [
+          "Mamadou Diakhon är inte uttagen; orsaken är inte känd",
+          "Joel Ordóñez är skadad enligt FotMob och saknas i truppen"
+        ]
+      },
+      "news": [
+        "Leko kallar matchen tio procent viktigare än andra.",
+        "Inget av lagen spelade i Europa i veckan."
+      ],
+      "h2h": "Union vann båda hemmamötena i ligan 2026 (1–0 och 2–1), men Brügge vann 5–0 hemma i maj. Supercupen i somras slutade 1–1, och Union vann på straffar.",
+      "market": {
+        "odds": [
+          2.28,
+          3.85,
+          3.0
+        ],
+        "implied": [
+          43,
+          25,
+          32
+        ],
+        "streck": [
+          53,
+          27,
+          20
+        ],
+        "note": "Bortasegern är underspelad med tolv procentenheter."
+      },
+      "upset": "Club Brügge vinner: 20 % av folket mot ca 32 % i oddsen.",
+      "sources": [
+        "La DH",
+        "Voetbalkrant",
+        "Voetbalprimeur",
+        "ESPN (resultat och tabell)"
+      ]
+    }
+  ]
+}
