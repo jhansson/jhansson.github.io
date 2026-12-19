@@ -1,0 +1,124 @@
+/* Retro coupon typography: Barlow (semi) condensed for text and headings, IBM Plex Mono for metadata and figures.
+   Only font families, weights and sizes are set here. Layout, colours and spacing stay as they were. */
+html[data-theme="retro"]{
+  --f-sans:"Barlow Semi Condensed","Barlow Condensed","Arial Narrow",Arial,sans-serif;
+  --f-cond:"Barlow Condensed","Arial Narrow",Impact,sans-serif;
+  --f-mono:"IBM Plex Mono","Courier New",monospace;
+}
+/* Base text */
+html[data-theme="retro"] body,
+html[data-theme="retro"] .hero p,
+html[data-theme="retro"] .small-copy,
+html[data-theme="retro"] .panel-foot,
+html[data-theme="retro"] .upload-hint,
+html[data-theme="retro"] .upload-link,
+html[data-theme="retro"] footer,
+html[data-theme="retro"] .sign-legend,
+html[data-theme="retro"] .weight-bubble,
+html[data-theme="retro"] .custom-match,
+html[data-theme="retro"] .research-dialog,
+html[data-theme="retro"] button,html[data-theme="retro"] input,html[data-theme="retro"] select{font-family:var(--f-sans);font-style:normal}
+html[data-theme="retro"] body{font-size:15px}
+html[data-theme="retro"] .sign-legend{font-size:.82rem;font-weight:500}
+html[data-theme="retro"] .panel-foot,html[data-theme="retro"] .small-copy,html[data-theme="retro"] .upload-hint{font-size:.82rem;font-weight:400}
+html[data-theme="retro"] .upload-link{font-weight:700;font-size:.85rem}
+html[data-theme="retro"] footer{font-size:.82rem}
+
+/* Section headings: bold italic */
+html[data-theme="retro"] .panel h2,
+html[data-theme="retro"] .overview-heading h2,
+html[data-theme="retro"] .settings-panel h2,
+html[data-theme="retro"] .rd-title,
+html[data-theme="retro"] .rd-sec h3,
+html[data-theme="retro"] .rd-team h4,
+html[data-theme="retro"] .rd-tip strong,
+html[data-theme="retro"] #install-banner .install-copy strong{font-family:var(--f-sans);font-weight:700;font-style:italic}
+html[data-theme="retro"] .panel h2,html[data-theme="retro"] .overview-heading h2,html[data-theme="retro"] .settings-panel h2{font-size:1.08rem;letter-spacing:.01em}
+html[data-theme="retro"] .rd-title{font-size:1.15rem}
+html[data-theme="retro"] .rd-sec h3{font-size:.82rem;letter-spacing:.06em}
+
+/* Branding and big labels */
+html[data-theme="retro"] .brand{font-family:var(--f-cond);font-weight:800;font-size:1.4rem;letter-spacing:.05em}
+html[data-theme="retro"] .hero h1{font-family:var(--f-cond);font-weight:800;font-style:italic}
+
+/* Match rows */
+html[data-theme="retro"] .match-no{font-family:var(--f-sans);font-weight:700;font-size:.94rem;line-height:1.2;font-variant-numeric:tabular-nums}
+html[data-theme="retro"] .match-name{font-family:var(--f-sans);font-weight:500;font-size:.94rem;line-height:1.2;letter-spacing:0}
+html[data-theme="retro"] .pick{font-family:var(--f-sans);font-weight:700;font-size:.9rem}
+
+/* Buttons */
+html[data-theme="retro"] .theme-switch button,
+html[data-theme="retro"] .product-switch button,
+html[data-theme="retro"] .top-action,
+html[data-theme="retro"] .add-rule,
+html[data-theme="retro"] .export-actions button,
+html[data-theme="retro"] #install-action,
+html[data-theme="retro"] .rd-btn{font-family:var(--f-sans);font-weight:700;font-style:normal;font-size:.94rem;letter-spacing:.02em}
+html[data-theme="retro"] .text-button{font-family:var(--f-sans);font-weight:700;font-style:italic;font-size:.88rem;letter-spacing:.04em}
+html[data-theme="retro"] .generate-button{font-family:var(--f-sans);font-weight:700;font-style:normal;font-size:1.1rem;letter-spacing:.08em}
+html[data-theme="retro"] .rd-btn{font-size:1.4rem}
+html[data-theme="retro"] .research-bar,
+html[data-theme="retro"] .research-link{font-family:var(--f-sans);font-style:italic;font-weight:700;font-size:.82rem}
+html[data-theme="retro"] .rd-tipsign,
+html[data-theme="retro"] .rd-stat-v,
+html[data-theme="retro"] .rd-badge{font-family:var(--f-sans);font-weight:700;font-variant-numeric:tabular-nums}
+html[data-theme="retro"] .rd-stat-v{font-size:1.15rem}
+html[data-theme="retro"] .rd-tipsign{font-size:1.45rem}
+
+/* Metadata, statistics, prices, technical info */
+html[data-theme="retro"] .fixture-bar,
+html[data-theme="retro"] .target-row,
+html[data-theme="retro"] .stat-row,
+html[data-theme="retro"] .stat-row strong,
+html[data-theme="retro"] .stat-row strong.accent,
+html[data-theme="retro"] .number-input,
+html[data-theme="retro"] .rd-sub,
+html[data-theme="retro"] .rd-note,
+html[data-theme="retro"] .rd-stat-l,
+html[data-theme="retro"] .rd-last-label,
+html[data-theme="retro"] .rd-bar,
+html[data-theme="retro"] .rd-gap,
+html[data-theme="retro"] .rd-sources,
+html[data-theme="retro"] .rd-disclaimer,
+html[data-theme="retro"] .preview-wrap pre{font-family:var(--f-mono);font-style:normal;font-variant-numeric:tabular-nums}
+html[data-theme="retro"] .fixture-bar{font-weight:400;font-size:.82rem}
+html[data-theme="retro"] .target-row,html[data-theme="retro"] .stat-row{font-weight:600;font-size:.82rem}
+html[data-theme="retro"] .stat-row strong{font-weight:600;font-size:.85rem}
+html[data-theme="retro"] .stat-row strong.accent{font-size:1.05rem}
+html[data-theme="retro"] .target-row input{font-family:var(--f-sans);font-weight:700;font-size:1.1rem;font-variant-numeric:tabular-nums}
+html[data-theme="retro"] .rd-note,html[data-theme="retro"] .rd-bar,html[data-theme="retro"] .rd-stat-l{font-weight:500}
+html[data-theme="retro"] .rd-sources,html[data-theme="retro"] .rd-disclaimer{font-size:.82rem}
+html[data-theme="retro"] .rd-bar{font-size:.82rem}
+html[data-theme="retro"] .rd-sub{font-size:.82rem}
+
+@media(max-width:640px){
+  html[data-theme="retro"] .match-name{font-size:.94rem}
+  html[data-theme="retro"] .brand{font-size:1.2rem}
+}
+
+/* Match row spacing */
+html[data-theme="retro"] .match-row{padding-left:8px;padding-right:6px}
+
+/* Nothing smaller than .82rem (about 13px): lift remaining small texts. */
+html[data-theme="retro"] .global-rules label,
+html[data-theme="retro"] .custom-rules label,
+html[data-theme="retro"] .global-rules strong,
+html[data-theme="retro"] .custom-rules strong,
+html[data-theme="retro"] .guarantee-hint,
+html[data-theme="retro"] .status,
+html[data-theme="retro"] .stat-row small,
+html[data-theme="retro"] .preview-wrap summary,
+html[data-theme="retro"] .rd-badge,
+html[data-theme="retro"] .rd-gap,
+html[data-theme="retro"] .rd-last-label,
+html[data-theme="retro"] .rd-stat-l{font-size:.82rem}
+html[data-theme="retro"] .rd-stat-l,html[data-theme="retro"] .rd-last-label{letter-spacing:.02em}
+html[data-theme="retro"] .rd-badge{width:28px;height:28px}
+html[data-theme="retro"] .custom-sign-field,
+html[data-theme="retro"] .custom-sign,
+html[data-theme="retro"] .custom-match,
+html[data-theme="retro"] .custom-rules legend,
+html[data-theme="retro"] fieldset legend,
+html[data-theme="retro"] #install-banner .install-copy span,
+html[data-theme="retro"] #install-guide{font-size:.82rem}
+html[data-theme="retro"] #install-banner .install-copy strong{font-size:.94rem}
