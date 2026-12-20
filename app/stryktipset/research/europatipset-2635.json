@@ -1,33 +1,35 @@
 {
   "product": "Europatipset",
   "drawNumber": 2635,
-  "updatedAt": "2026-12-20T00:37:31+01:00",
+  "updatedAt": "2026-12-20T12:47:55+01:00",
   "overview": {
-    "summary": "Fyra matcher från Premier League, tre vardera från Serie A och La Liga, två från Bundesliga och toppmötet i Belgien. Spelstopp 14:59. Fyra matcher börjar 15:00 och en 15:30. För de åtta senare matcherna finns inga startelvor vid spelstopp.",
+    "summary": "Fyra matcher från Premier League, tre vardera från Serie A och La Liga, två från Bundesliga och toppmötet i Belgien. Spelstopp 14:59. Fyra matcher börjar 15:00 och en 15:30. För de åtta senare matcherna finns inga startelvor vid spelstopp. Inget tips har bytt tecken sedan nattens version, men folket har dragit sig ännu mer mot Torino och Union SG.",
     "points": [
       "Real Madrid, Brighton och Arsenal är de tre spikarna. Alla är något överspelade, men inget annat tecken är nära i oddsen.",
-      "Mest överspelade favoriter: Freiburg (70 % mot 48 % i oddsen), Atlético Madrid (65 % mot 48 %), Genoa (57 % mot 43 %), Torino (59 % mot 47 %) och Union SG (53 % mot 43 %).",
+      "Mest överspelade favoriter, folket mot oddsen: Freiburg (68 % mot 48 %), Atlético Madrid (63 % mot 47 %), Torino (62 % mot 46 %), Genoa (55 % mot 42 %) och Union SG (56 % mot 43 %).",
       "Svårast att tippa: Sunderland–Crystal Palace, Atalanta–Napoli, Getafe–Levante och Schalke–Mönchengladbach.",
+      "Chansstatistiken sticker ut i tre matcher: Napoli har varit bättre än Atalanta, Stuttgart skapar mer än Freiburg och Nottingham Forest har fått klart färre poäng än spelet förtjänat.",
       "Lägg helgarderingarna där folket är för säkert, främst Freiburg–Stuttgart, Celta–Atlético och Genoa–Udinese."
     ]
   },
   "skrall": [
-    "Celta hemma mot Atlético Madrid: 11 % av folket mot ca 25 % i oddsen. Atlético saknar Álvarez, Sørloth, Baena, Lookman och Hjulmand.",
-    "Stuttgart borta mot Freiburg: 14 % mot ca 27 %. Freiburg spelade i Litauen i torsdags medan Stuttgart var ledigt.",
-    "Udinese borta mot Genoa: 15 % mot ca 27 %. Genoa har inte vunnit på fyra matcher.",
-    "Club Brügge borta mot Union SG: 20 % mot ca 32 %.",
-    "Napoli borta mot Atalanta (25 % mot ca 36 %) och Levante borta mot Getafe (19 % mot ca 30 %)."
+    "Celta hemma mot Atlético Madrid: 12 % mot ca 25 % i oddsen. Atlético saknar Álvarez, Sørloth, Baena, Lookman och Hjulmand.",
+    "Stuttgart borta mot Freiburg: 15 % mot ca 27 %. Freiburg spelade i Litauen i torsdags medan Stuttgart var ledigt.",
+    "Udinese borta mot Genoa: 16 % mot ca 27 %. Genoa har inte vunnit på fyra matcher.",
+    "Club Brügge borta mot Union SG: 18 % mot ca 32 %. Brügge skapar mest av alla lag på kupongen.",
+    "Napoli borta mot Atalanta (25 % mot ca 37 %) och Levante borta mot Getafe (19 % mot ca 30 %)."
   ],
   "caveats": [
-    "Streck och odds är avlästa kl. 00:11 natten till söndag och rör sig fram till spelstopp 14:59. Kontrollera den officiella kupongen.",
+    "Streck och odds är avlästa hos Svenska Spel kl. 12:47 på söndagen och rör sig fram till spelstopp 14:59. Kontrollera den officiella kupongen.",
     "Skadelägena bygger på presskonferenser och förhandsartiklar, inte på startelvor.",
-    "Källorna går isär om De Bruyne, Anguissa och Rrahmani (Napoli), Østigård (Genoa), Sadiki (Sunderland) och Union SG:s skadelista.",
+    "Källorna går isär om Anguissa och Rrahmani (Napoli), Østigård (Genoa), Ballard, Le Fée, Isidor och Sadiki (Sunderland), Djené, Carvajal och Mangala (Getafe) samt Union SG:s skadelista.",
+    "xG kommer från Svenska Spel. Målsnitten är räknade på resultaten, eftersom Svenska Spels egna målsnitt avviker från resultaten för några av lagen.",
     "Placeringarna räknar in lördagens matcher. Därför kan till exempel Brighton, Freiburg och Stuttgart stå en placering högre i förhandsartiklar.",
     "Brighton, Everton, Atalanta, Getafe, Freiburg och Real Madrid spelade i torsdags och kan rotera."
   ],
   "sources": [
+    "Svenska Spel (streck, odds, xG och inbördes möten)",
     "ESPN (resultat, tabeller och inbördes möten)",
-    "Probet och epto.se (streck och odds)",
     "The False 9",
     "Sports Mole",
     "The Hard Tackle",
@@ -38,7 +40,15 @@
     "Comunio Magazin",
     "Schalke Total",
     "La DH",
-    "Voetbalkrant"
+    "Voetbalkrant",
+    "Racing Post",
+    "Crystal Palace FC",
+    "LaPresse",
+    "Eurosport Italia",
+    "LigaInsider",
+    "Asesorías Fantasy",
+    "hurbra.se",
+    "Voetbalprimeur"
   ],
   "matches": [
     {
@@ -48,9 +58,9 @@
       "kickoff": "2026-12-20T17:30:00+01:00",
       "tip": {
         "sign": "1",
-        "why": "Spik. Arsenal är obesegrade hemma i ligan och United har inte vunnit borta eller hållit nollan i serien."
+        "why": "Det är svårt att tänka sig ett tydligare läge på kupongen. Arsenal leder ligan, har tagit 19 av 21 möjliga poäng på Emirates och släpper till chanser för drygt ett mål per match. United reser dit utan en enda bortaseger i ligan och har inte hållit nollan på hela säsongen.\n\nDet som talar emot är att United faktiskt skapar en del. Deras förväntade mål ligger nästan i nivå med Arsenals, så problemet har varit avsluten och försvaret snarare än spelet. Arsenal har dessutom släppt in mål i sju raka matcher, och Saka är borta. Men med fyra spelare säkert borta och tre osäkra in i det sista hos United är det mycket som ska stämma för en skräll.\n\nFolket är något för förtjust i ettan jämfört med oddsen, men det är inte här värdet ska letas. Spik."
       },
-      "summary": "Serieledaren möter nittonde laget. Arsenal bröt en svit på sex matcher utan seger med 4–1 mot Bournemouth, medan United föll i bottenmötet mot Crystal Palace.",
+      "summary": "Serieledaren möter nittonde laget. Arsenal bröt en svit på sex matcher utan seger med 4–1 mot Bournemouth, medan United föll i bottenmötet mot Crystal Palace. Skillnaden i tabellen är 23 poäng och det är framför allt bakåt den syns: Arsenal har släppt in 12 mål, United 32. United skapar mer än placeringen antyder men har varit svaga i avsluten.",
       "form": {
         "home": {
           "name": "Arsenal",
@@ -58,7 +68,7 @@
           "points": "34",
           "record": "10V 4O 1F",
           "last": "VOOOO",
-          "text": "Hemma 6V 1O 0F med 16–5 i mål. Fyra raka kryss i ligan före 4–1 mot Bournemouth senast. Förlorade 2–4 hemma mot Real Madrid i Champions League den 9 december."
+          "text": "Hemma 6V 1O 0F med 16–5 i mål. Fyra raka kryss i ligan före 4–1 mot Bournemouth senast. Förlorade 2–4 hemma mot Real Madrid i Champions League den 9 december. Laget skapar chanser för 1,86 mål per match och släpper till för 1,04. Arsenal har dock släppt in mål i sju raka matcher i alla tävlingar."
         },
         "away": {
           "name": "Manchester United",
@@ -66,17 +76,18 @@
           "points": "11",
           "record": "2V 5O 8F",
           "last": "FVFFF",
-          "text": "Borta 0V 3O 5F med 6–16 i mål. Ligasegrarna har kommit mot nykomlingarna Ipswich och Coventry. Skjuter mest i serien men är svaga i avsluten."
+          "text": "Borta 0V 3O 5F med 6–16 i mål. Ligasegrarna har kommit mot nykomlingarna Ipswich och Coventry. Skjuter mest i serien men är svaga i avsluten. Har inte hållit nollan i ligan på hela säsongen och har hamnat i underläge i elva av femton matcher. Chanserna har räckt till 1,8 förväntade mål per match."
         }
       },
       "injuries": {
         "home": [
-          "Bukayo Saka: närmar sig träning, men matchen kommer troligen för tidigt",
-          "Martin Zubimendi (hamstring): sent beslut"
+          "Bukayo Saka (lår) saknas; väntas i träning igen före jul",
+          "Martin Zubimendi (hamstring): har tränat i veckan, sent beslut"
         ],
         "away": [
           "Leny Yoro, Carlos Baleba, Manuel Ugarte och Benjamin Sesko saknas",
-          "Matthijs de Ligt, Lisandro Martinez och Matheus Cunha är osäkra och bedöms sent"
+          "Matthijs de Ligt, Lisandro Martinez och Matheus Cunha missade matchen mot Crystal Palace och bedöms sent",
+          "Ayden Heaven är klar för spel efter en misstänkt hjärnskakning"
         ]
       },
       "news": [
@@ -88,7 +99,7 @@
         "odds": [
           1.38,
           5.75,
-          8.0
+          8
         ],
         "implied": [
           71,
@@ -105,8 +116,30 @@
       "sources": [
         "Arsenal FC",
         "The Hard Tackle",
-        "ESPN (resultat och tabell)"
-      ]
+        "ESPN (resultat och tabell)",
+        "Svenska Spel",
+        "HEAVY",
+        "Sports Mole"
+      ],
+      "goals": {
+        "home": {
+          "xg": 1.86,
+          "xgc": 1.04,
+          "scored": 1.67,
+          "conceded": 0.8,
+          "h2h": 1.4,
+          "venue": 2.29
+        },
+        "away": {
+          "xg": 1.8,
+          "xgc": 1.78,
+          "scored": 1.27,
+          "conceded": 2.13,
+          "h2h": 1.0,
+          "venue": 0.75
+        },
+        "note": "xG och xGC per match från Svenska Spel. Målsnitten är räknade på ligaresultaten. Ett cupmöte ingår."
+      }
     },
     {
       "no": 2,
@@ -115,9 +148,9 @@
       "kickoff": "2026-12-20T15:00:00+01:00",
       "tip": {
         "sign": "1",
-        "why": "Spik. Brighton har seriens tätaste försvar, och Ipswich har inte vunnit på nio ligamatcher."
+        "why": "Brighton har släppt in tre mål på sju hemmamatcher i ligan och möter ett lag som har förlorat sex av åtta på bortaplan. Ipswich låg dessutom under med tre mål redan efter nio minuter senast, och i veckan har det gått sjukdom i truppen. Det mesta pekar åt samma håll.\n\nFrågetecknet är benen. Brighton spelade i Aten i torsdags, och i början av december blev det två raka 0–0 i ligan, så målen kommer inte alltid av sig själva. Å andra sidan vilades sex startspelare mot Panathinaikos, så de som går ut på söndagen bör vara ganska pigga. Dunk och Mitoma saknas, men de har varit borta ett tag.\n\nIpswich kan mycket väl ligga lågt och göra det segt i en halvtimme. Släpper det första målet kan det ändå bli en rätt bekväm eftermiddag. Spik, även om ettan är något överspelad."
       },
-      "summary": "Brighton har bara släppt in tre mål på sju hemmamatcher i ligan. Frågetecknet är orken efter torsdagens Europamatch i Aten.",
+      "summary": "Brighton har bara släppt in tre mål på sju hemmamatcher i ligan. Ipswich har inte vunnit på nio ligamatcher och har en bortaseger på hela säsongen. Frågetecknet är orken efter torsdagens Europamatch i Aten, men sex ordinarie spelare vilades där. Även chansstatistiken ger Brighton ett stort övertag, med dubbelt så många förväntade mål per match som Ipswich.",
       "form": {
         "home": {
           "name": "Brighton",
@@ -125,7 +158,7 @@
           "points": "27",
           "record": "8V 3O 4F",
           "last": "VOOFF",
-          "text": "Hemma 5V 1O 1F med 17–3 i mål. 2–1 mot Everton senast, efter två raka 0–0. Bara 11 insläppta mål totalt."
+          "text": "Hemma 5V 1O 1F med 17–3 i mål. 2–1 mot Everton senast, efter två raka 0–0. Bara 11 insläppta mål totalt. Skapar chanser för drygt två mål per match. Borta mot Panathinaikos i torsdags blev det 1–1."
         },
         "away": {
           "name": "Ipswich",
@@ -133,14 +166,15 @@
           "points": "12",
           "record": "3V 3O 9F",
           "last": "FFFOF",
-          "text": "Borta 1V 1O 6F med 10–19 i mål. Låg under med tre mål redan efter nio minuter mot Newcastle senast (0–3)."
+          "text": "Borta 1V 1O 6F med 10–19 i mål. Låg under med tre mål redan efter nio minuter mot Newcastle senast (0–3). Skapar chanser för bara ett mål per match och släpper in drygt två."
         }
       },
       "injuries": {
         "home": [
           "Lewis Dunk (höftböjare) saknas",
           "Kaoru Mitoma, Malick Yalcouyé, Evan Ferguson och Zadok Yohanna saknas",
-          "Pascal Struijk är osäker men väntas kunna spela; Stefanos Tzimas är tveksam"
+          "Stefanos Tzimas saknar matchform efter sin knäskada och väntas inte spela",
+          "Pascal Struijk har en mindre känning men väntas kunna spela; Mats Wieffer är osäker enligt Sports Mole"
         ],
         "away": [
           "Darnell Furlong (knä) och Exequiel Palacios (hamstring) saknas",
@@ -154,27 +188,49 @@
       "h2h": "Brighton vann 2–0 borta och spelade 0–0 hemma när lagen möttes i Premier League 2024/25.",
       "market": {
         "odds": [
-          1.33,
-          6.0,
-          10.0
+          1.3,
+          6.25,
+          10.5
         ],
         "implied": [
-          74,
+          75,
           16,
-          10
+          9
         ],
         "streck": [
-          83,
-          12,
+          82,
+          13,
           5
         ],
-        "note": "Ettan är överspelad med knappt tio procentenheter."
+        "note": "Ettan är något överspelad. Oddset har sjunkit sedan i natt."
       },
       "sources": [
         "The False 9",
         "The Hard Tackle",
-        "ESPN (resultat och tabell)"
-      ]
+        "ESPN (resultat och tabell)",
+        "Svenska Spel",
+        "Sports Mole",
+        "The Football Faithful"
+      ],
+      "goals": {
+        "home": {
+          "xg": 2.04,
+          "xgc": 1.35,
+          "scored": 1.87,
+          "conceded": 0.73,
+          "h2h": 0.6,
+          "venue": 2.43
+        },
+        "away": {
+          "xg": 1.01,
+          "xgc": 1.89,
+          "scored": 1.2,
+          "conceded": 2.07,
+          "h2h": 0.4,
+          "venue": 1.25
+        },
+        "note": "xG och xGC per match från Svenska Spel. Målsnitten är räknade på ligaresultaten. Tre av mötena är från 2015–2017."
+      }
     },
     {
       "no": 3,
@@ -183,9 +239,9 @@
       "kickoff": "2026-12-20T15:00:00+01:00",
       "tip": {
         "sign": "1",
-        "why": "Svagt favoritskap för Forest. Halvgardera med en X: Forest har kryssat tre raka och är ofta mållösa hemma."
+        "why": "Här ska man inte vänta sig någon målfest. Forest har gått mållösa från fem av sju hemmamatcher och Everton gör i snitt 0,75 mål borta. Samtidigt har Forest fått ut klart mindre än spelet förtjänat: räknat på chanserna borde laget ligga på övre halvan, inte på femtonde plats.\n\nDet är skälet till att ettan ändå får förtroendet. Forest har kryssat tre raka och är svårslagna, och Everton är utan seger på fem ligamatcher. Men avstängde Murillo är ett tungt avbräck och Chris Wood saknas längst fram. Everton har vunnit fyra av de fem senaste mötena, så det är ingen motståndare som brukar passa Forest.\n\nOddsen och folket är ganska överens om läget, så det finns inget uppenbart fynd. Halvgardera med ett X, för 0–0 eller 1–1 ligger nära till hands. Har man råd är det också en rimlig helgardering."
       },
-      "summary": "Två målsnåla lag i tabellens nedre halva. Everton har en bortaseger på åtta försök, men Forest har gått mållösa från fem av sju hemmamatcher.",
+      "summary": "Två målsnåla lag i tabellens nedre halva. Everton har en bortaseger på åtta försök, men Forest har gått mållösa från fem av sju hemmamatcher. Forest har samtidigt fått klart färre poäng än chanserna motiverar: enligt Svenska Spels beräkning borde laget ligga runt 24 poäng i stället för 15. Murillos avstängning försvagar ett försvar som annars har hållit ihop.",
       "form": {
         "home": {
           "name": "Nottingham Forest",
@@ -193,7 +249,7 @@
           "points": "15",
           "record": "3V 6O 6F",
           "last": "OOOVF",
-          "text": "Hemma 2V 2O 3F med 6–6 i mål. Alla sex hemmamålen kom i segrarna mot Manchester City (3–1) och Chelsea (3–2). 2–2 i Sunderland senast."
+          "text": "Hemma 2V 2O 3F med 6–6 i mål. Alla sex hemmamålen kom i segrarna mot Manchester City (3–1) och Chelsea (3–2). 2–2 i Sunderland senast. Laget har varit klart bättre än poängen visar, och chanserna pekar mot en plats på övre halvan. Avsluten är det stora problemet."
         },
         "away": {
           "name": "Everton",
@@ -201,7 +257,7 @@
           "points": "18",
           "record": "4V 6O 5F",
           "last": "FOFOF",
-          "text": "Borta 1V 3O 4F med 6–13 i mål. Utan seger på fem ligamatcher, senast 1–2 mot Brighton. Vann 4–0 mot Fleetwood i ligacupen i torsdags."
+          "text": "Borta 1V 3O 4F med 6–13 i mål. Utan seger på fem ligamatcher, senast 1–2 mot Brighton. Vann 4–0 mot Fleetwood i ligacupen i torsdags. Släpper till chanser för 1,68 mål per match, mer än Forest. Har vunnit fyra av de fem senaste mötena med Forest."
         }
       },
       "injuries": {
@@ -213,37 +269,58 @@
         ],
         "away": [
           "Christian Nørgaard (hälsena) saknas",
-          "Hayden Hackney har en smäll och är ett sent beslut"
+          "Hayden Hackney har en smäll och är ett sent beslut",
+          "Jarrad Branthwaite är tillgänglig efter att ha vilats"
         ]
       },
       "news": [
         "Murillo hade startat säsongens samtliga 15 ligamatcher. Nikola Milenkovic är närmast att ersätta.",
         "Thierno Barry gjorde två mål i cupen och är uppe i 13 mål för säsongen i alla tävlingar."
       ],
-      "h2h": "Everton vann båda mötena förra säsongen: 3–0 hemma och 2–0 på City Ground.",
+      "h2h": "Everton har vunnit fyra av de fem senaste mötena. Förra säsongen blev det 3–0 hemma och 2–0 på City Ground.",
       "market": {
         "odds": [
           2.23,
-          3.5,
-          3.5
+          3.4,
+          3.55
         ],
         "implied": [
           44,
-          28,
+          29,
           28
         ],
         "streck": [
-          45,
+          47,
           30,
-          25
+          23
         ],
-        "note": "Streck och odds följs åt, så inget tecken sticker ut."
+        "note": "Ettan är lätt överspelad och tvåan lätt underspelad."
       },
       "sources": [
         "The False 9",
         "The Sports Bank",
-        "ESPN (resultat och tabell)"
-      ]
+        "ESPN (resultat och tabell)",
+        "Svenska Spel"
+      ],
+      "goals": {
+        "home": {
+          "xg": 1.7,
+          "xgc": 1.38,
+          "scored": 1.0,
+          "conceded": 1.33,
+          "h2h": 0.4,
+          "venue": 0.86
+        },
+        "away": {
+          "xg": 1.45,
+          "xgc": 1.68,
+          "scored": 1.13,
+          "conceded": 1.4,
+          "h2h": 1.6,
+          "venue": 0.75
+        },
+        "note": "xG och xGC per match från Svenska Spel. Målsnitten är räknade på ligaresultaten."
+      }
     },
     {
       "no": 4,
@@ -252,9 +329,9 @@
       "kickoff": "2026-12-20T15:00:00+01:00",
       "tip": {
         "sign": "1",
-        "why": "Knapp favorit på hemmaplan men mycket osäkert med Sunderlands skadeläge. Helgardera om möjligt, annars 12."
+        "why": "Två lag i akut behov av poäng, och ingen av dem i gott skick. Sunderland har gjort fyra mål på sju hemmamatcher och saknar flera tongivande spelare. Palace har släppt in flest mål i ligan men har fått bättre fart under Thomas Frank och är obesegrade på fyra matcher.\n\nDet lilla övertaget till Sunderland handlar om hemmaplan och om att Palace försvar faktiskt är så svagt som siffrorna säger. Laget släpper till chanser för över två mål per match. Brobbey och Hume väntas dessutom tillbaka i startelvan efter cupmatchen. Emot talar att Palace vann just den matchen med 1–0 i onsdags, och att Mateta gjorde båda målen mot Manchester United i förra omgången.\n\nDet är en match där sena lagbesked kan vända på favoritskapet, särskilt om Ballard och Le Fée trots allt kan spela. Folket spelar ettan något försiktigare än oddsen. Helgardera om möjligt, annars 12."
       },
-      "summary": "Bottenmöte med bara två poäng mellan lagen. Palace slog Sunderland med 1–0 i ligacupen i onsdags och är obesegrade på fyra matcher, men har seriens sämsta försvar.",
+      "summary": "Bottenmöte med bara två poäng mellan lagen. Palace slog Sunderland med 1–0 i ligacupen i onsdags och är obesegrade på fyra matcher, men har seriens sämsta försvar. Sunderland har å sin sida bara gjort tolv ligamål och dras med en lång skadelista. Båda lagen väntas ställa upp med starkare elvor än i cupen.",
       "form": {
         "home": {
           "name": "Sunderland",
@@ -262,7 +339,7 @@
           "points": "13",
           "record": "3V 4O 8F",
           "last": "OVFFO",
-          "text": "Hemma 2V 2O 3F med 4–8 i mål. Fyra poäng på de två senaste ligamatcherna, bland annat 1–0 borta mot Newcastle. Bara 12 gjorda ligamål."
+          "text": "Hemma 2V 2O 3F med 4–8 i mål. Fyra poäng på de två senaste ligamatcherna, bland annat 1–0 borta mot Newcastle. Bara 12 gjorda ligamål. Chanserna har räckt till fler poäng än vad laget fått ut, men avsluten har svikit. Föll med 0–1 mot Palace i cupen i onsdags."
         },
         "away": {
           "name": "Crystal Palace",
@@ -270,48 +347,74 @@
           "points": "11",
           "record": "3V 2O 10F",
           "last": "VOFFF",
-          "text": "Borta 1V 2O 5F med 9–19 i mål. 2–1 mot Manchester United och 3–3 mot Aston Villa senast. 36 insläppta är flest i ligan."
+          "text": "Borta 1V 2O 5F med 9–19 i mål. 2–1 mot Manchester United och 3–3 mot Aston Villa senast. 36 insläppta är flest i ligan. Släpper till chanser för 2,27 mål per match. Formkurvan pekar ändå uppåt, med fyra raka matcher utan förlust i alla tävlingar."
         }
       },
       "injuries": {
         "home": [
-          "Granit Xhaka, Daniel Ballard, Enzo Le Fée, Omar Alderete och Alan Browne uppges saknas",
-          "Wilson Isidor och Chemsdine Talbi saknas",
-          "Noah Sadiki (vad) är osäker; uppgifterna går isär"
+          "Granit Xhaka, Alan Browne (fotled), Chemsdine Talbi (hamstring) och Romaine Mundle (knä) saknas",
+          "Omar Alderete är sjuk enligt Sports Mole",
+          "Daniel Ballard, Enzo Le Fée, Wilson Isidor och Noah Sadiki: borta enligt Sports Mole, tveksamma enligt Racing Post",
+          "Brian Brobbey och Trai Hume väntas tillbaka i startelvan"
         ],
         "away": [
-          "Ismaïla Sarr (ljumske) kommer troligen inte till spel",
-          "Chadi Riad, Quinten Timber och Tyrick Mitchell saknas"
+          "Quinten Timber (fotled) och Honest Ahanor (hamstring) saknas flera veckor",
+          "Ismaïla Sarr (ljumske) har börjat löpa men tränar inte med laget",
+          "Tyrick Mitchell är på bättringsvägen men söndagen kommer troligen för tidigt",
+          "Chadi Riad är långtidsskadad; Cheick Doucouré har en mindre skada"
         ]
       },
       "news": [
         "Thomas Frank har fått fart på Palace sedan han tog över som tränare.",
-        "Jean-Philippe Mateta gjorde båda målen mot Manchester United."
+        "Jean-Philippe Mateta gjorde båda målen mot Manchester United.",
+        "Thomas Frank bekräftade på presskonferensen att cupsegern kostade: Timber stukade foten och blir borta i två till tre veckor."
       ],
       "h2h": "Palace vann cupmötet 1–0 den 16 december. I ligan förra säsongen vann Sunderland 2–1 hemma och spelade 0–0 borta.",
       "market": {
         "odds": [
-          2.35,
-          3.55,
-          3.2
+          2.43,
+          3.5,
+          3.1
         ],
         "implied": [
-          42,
+          40,
           28,
-          31
+          32
         ],
         "streck": [
-          38,
+          37,
           29,
-          33
+          34
         ],
-        "note": "En av få matcher där ettan är svagt underspelad."
+        "note": "En av få matcher där ettan är svagt underspelad. Oddset på Sunderland har stigit sedan i natt."
       },
       "sources": [
         "Sports Mole",
         "Khel Now",
-        "ESPN (resultat och tabell)"
-      ]
+        "ESPN (resultat och tabell)",
+        "Svenska Spel",
+        "Crystal Palace FC",
+        "Racing Post"
+      ],
+      "goals": {
+        "home": {
+          "xg": 1.31,
+          "xgc": 1.6,
+          "scored": 0.8,
+          "conceded": 1.53,
+          "h2h": 1.6,
+          "venue": 0.57
+        },
+        "away": {
+          "xg": 1.16,
+          "xgc": 2.27,
+          "scored": 1.33,
+          "conceded": 2.4,
+          "h2h": 1.0,
+          "venue": 1.12
+        },
+        "note": "xG och xGC per match från Svenska Spel. Målsnitten är räknade på ligaresultaten. Cupmötet i onsdags ingår."
+      }
     },
     {
       "no": 5,
@@ -320,9 +423,9 @@
       "kickoff": "2026-12-20T20:45:00+01:00",
       "tip": {
         "sign": "1",
-        "why": "Jämnt i oddsen. Halvgardera med en 2:a: Napoli är tydligt underspelade och släpper in lite."
+        "why": "Kvällsmatchen i Bergamo kan bli hur öppen som helst. Atalanta har inte förlorat på fem ligamatcher och gör drygt två mål per match hemma, men släpper också in nästan lika många. Napoli är motsatsen: bra på att stänga till, trögt framåt och med bara tre mål på de fem senaste ligamatcherna.\n\nAtt det lutar åt Atalanta beror på formen och på Napolis långa skadelista. Meret, Buongiorno, Beukema och Neres är borta, och De Bruyne väntas inte starta. Men sett till chanserna har Napoli varit det bättre laget över säsongen, med klart färre förväntade insläppta mål. Båda lagen har spelat i veckan, så vilan skiljer bara ett dygn.\n\nOddsen säger nästan 50–50 mellan lagen, men folket spelar Atalanta ungefär dubbelt så mycket. Där finns värdet. Halvgardera med en 2:a, och gardera hellre här än på matcherna där favoriten är tydlig."
       },
-      "summary": "Två poäng skiljer lagen. Atalanta har tre segrar och två kryss på de fem senaste i ligan, Napoli har svårt att göra mål och många skador.",
+      "summary": "Två poäng skiljer lagen. Atalanta har tre segrar och två kryss på de fem senaste i ligan, medan Napoli har svårt att göra mål och många skador. Lagen är varandras motsatser: Atalantas matcher är målrika åt båda håll, Napoli släpper till minst av de sex Serie A-lagen på kupongen men får liten utdelning framåt. Oddsen är nästan jämna.",
       "form": {
         "home": {
           "name": "Atalanta",
@@ -330,7 +433,7 @@
           "points": "22",
           "record": "6V 4O 5F",
           "last": "VOVOV",
-          "text": "Hemma 4V 2O 2F med 18–15 i mål. 3–0 mot Genoa och 2–2 borta mot serieledande Lazio senast. Vann 4–0 mot Mjällby i Conference League i torsdags."
+          "text": "Hemma 4V 2O 2F med 18–15 i mål. 3–0 mot Genoa och 2–2 borta mot serieledande Lazio senast. Vann 4–0 mot Mjällby i Conference League i torsdags. Skapar och släpper till ungefär lika mycket, vilket gör matcherna öppna. Räknat på chanserna ligger laget några placeringar för högt."
         },
         "away": {
           "name": "Napoli",
@@ -338,19 +441,20 @@
           "points": "20",
           "record": "5V 5O 5F",
           "last": "OFOVO",
-          "text": "Borta 2V 2O 3F med 9–8 i mål. Bara tre gjorda mål på de fem senaste ligamatcherna. Åkte ur Coppa Italia mot Fiorentina i onsdags."
+          "text": "Borta 2V 2O 3F med 9–8 i mål. Bara tre gjorda mål på de fem senaste ligamatcherna. Åkte ur Coppa Italia mot Fiorentina i onsdags. Släpper till chanser för bara 1,2 mål per match. Räknat på chanserna borde laget ligga omkring sjätte plats."
         }
       },
       "injuries": {
         "home": [
           "Marco Carnesecchi (knä) saknas; Marco Sportiello vaktar målet",
-          "Isak Hien är på väg tillbaka men osäker",
-          "Franck Kessié och Giacomo Raspadori är osäkra"
+          "Isak Hien är på väg tillbaka men finns inte med i någon trolig startelva",
+          "Franck Kessié var tveksam i fredags men väntas starta; Giacomo Raspadori är osäker"
         ],
         "away": [
           "Alex Meret, Sam Beukema, Alessandro Buongiorno, Antonio Vergara, David Neres och Giovane saknas",
-          "Kevin De Bruyne (fotled): borta enligt Sky, tveksam enligt DAZN",
-          "Frank Anguissa är osäker; uppgifterna om Amir Rrahmani går isär"
+          "Kevin De Bruyne (fotled) väntas inte starta",
+          "Frank Anguissa: startar enligt LaPresse, tveksam enligt DAZN, borta enligt Eurosport",
+          "Amir Rrahmani: startar enligt DAZN, inte enligt LaPresse och Eurosport"
         ]
       },
       "news": [
@@ -362,27 +466,49 @@
       "market": {
         "odds": [
           2.5,
-          3.95,
-          2.7
+          4,
+          2.65
         ],
         "implied": [
           39,
-          25,
-          36
+          24,
+          37
         ],
         "streck": [
-          46,
-          29,
+          48,
+          27,
           25
         ],
-        "note": "Napoli är underspelade med elva procentenheter."
+        "note": "Napoli är underspelade med 12 procentenheter."
       },
-      "upset": "Napoli vinner: 25 % av folket mot ca 36 % i oddsen.",
+      "upset": "Napoli vinner: 25 % av folket mot ca 37 % i oddsen.",
       "sources": [
         "DAZN Italia",
         "Sky Sport Italia",
-        "ESPN (resultat och tabell)"
-      ]
+        "ESPN (resultat och tabell)",
+        "Svenska Spel",
+        "LaPresse",
+        "Eurosport Italia"
+      ],
+      "goals": {
+        "home": {
+          "xg": 1.76,
+          "xgc": 1.8,
+          "scored": 1.87,
+          "conceded": 1.8,
+          "h2h": 2.2,
+          "venue": 2.25
+        },
+        "away": {
+          "xg": 1.8,
+          "xgc": 1.2,
+          "scored": 1.33,
+          "conceded": 1.07,
+          "h2h": 1.4,
+          "venue": 1.29
+        },
+        "note": "xG och xGC per match från Svenska Spel. Målsnitten är räknade på ligaresultaten."
+      }
     },
     {
       "no": 6,
@@ -391,9 +517,9 @@
       "kickoff": "2026-12-20T18:00:00+01:00",
       "tip": {
         "sign": "1",
-        "why": "Genoa är favoriter mot jumbon men klart överspelade. Helgardera om möjligt, annars 1X."
+        "why": "Jumbon kommer på besök, och det är lätt att sätta en snabb etta. Riktigt så enkelt är det inte. Genoa har inte vunnit på fyra matcher, har släppt in nio mål på de tre senaste ligamatcherna och saknar Lorenzo Colombo resten av säsongen. Laget skapar dessutom minst av alla tre hemmalagen i Serie A på kupongen.\n\nUdinese ligger sist av en anledning, med 33 insläppta mål och en seger på tio ligamatcher. Men chansmässigt är skillnaden mellan lagen liten, och gästerna har vilat i nio dagar. I mars vann de med 2–0 på samma arena. Att Genoa ändå får ettan beror på hemmaplan och på att Udineses försvar läcker så mycket att även ett blekt anfall bör få sina lägen.\n\nFolket är betydligt säkrare på Genoa än vad oddsen är, och tvåan är klart underspelad. Helgardera om möjligt, annars 1X. En spik här är att be om bekymmer."
       },
-      "summary": "Udinese ligger sist, men Genoa har inte vunnit på fyra matcher i alla tävlingar och saknar Lorenzo Colombo resten av säsongen.",
+      "summary": "Udinese ligger sist, men Genoa har inte vunnit på fyra matcher i alla tävlingar och saknar Lorenzo Colombo resten av säsongen. Båda lagen skapar lite och släpper till mycket, så skillnaden i spelet är mindre än de åtta poängen i tabellen. Udinese har haft nio dagars vila inför matchen. Milutin Osmajic väntas leda Genoas anfall.",
       "form": {
         "home": {
           "name": "Genoa",
@@ -401,7 +527,7 @@
           "points": "17",
           "record": "5V 2O 8F",
           "last": "FOFVF",
-          "text": "Hemma 3V 2O 3F med 10–12 i mål. 0–3 mot Atalanta, 2–2 mot Torino och 0–4 mot Inter i de tre senaste ligamatcherna."
+          "text": "Hemma 3V 2O 3F med 10–12 i mål. 0–3 mot Atalanta, 2–2 mot Torino och 0–4 mot Inter i de tre senaste ligamatcherna. Skapar chanser för knappt ett mål per match och saknar dessutom Colombo resten av säsongen."
         },
         "away": {
           "name": "Udinese",
@@ -409,13 +535,13 @@
           "points": "9",
           "record": "2V 3O 10F",
           "last": "FFVOF",
-          "text": "Borta 1V 2O 4F med 9–16 i mål. 2–3 hemma mot Frosinone senast. Enda segern på de tio senaste ligamatcherna kom mot Fiorentina (1–0)."
+          "text": "Borta 1V 2O 4F med 9–16 i mål. 2–3 hemma mot Frosinone senast. Enda segern på de tio senaste ligamatcherna kom mot Fiorentina (1–0). Släpper in 2,2 mål per match. Laget har skapat något mer än Genoa och har drygt sex poäng färre än chanserna motiverar."
         }
       },
       "injuries": {
         "home": [
           "Lorenzo Colombo (korsband) och Joi Nuredini saknas",
-          "Leo Østigård: tveksam enligt DAZN, borta till januari enligt Sky"
+          "Leo Østigård: tveksam enligt DAZN, borta till januari enligt Sky; finns inte med i någon trolig startelva"
         ],
         "away": [
           "Keinan Davis, Idrissa Gueye och Alessandro Zanoli saknas",
@@ -430,27 +556,49 @@
       "market": {
         "odds": [
           2.28,
-          3.25,
-          3.6
+          3.2,
+          3.55
         ],
         "implied": [
-          43,
+          42,
           30,
           27
         ],
         "streck": [
-          57,
-          28,
-          15
+          55,
+          29,
+          16
         ],
-        "note": "Ettan är överspelad med 14 procentenheter. Tvåan har bästa spelvärdet."
+        "note": "Ettan är överspelad med 13 procentenheter. Tvåan har bästa spelvärdet."
       },
-      "upset": "Udinese vinner: 15 % av folket mot ca 27 % i oddsen.",
+      "upset": "Udinese vinner: 16 % av folket mot ca 27 % i oddsen.",
       "sources": [
         "DAZN Italia",
         "Sky Sport Italia",
-        "ESPN (resultat och tabell)"
-      ]
+        "ESPN (resultat och tabell)",
+        "Svenska Spel",
+        "LaPresse",
+        "Eurosport Italia"
+      ],
+      "goals": {
+        "home": {
+          "xg": 0.95,
+          "xgc": 1.57,
+          "scored": 1.0,
+          "conceded": 1.67,
+          "h2h": 1.4,
+          "venue": 1.25
+        },
+        "away": {
+          "xg": 1.11,
+          "xgc": 1.87,
+          "scored": 1.07,
+          "conceded": 2.2,
+          "h2h": 0.6,
+          "venue": 1.29
+        },
+        "note": "xG och xGC per match från Svenska Spel. Målsnitten är räknade på ligaresultaten."
+      }
     },
     {
       "no": 7,
@@ -459,9 +607,9 @@
       "kickoff": "2026-12-20T15:00:00+01:00",
       "tip": {
         "sign": "1",
-        "why": "Torino är mest sannolika vinnare men överspelade och svaga hemma. Halvgardera med en X."
+        "why": "Torino är rimliga favoriter, men folket spelar ettan som om det vore ett topplag som tog emot. Laget har inte vunnit på sju ligamatcher och har förlorat fyra av sju hemma. Samtidigt såg det piggt ut i 3–3 borta mot Inter, och Simeone och Adams ger en tyngd längst fram som Cagliari saknar.\n\nFör Cagliari är målen det stora problemet: elva på femton matcher och bara ett på de fyra senaste. Nu är Mendy avstängd också, så Nzola får dra lasset. Ändå är det ett obekvämt bortalag. Tre av åtta bortamatcher har slutat med seger, och Cagliari vann båda mötena med Torino förra säsongen.\n\nComuzzos avstängning tvingar Torino att stuva om i backlinjen, och matchen lär avgöras på små marginaler. Ettan är det mest sannolika tecknet men ger dåligt betalt. Halvgardera med ett X, och ta gärna med tvåan om systemet tillåter."
       },
-      "summary": "Torino visade fin offensiv i 3–3 borta mot Inter men har inte vunnit på sju ligamatcher. Cagliari har gjort ett mål på de fyra senaste och saknar avstängde Mendy.",
+      "summary": "Torino visade fin offensiv i 3–3 borta mot Inter men har inte vunnit på sju ligamatcher. Cagliari har gjort ett mål på de fyra senaste och saknar avstängde Mendy. Lagen ligger intill varandra i tabellen, och även chansstatistiken är så gott som jämn. Cagliari har dessutom tagit nio av sina 17 poäng på bortaplan.",
       "form": {
         "home": {
           "name": "Torino",
@@ -469,7 +617,7 @@
           "points": "16",
           "record": "4V 4O 7F",
           "last": "OOFFO",
-          "text": "Hemma 2V 1O 4F med 9–13 i mål. Kryss i de två senaste matcherna: 3–3 mot Inter och 2–2 mot Genoa, båda borta."
+          "text": "Hemma 2V 1O 4F med 9–13 i mål. Kryss i de två senaste matcherna: 3–3 mot Inter och 2–2 mot Genoa, båda borta. Försvaret är bekymret, med 25 insläppta mål. Trots det har laget gjort nästan dubbelt så många mål som Cagliari."
         },
         "away": {
           "name": "Cagliari",
@@ -477,14 +625,14 @@
           "points": "17",
           "record": "5V 2O 8F",
           "last": "OFFFV",
-          "text": "Borta 3V 0O 5F med 8–16 i mål. 0–0 hemma mot Venezia senast efter tre raka förluster. Bara 11 ligamål på 15 matcher."
+          "text": "Borta 3V 0O 5F med 8–16 i mål. 0–0 hemma mot Venezia senast efter tre raka förluster. Bara 11 ligamål på 15 matcher. Tre av de fem segrarna har kommit borta. Laget har svårt att komma till avslut och saknar nu dessutom Mendy."
         }
       },
       "injuries": {
         "home": [
-          "Pietro Comuzzo är avstängd",
+          "Pietro Comuzzo är avstängd; Cömert väntas ersätta",
           "Rafik Belghali (axel) och Ricardo Rodríguez saknas",
-          "Målvakten Lucas Perri är tillbaka i träning enligt DAZN; tidigare i veckan var han mycket tveksam"
+          "Målvakten Lucas Perri är tillbaka och väntas starta"
         ],
         "away": [
           "Anfallaren Mendy är avstängd; M'Bala Nzola väntas ersätta",
@@ -493,33 +641,56 @@
         ]
       },
       "news": [
-        "Tränaren Ignazio Abate väntas återgå till trebackslinje i Torino."
+        "Tränaren Ignazio Abate väntas återgå till trebackslinje i Torino.",
+        "Giovanni Simeone och Ché Adams väntas bilda anfallspar i Torino."
       ],
-      "h2h": "Cagliari vann båda mötena förra säsongen med 2–1, även i Turin i december 2025.",
+      "h2h": "Cagliari vann båda mötena förra säsongen med 2–1, även i Turin i december 2025. Dessförinnan vann Torino med 2–0 hemma i januari 2025.",
       "market": {
         "odds": [
-          2.08,
-          3.35,
-          3.95
+          2.1,
+          3.4,
+          3.9
         ],
         "implied": [
-          47,
+          46,
           29,
           25
         ],
         "streck": [
-          59,
-          26,
-          15
+          62,
+          24,
+          14
         ],
-        "note": "Ettan är överspelad med tolv procentenheter."
+        "note": "Ettan är överspelad med 16 procentenheter och har fått fler spelare sedan i natt."
       },
-      "upset": "Cagliari tar poäng: X2 har 41 % av folket mot ca 54 % i oddsen.",
+      "upset": "Cagliari tar poäng: X2 har 38 % av folket mot ca 54 % i oddsen.",
       "sources": [
         "DAZN Italia",
         "Sky Sport Italia",
-        "ESPN (resultat och tabell)"
-      ]
+        "ESPN (resultat och tabell)",
+        "Svenska Spel",
+        "LaPresse",
+        "Eurosport Italia"
+      ],
+      "goals": {
+        "home": {
+          "xg": 1.09,
+          "xgc": 1.62,
+          "scored": 1.4,
+          "conceded": 1.67,
+          "h2h": 1.6,
+          "venue": 1.29
+        },
+        "away": {
+          "xg": 1.02,
+          "xgc": 1.78,
+          "scored": 0.73,
+          "conceded": 1.4,
+          "h2h": 1.6,
+          "venue": 1.0
+        },
+        "note": "xG och xGC per match från Svenska Spel. Målsnitten är räknade på ligaresultaten."
+      }
     },
     {
       "no": 8,
@@ -528,9 +699,9 @@
       "kickoff": "2026-12-20T16:15:00+01:00",
       "tip": {
         "sign": "2",
-        "why": "Atlético är bäst på bortaplan men saknar fem viktiga spelare och är kraftigt överspelade. Helgardera om möjligt, annars X2."
+        "why": "Atlético har vunnit sju av nio bortamatcher, så tvåan är logisk. Problemet är vilket Atlético som dyker upp. Julián Álvarez, Sørloth, Baena, Lookman och Hjulmand är alla borta, och försvaret har släppt in tio mål på de tre senaste ligamatcherna. Grimaldo är tillbaka, och Jonathan David får bära anfallet.\n\nCelta är å andra sidan inget lag i strålande form. Det har gått sju matcher utan seger, och både Aspas och Borja Iglesias saknas framåt, medan Febas är avstängd. Men laget är svårt att bli av med: åtta kryss är flest i ligan. De tre senaste mötena med Atlético har gett Celta en seger och två oavgjorda.\n\nFolket spelar Atlético långt hårdare än vad oddsen motiverar, och hemmasegern är ett av kupongens mest bortglömda tecken. Här är det värt att lägga en av helgarderingarna. Räcker det inte, ta X2."
       },
-      "summary": "Atlético har sju segrar på nio bortamatcher men bara en poäng på tre omgångar och ett decimerat anfall. Celta är också skadedrabbade och utan seger på sju matcher i alla tävlingar.",
+      "summary": "Atlético har sju segrar på nio bortamatcher men bara en poäng på tre omgångar och ett decimerat anfall. Celta är också skadedrabbade och utan seger på sju matcher i alla tävlingar. Atlético har tagit drygt nio poäng fler än chanserna motiverar, så siffrorna smickrar laget en aning. Grimaldo är tillbaka i truppen efter vila i cupen.",
       "form": {
         "home": {
           "name": "Celta de Vigo",
@@ -538,7 +709,7 @@
           "points": "14",
           "record": "2V 8O 6F",
           "last": "OFFFO",
-          "text": "Hemma 2V 3O 3F med 10–8 i mål. Förlorade mot Barcelona, Villarreal och Real Madrid innan det blev 1–1 borta mot Espanyol. Flest kryss i ligan."
+          "text": "Hemma 2V 3O 3F med 10–8 i mål. Förlorade mot Barcelona, Villarreal och Real Madrid innan det blev 1–1 borta mot Espanyol. Flest kryss i ligan. Skapar chanser för drygt ett mål per match och släpper till för knappt 1,6."
         },
         "away": {
           "name": "Atlético Madrid",
@@ -546,7 +717,7 @@
           "points": "35",
           "record": "11V 2O 4F",
           "last": "OFFVV",
-          "text": "Borta 7V 0O 2F med 18–9 i mål. 2–2 mot Valencia, 5–6 mot Betis och 1–2 mot Barcelona i de tre senaste."
+          "text": "Borta 7V 0O 2F med 18–9 i mål. 2–2 mot Valencia, 5–6 mot Betis och 1–2 mot Barcelona i de tre senaste. Har tagit drygt nio poäng fler än chanserna motiverar. Tio insläppta mål på de tre senaste ligamatcherna är ovanligt mycket."
         }
       },
       "injuries": {
@@ -556,9 +727,10 @@
           "Iago Aspas, Sebastián Cáceres, Álvaro Núñez, Carl Starfelt och Bernard Somuah saknas"
         ],
         "away": [
-          "Julián Álvarez (fot), Alexander Sørloth, Álex Baena och Ademola Lookman saknas",
+          "Julián Álvarez (fot) försökte träna men hade ont och är inte med",
+          "Alexander Sørloth, Álex Baena och Ademola Lookman saknas",
           "Morten Hjulmand (muskelskada): borta omkring tre veckor",
-          "Alejandro Grimaldo är tillbaka efter vila"
+          "Alejandro Grimaldo är tillbaka i truppen efter vila"
         ]
       },
       "news": [
@@ -568,28 +740,49 @@
       "h2h": "Celta vann senaste mötet 1–0 i Madrid i maj 2026. Förra mötet i Vigo slutade 1–1.",
       "market": {
         "odds": [
-          3.85,
-          3.55,
-          2.04
+          3.95,
+          3.45,
+          2.08
         ],
         "implied": [
           25,
-          27,
-          48
+          28,
+          47
         ],
         "streck": [
-          11,
-          24,
-          65
+          12,
+          25,
+          63
         ],
-        "note": "Tvåan är överspelad med 17 procentenheter och hemmasegern kraftigt underspelad."
+        "note": "Tvåan är överspelad med 16 procentenheter och hemmasegern kraftigt underspelad."
       },
-      "upset": "Celta vinner: 11 % av folket mot ca 25 % i oddsen.",
+      "upset": "Celta vinner: 12 % av folket mot ca 25 % i oddsen.",
       "sources": [
         "EFE via Infobae",
         "FútbolFantasy",
-        "ESPN (resultat och tabell)"
-      ]
+        "ESPN (resultat och tabell)",
+        "Svenska Spel",
+        "Demócrata"
+      ],
+      "goals": {
+        "home": {
+          "xg": 1.03,
+          "xgc": 1.58,
+          "scored": 0.88,
+          "conceded": 1.19,
+          "h2h": 0.6,
+          "venue": 1.25
+        },
+        "away": {
+          "xg": 1.72,
+          "xgc": 1.12,
+          "scored": 2.18,
+          "conceded": 1.29,
+          "h2h": 0.8,
+          "venue": 2.0
+        },
+        "note": "xG och xGC per match från Svenska Spel. Målsnitten är räknade på ligaresultaten."
+      }
     },
     {
       "no": 9,
@@ -598,9 +791,9 @@
       "kickoff": "2026-12-20T21:00:00+01:00",
       "tip": {
         "sign": "2",
-        "why": "Spik. Real Madrid har 16 poäng på de sju senaste ligamatcherna och ställer upp med starkast möjliga elva."
+        "why": "Real Madrid har inte råd med fler tapp om Barcelona ska gå att hämta in, och José Mourinho har agerat därefter. Nästan hela förstaelvan vilades i cupen i torsdags. Nu väntar ett utvilat lag med Mbappé, Bellingham och Courtois mot en nykomling som har två hemmasegrar.\n\nDeportivo ska ha respekt för sin höst. Laget har förlorat bara fem av sexton, Aubameyang väntas kunna spela och Riazor lär koka när Real Madrid kommer på ligabesök för första gången sedan 2017. Men Giménez är avstängd i backlinjen, och Barcelona visade nyligen med 5–1 vad som kan hända när ett topplag får fart.\n\nDet enda som stör är att Real Madrid förlorade överraskande mot Alavés för en tid sedan, så helt vattentätt är det aldrig. Oddsen har ändå dragits åt ytterligare under dygnet. Spik, och den säkraste på hela kupongen."
       },
-      "summary": "Real Madrid måste vinna för att hålla kontakt med Barcelona, som är elva poäng före med en match mer spelad. Deportivo har varit stabila som nykomling men har bara två hemmasegrar.",
+      "summary": "Real Madrid måste vinna för att hålla kontakt med Barcelona, som är elva poäng före med en match mer spelad. Deportivo har varit stabila som nykomling men har bara två hemmasegrar. Real Madrid gör 2,6 mål per match och släpper in mindre än ett. Nästan hela förstaelvan vilades i cupen i torsdags.",
       "form": {
         "home": {
           "name": "Deportivo",
@@ -608,7 +801,7 @@
           "points": "19",
           "record": "4V 7O 5F",
           "last": "OVFFO",
-          "text": "Hemma 2V 4O 2F med 10–12 i mål. 1–1 mot Athletic och 2–1 borta mot Racing Santander senast, efter 1–5 mot Barcelona."
+          "text": "Hemma 2V 4O 2F med 10–12 i mål. 1–1 mot Athletic och 2–1 borta mot Racing Santander senast, efter 1–5 mot Barcelona. Ungefär de poäng laget förtjänar sett till chanserna. Släpper till chanser för 1,45 mål per match."
         },
         "away": {
           "name": "Real Madrid",
@@ -616,7 +809,7 @@
           "points": "40",
           "record": "13V 1O 3F",
           "last": "VOVFV",
-          "text": "Borta 6V 1O 2F med 19–8 i mål. 5–0 mot Osasuna senast. Enda förlusten på de tio senaste ligamatcherna kom hemma mot Alavés (1–2)."
+          "text": "Borta 6V 1O 2F med 19–8 i mål. 5–0 mot Osasuna senast. Enda förlusten på de tio senaste ligamatcherna kom hemma mot Alavés (1–2). Skapar chanser för 2,3 mål per match och släpper till för ett. Vilade nästan hela förstaelvan i cupen i torsdags."
         }
       },
       "injuries": {
@@ -638,27 +831,48 @@
       "h2h": "Real Madrid har vunnit de fem senaste mötena, senast 1–0 i Riazor i försäsongsturneringen Teresa Herrera i augusti 2026.",
       "market": {
         "odds": [
-          13.0,
-          7.0,
-          1.24
+          16,
+          8,
+          1.2
         ],
         "implied": [
-          7,
-          14,
-          79
+          6,
+          12,
+          82
         ],
         "streck": [
-          5,
+          3,
           9,
-          86
+          88
         ],
-        "note": "Tvåan är lätt överspelad men ändå omgångens tydligaste favorit."
+        "note": "Tvåan är lätt överspelad men ändå omgångens tydligaste favorit. Oddset har sjunkit sedan i natt."
       },
       "sources": [
         "Europa Press via Infobae",
         "FútbolFantasy",
-        "ESPN (resultat och tabell)"
-      ]
+        "ESPN (resultat och tabell)",
+        "Svenska Spel",
+        "Comunio Magazine"
+      ],
+      "goals": {
+        "home": {
+          "xg": 1.06,
+          "xgc": 1.45,
+          "scored": 1.25,
+          "conceded": 1.5,
+          "h2h": 1.0,
+          "venue": 1.25
+        },
+        "away": {
+          "xg": 2.3,
+          "xgc": 1.02,
+          "scored": 2.59,
+          "conceded": 0.82,
+          "h2h": 4.0,
+          "venue": 2.11
+        },
+        "note": "xG och xGC per match från Svenska Spel. Målsnitten är räknade på ligaresultaten. Ett av mötena var en träningsmatch."
+      }
     },
     {
       "no": 10,
@@ -667,9 +881,9 @@
       "kickoff": "2026-12-20T18:30:00+01:00",
       "tip": {
         "sign": "1",
-        "why": "Svag favorit på hemmaplan. Helgardera om möjligt, annars 1X: båda lagen har svårt att vinna."
+        "why": "Två lag med samma poäng, samma oro och ungefär lika svårt att vinna. Getafe har gjort åtta ligamål på hela säsongen, alla hemma, och inte ett enda på de fem senaste matcherna i ligan. Levante har fyra kryss och fyra förluster borta. Det luktar en lång kväll med få chanser.\n\nGetafe får ettan för att laget trots allt är ett annat på hemmaplan, och 2–1 borta mot Ajax i torsdags bör ha gett lite luft. Samtidigt kostade resan kraft. Djené och Carvajal är tveksamma, Terrats saknas och Davinchi är avstängd. Levante har vilat i över en vecka och har en Ratkov som nyss gjorde hattrick.\n\nSett till chanserna är Levante lite bättre framåt men sämre bakåt, så skillnaden är verkligen liten. Krysset är rejält spelat medan bortasegern är underspelad. Helgardera om möjligt, annars 1X."
       },
-      "summary": "Två lag på 13 poäng runt nedflyttningsstrecket. Getafe har gjort åtta ligamål, alla hemma, och Levante är utan bortaseger.",
+      "summary": "Två lag på 13 poäng runt nedflyttningsstrecket. Getafe har gjort åtta ligamål, alla hemma, och Levante är utan bortaseger. Båda har tagit färre poäng än chanserna motiverar, men båda har också haft stora problem att avgöra matcher. Getafe har kort vila efter Europamatchen i Amsterdam medan gästerna är utvilade.",
       "form": {
         "home": {
           "name": "Getafe",
@@ -677,7 +891,7 @@
           "points": "13",
           "record": "3V 4O 9F",
           "last": "FFOFF",
-          "text": "Hemma 3V 3O 2F med 8–10 i mål. Ett poäng på de fem senaste ligamatcherna och mållösa i alla fem. Vann 2–1 borta mot Ajax i Conference League i torsdags."
+          "text": "Hemma 3V 3O 2F med 8–10 i mål. Ett poäng på de fem senaste ligamatcherna och mållösa i alla fem. Vann 2–1 borta mot Ajax i Conference League i torsdags. Har svårast av alla lag på kupongen att skapa chanser i ligan, med 0,86 förväntade mål per match."
         },
         "away": {
           "name": "Levante",
@@ -685,13 +899,14 @@
           "points": "13",
           "record": "2V 7O 7F",
           "last": "OFFOO",
-          "text": "Borta 0V 4O 4F med 4–11 i mål. 3–3 hemma mot Alavés senast, då Petar Ratkov gjorde tre mål."
+          "text": "Borta 0V 4O 4F med 4–11 i mål. 3–3 hemma mot Alavés senast, då Petar Ratkov gjorde tre mål. Skapar mer än Getafe men släpper till chanser för nästan två mål per match. Har inte spelat sedan den 12 december."
         }
       },
       "injuries": {
         "home": [
-          "Davinchi är avstängd; Juanmi och Christantus Uche saknas",
-          "Djené, Dani Carvajal, Ramón Terrats och Orel Mangala är osäkra och avgörs på matchdagen",
+          "Davinchi är avstängd; Juanmi, Christantus Uche och Ramón Terrats saknas",
+          "Djené och Dani Carvajal: borta enligt Comunio, tveksamma enligt andra källor",
+          "Orel Mangala är osäker; uppgifterna går isär",
           "Sebastián Boselli är tillbaka efter avstängning"
         ],
         "away": [
@@ -708,8 +923,8 @@
       "market": {
         "odds": [
           2.43,
-          3.25,
-          3.3
+          3.3,
+          3.25
         ],
         "implied": [
           40,
@@ -717,8 +932,8 @@
           30
         ],
         "streck": [
-          45,
-          36,
+          44,
+          37,
           19
         ],
         "note": "Krysset är överspelat. Bortasegern är det underspelade tecknet."
@@ -727,8 +942,30 @@
       "sources": [
         "FútbolFantasy",
         "Jornada Perfecta",
-        "ESPN (resultat och tabell)"
-      ]
+        "ESPN (resultat och tabell)",
+        "Svenska Spel",
+        "Comunio Magazine",
+        "Asesorías Fantasy"
+      ],
+      "goals": {
+        "home": {
+          "xg": 0.86,
+          "xgc": 1.58,
+          "scored": 0.5,
+          "conceded": 1.62,
+          "h2h": 1.2,
+          "venue": 1.0
+        },
+        "away": {
+          "xg": 1.23,
+          "xgc": 1.89,
+          "scored": 1.38,
+          "conceded": 1.88,
+          "h2h": 1.0,
+          "venue": 0.5
+        },
+        "note": "xG och xGC per match från Svenska Spel. Målsnitten är räknade på ligaresultaten. Ett cupmöte och en träningsmatch ingår."
+      }
     },
     {
       "no": 11,
@@ -737,9 +974,9 @@
       "kickoff": "2026-12-20T15:30:00+01:00",
       "tip": {
         "sign": "1",
-        "why": "Freiburg är bättre i år, men ettan är omgångens mest överspelade tecken. Helgardera om möjligt, annars 1X."
+        "why": "Freiburg är fyra i tabellen, obesegrade på sex ligamatcher och bra hemma. Stuttgart är elva och har släppt in fem mål mot Elversberg på den senaste bortaresan. Så långt är det inget konstigt med en etta, och hemmalaget har vunnit de fem senaste mötena mellan lagen.\n\nMen det här är kupongens mest överspelade tecken, och det finns skäl att bromsa. Freiburg spelade i Litauen i torsdags och Matanović har känning i foten. Stuttgart har haft en hel vecka på sig och skapar faktiskt fler förväntade mål per match än Freiburg. Laget har bara inte fått utdelning. Sitter avsluten en dag kan det bli jobbigt, särskilt om Undav eller Demirovic får fart.\n\nFörsvarsspelet är den stora skillnaden, och det räcker till en etta. Som spik är den däremot svår att försvara till de här procenten. Helgardera om möjligt, annars 1X."
       },
-      "summary": "Freiburg är obesegrade på sex ligamatcher och tio poäng före Stuttgart. Stuttgart har haft en hel vecka på sig, medan Freiburg spelade i Litauen i torsdags.",
+      "summary": "Freiburg är obesegrade på sex ligamatcher och tio poäng före Stuttgart. Stuttgart har haft en hel vecka på sig, medan Freiburg spelade i Litauen i torsdags. Framåt skapar lagen ungefär lika mycket, men Freiburg släpper till betydligt färre chanser. Hemmalaget har vunnit de fem senaste mötena.",
       "form": {
         "home": {
           "name": "Freiburg",
@@ -747,7 +984,7 @@
           "points": "27",
           "record": "8V 3O 2F",
           "last": "VOOVV",
-          "text": "Hemma 4V 2O 1F med 17–8 i mål. 4–1 borta mot Mainz senast. Vann 3–0 mot Kauno Zalgiris i Conference League i torsdags."
+          "text": "Hemma 4V 2O 1F med 17–8 i mål. 4–1 borta mot Mainz senast. Vann 3–0 mot Kauno Zalgiris i Conference League i torsdags. Har tagit några poäng fler än chanserna motiverar men släpper till lite bakåt, i snitt 1,18 förväntade mål."
         },
         "away": {
           "name": "Stuttgart",
@@ -755,13 +992,13 @@
           "points": "17",
           "record": "5V 2O 6F",
           "last": "VFOOV",
-          "text": "Borta 2V 1O 4F med 10–15 i mål. 2–1 mot Union Berlin senast, men 2–5 mot Elversberg i den senaste bortamatchen."
+          "text": "Borta 2V 1O 4F med 10–15 i mål. 2–1 mot Union Berlin senast, men 2–5 mot Elversberg i den senaste bortamatchen. Skapar chanser för drygt två mål per match, fler än Freiburg, men släpper till nästan lika mycket."
         }
       },
       "injuries": {
         "home": [
           "Florent Muslija (korsband) och Derry Scherhant (tå) saknas",
-          "Igor Matanovic (foten) missade torsdagens match men hoppas kunna spela"
+          "Igor Matanović (foten) missade torsdagens match och är osäker, men finns med i de troliga startelvorna"
         ],
         "away": [
           "Jeff Chabot (lår), Ramon Hendriks (fot) och Yanik Spalt saknas",
@@ -785,19 +1022,40 @@
           27
         ],
         "streck": [
-          70,
-          16,
-          14
+          68,
+          17,
+          15
         ],
-        "note": "Ettan är överspelad med 22 procentenheter, mest på kupongen."
+        "note": "Ettan är överspelad med 20 procentenheter, mest på kupongen."
       },
-      "upset": "Stuttgart vinner: 14 % av folket mot ca 27 % i oddsen.",
+      "upset": "Stuttgart vinner: 15 % av folket mot ca 27 % i oddsen.",
       "sources": [
         "Comunio Magazin",
         "Wochenblatt",
         "Goal.com",
-        "ESPN (resultat och tabell)"
-      ]
+        "ESPN (resultat och tabell)",
+        "Svenska Spel",
+        "LigaInsider"
+      ],
+      "goals": {
+        "home": {
+          "xg": 1.87,
+          "xgc": 1.18,
+          "scored": 2.15,
+          "conceded": 1.08,
+          "h2h": 1.4,
+          "venue": 2.43
+        },
+        "away": {
+          "xg": 2.08,
+          "xgc": 1.98,
+          "scored": 1.62,
+          "conceded": 1.77,
+          "h2h": 1.8,
+          "venue": 1.43
+        },
+        "note": "xG och xGC per match från Svenska Spel. Målsnitten är räknade på ligaresultaten. Ett cupmöte ingår."
+      }
     },
     {
       "no": 12,
@@ -806,9 +1064,9 @@
       "kickoff": "2026-12-20T19:30:00+01:00",
       "tip": {
         "sign": "1",
-        "why": "Schalke är svaga favoriter men har inte gjort ett enda hemmamål i ligan. Helgardera om möjligt, annars 1X."
+        "why": "Schalke har spelat sex hemmamatcher i ligan och inte gjort ett enda mål. Ändå är laget favorit, vilket säger en hel del om Gladbach. Gästerna ligger sist med en seger på tretton matcher och har släppt in 34 mål, varav nio på fasta situationer.\n\nSegern med 3–1 i Hamburg kan ha lossat något för Schalke, och elvan väntas bli ungefär densamma. Publiken lär trycka på från första minuten. Men Gladbach har börjat göra mål, med 2–2 mot Frankfurt och 3–3 mot Bremen nyligen, och Tim Kleindienst kan vara tillbaka från start. Räknat på chanserna är Gladbach till och med marginellt bättre än Schalke.\n\nEtt av lagen måste bryta sin svit, eller så blir det ett nervöst kryss som ingen har nytta av. Ettan är ett svagt förstahandsval. Helgardera om möjligt, annars 1X, och glöm inte att tvåan är lågt spelad."
       },
-      "summary": "Kellermöte mellan plats 16 och 18. Schalke vann 3–1 i Hamburg senast, men hemma står laget på 0–4 i mål. Gladbach har bara en seger på hela säsongen.",
+      "summary": "Kellermöte mellan plats 16 och 18. Schalke vann 3–1 i Hamburg senast, men hemma står laget på 0–4 i mål. Gladbach har bara en seger på hela säsongen och har släppt in 34 mål. Chansstatistiken ger Gladbach fler förväntade poäng än Schalke, så tabelläget överdriver skillnaden mellan lagen.",
       "form": {
         "home": {
           "name": "Schalke 04",
@@ -816,7 +1074,7 @@
           "points": "10",
           "record": "2V 4O 7F",
           "last": "VFFOF",
-          "text": "Hemma 0V 3O 3F med 0–4 i mål. Segern i Hamburg kom efter 0–1 mot Dortmund och 1–8 mot Paderborn."
+          "text": "Hemma 0V 3O 3F med 0–4 i mål. Segern i Hamburg kom efter 0–1 mot Dortmund och 1–8 mot Paderborn. Skapar chanser för 1,21 mål per match men har bara fått in nio totalt. Avsluten hemma har varit rena mardrömmen."
         },
         "away": {
           "name": "Borussia Mönchengladbach",
@@ -824,40 +1082,40 @@
           "points": "6",
           "record": "1V 3O 9F",
           "last": "OFOFF",
-          "text": "Borta 1V 1O 5F med 9–21 i mål. 2–2 mot Frankfurt och 3–3 mot Bremen i två av de tre senaste. Enda segern kom borta mot Stuttgart (3–2)."
+          "text": "Borta 1V 1O 5F med 9–21 i mål. 2–2 mot Frankfurt och 3–3 mot Bremen i två av de tre senaste. Enda segern kom borta mot Stuttgart (3–2). Har nästan tio poäng färre än chanserna motiverar. Nio av de 34 insläppta målen har kommit på fasta situationer."
         }
       },
       "injuries": {
         "home": [
           "Maximilian Wöber, Junior Dina Ebimbe, Emil Højlund och Bryan Lasme saknas",
-          "Ron Schallenberg, Luca Vozar och Satoshi Tanaka är tillbaka i träning"
+          "Ron Schallenberg och Luca Vozar är tillbaka i träning men ligger efter; Satoshi Tanaka är frisk igen"
         ],
         "away": [
           "Enzo Leopold (korsband), Lukas Ullrich (nyckelben) och Daiki Hashioka saknas",
-          "Philipp Sander (sjuk tidigare i veckan) är osäker",
+          "Philipp Sander (sjuk tidigare i veckan) är osäker; Ko Itakura är närmast att ersätta",
           "Jan Leszczynski kan vara med i truppen igen"
         ]
       },
       "news": [
-        "Tim Kleindienst kan få starta för Gladbach.",
+        "Tim Kleindienst finns med i flera troliga startelvor för Gladbach, men väntas inte orka hela matchen.",
         "Alexander Blessin vill inte kalla matchen för en final."
       ],
-      "h2h": "Båda mötena 2022/23 slutade oavgjort, 2–2 i Gelsenkirchen och 0–0 i Mönchengladbach. Lagen har inte mötts i ligan sedan dess.",
+      "h2h": "Båda mötena 2022/23 slutade oavgjort, 2–2 i Gelsenkirchen och 0–0 i Mönchengladbach. Lagen har inte mötts i ligan sedan dess. Gladbach vann en träningsmatch med 2–0 i september 2025.",
       "market": {
         "odds": [
-          2.18,
+          2.25,
           3.85,
-          3.25
+          3.15
         ],
         "implied": [
-          45,
+          44,
           25,
-          30
+          31
         ],
         "streck": [
-          47,
+          46,
           30,
-          23
+          24
         ],
         "note": "Krysset är lätt överspelat och bortasegern underspelad."
       },
@@ -865,8 +1123,30 @@
         "Schalke Total",
         "Gladbach Total",
         "Comunio Magazin",
-        "ESPN (resultat och tabell)"
-      ]
+        "ESPN (resultat och tabell)",
+        "Svenska Spel",
+        "LigaInsider",
+        "hurbra.se"
+      ],
+      "goals": {
+        "home": {
+          "xg": 1.21,
+          "xgc": 2.05,
+          "scored": 0.69,
+          "conceded": 1.62,
+          "h2h": 0.6,
+          "venue": 0.0
+        },
+        "away": {
+          "xg": 1.49,
+          "xgc": 2.37,
+          "scored": 1.38,
+          "conceded": 2.62,
+          "h2h": 2.2,
+          "venue": 1.29
+        },
+        "note": "xG och xGC per match från Svenska Spel. Målsnitten är räknade på ligaresultaten. En träningsmatch ingår."
+      }
     },
     {
       "no": 13,
@@ -875,9 +1155,9 @@
       "kickoff": "2026-12-20T18:30:00+01:00",
       "tip": {
         "sign": "1",
-        "why": "Union är obesegrade i ligan, men folket spelar dem för hårt. Halvgardera med en 2:a, helgardera om det finns plats."
+        "why": "Seriefinal i Belgien, i alla fall så nära man kommer i december. Union är obesegrade, har vunnit fem raka och bara släppt in åtta mål på fjorton matcher. Med en seger blir luckan ner till Brügge sju poäng. David Hubert har dessutom fått tillbaka flera skadade och väntas kunna ställa upp nära sitt starkaste lag.\n\nBrügge har haft det stökigt. Fyra raka förluster bröts först mot Westerlo, tränaren Ivan Leko är ifrågasatt och Diakhon är inte ens med i truppen. Men kvaliteten finns kvar. Brügge skapar mest av alla lag på kupongen, har vunnit fem av sju borta i ligan och slog Union med 5–0 så sent som i maj.\n\nUnion får ettan för stabiliteten, men folket spelar hemmalaget klart hårdare än oddsen och Brügge är underspelade. Halvgardera med en 2:a, och helgardera om det finns plats."
       },
-      "summary": "Toppmöte mellan ettan och tvåan, där Union kan dra ifrån till sju poäng. Club Brügge kommer från en svag period, och tränaren Ivan Lekos framtid är ifrågasatt.",
+      "summary": "Toppmöte mellan ettan och tvåan, där Union kan dra ifrån till sju poäng. Club Brügge kommer från en svag period, och tränaren Ivan Lekos framtid är ifrågasatt. Union har ligans bästa försvar med åtta insläppta mål. Brügge har däremot skapat mer framåt än Union, och vinner gästerna är avståndet nere på en poäng.",
       "form": {
         "home": {
           "name": "Union SG",
@@ -885,7 +1165,7 @@
           "points": "38",
           "record": "12V 2O 0F",
           "last": "VVVVV",
-          "text": "Hemma 5V 2O 0F med 18–4 i mål. 4–0 borta mot Mechelen och 3–1 hemma mot Gent senast. Spelade 2–2 i Lyon i Europa League den 10 december."
+          "text": "Hemma 5V 2O 0F med 18–4 i mål. 4–0 borta mot Mechelen och 3–1 hemma mot Gent senast. Spelade 2–2 i Lyon i Europa League den 10 december. Släpper in ungefär ett mål varannan match. Effektiviteten är hög: 38 mål på chanser för ungefär 29."
         },
         "away": {
           "name": "Club Brügge",
@@ -893,17 +1173,17 @@
           "points": "34",
           "record": "11V 1O 2F",
           "last": "VFVOV",
-          "text": "Borta 5V 0O 2F med 19–9 i mål. 2–1 mot Westerlo senast, efter fyra raka förluster i alla tävlingar enligt belgisk press."
+          "text": "Borta 5V 0O 2F med 19–9 i mål. 2–1 mot Westerlo senast, efter fyra raka förluster i alla tävlingar enligt belgisk press. Skapar chanser för 2,66 mål per match, mest av alla lag på kupongen."
         }
       },
       "injuries": {
         "home": [
           "Kevin Mac Allister och Mateo Biondic är långtidsskadade",
           "Ross Sykes, Nikki Havenaar och Vic Chambaere är tillbaka",
-          "FotMob listar fler skadade, men tränaren David Hubert nämner bara de två långtidsskadade"
+          "Adem Zorgane klev av i halvtid mot Gent men finns med i Voetbalkrants troliga startelva"
         ],
         "away": [
-          "Mamadou Diakhon är inte uttagen; orsaken är inte känd",
+          "Mamadou Diakhon är inte uttagen; klubben har inte förklarat varför",
           "Joel Ordóñez är skadad enligt FotMob och saknas i truppen"
         ]
       },
@@ -916,7 +1196,7 @@
         "odds": [
           2.28,
           3.85,
-          3.0
+          3
         ],
         "implied": [
           43,
@@ -924,19 +1204,40 @@
           32
         ],
         "streck": [
-          53,
-          27,
-          20
+          56,
+          26,
+          18
         ],
-        "note": "Bortasegern är underspelad med tolv procentenheter."
+        "note": "Bortasegern är underspelad med 14 procentenheter."
       },
-      "upset": "Club Brügge vinner: 20 % av folket mot ca 32 % i oddsen.",
+      "upset": "Club Brügge vinner: 18 % av folket mot ca 32 % i oddsen.",
       "sources": [
         "La DH",
         "Voetbalkrant",
         "Voetbalprimeur",
-        "ESPN (resultat och tabell)"
-      ]
+        "ESPN (resultat och tabell)",
+        "Svenska Spel",
+        "hurbra.se"
+      ],
+      "goals": {
+        "home": {
+          "xg": 2.05,
+          "xgc": 0.97,
+          "scored": 2.71,
+          "conceded": 0.57,
+          "h2h": 0.8,
+          "venue": 2.57
+        },
+        "away": {
+          "xg": 2.66,
+          "xgc": 1.14,
+          "scored": 2.5,
+          "conceded": 1.0,
+          "h2h": 1.6,
+          "venue": 2.71
+        },
+        "note": "xG och xGC per match från Svenska Spel. Målsnitten är räknade på ligaresultaten. Supercupen ingår."
+      }
     }
   ]
 }
