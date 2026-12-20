@@ -47,6 +47,13 @@ for i, m in enumerate(matches):
             errors.append(f"{tag}: form.{side}.last måste vara fem bokstäver V/O/F (är {last!r})")
         if not last:
             warnings.append(f'{tag}: form.{side}.last saknas (inga resultatbollar)')
+    nw = m.get('news')
+    if isinstance(nw, list) and nw:
+        warnings.append(f'{tag}: news är en osorterad lista; dela upp i home/away/general så att läsaren ser vilket lag nyheten gäller')
+    elif isinstance(nw, dict):
+        for key in nw:
+            if key not in ('home', 'away', 'general'):
+                errors.append(f'{tag}: news.{key} är okänt fält (använd home, away, general)')
     g = m.get('goals')
     if g is None:
         warnings.append(f'{tag}: goals saknas (visas som "Ingen data tillgänglig")')

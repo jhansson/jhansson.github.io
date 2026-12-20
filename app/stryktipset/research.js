@@ -209,7 +209,16 @@
       const side=(label,items)=>h('div','rd-team rd-card',null,h('h4',null,label),list(items)||h('p','rd-muted','Inga kända.'));
       body.append(section('Skador och avstängningar',columns(side(m.form?.home?.name||'Hemma',m.injuries.home),side(m.form?.away?.name||'Borta',m.injuries.away))));
     }
-    if(m.news&&m.news.length)body.append(section('Nyheter och uttalanden',list(m.news)));
+    if(Array.isArray(m.news)){
+      if(m.news.length)body.append(section('Nyheter och uttalanden',list(m.news)));
+    }else if(m.news&&typeof m.news==='object'){
+      const side=(label,items)=>(items&&items.length)?h('div','rd-team rd-card',null,h('h4',null,label),list(items)):null;
+      const hn=side(m.form?.home?.name||'Hemma',m.news.home),an=side(m.form?.away?.name||'Borta',m.news.away);
+      const parts=[];
+      if(hn||an)parts.push(columns(hn||h('div','rd-team rd-card',null,h('h4',null,m.form?.home?.name||'Hemma'),h('p','rd-muted','Inget särskilt.')),an||h('div','rd-team rd-card',null,h('h4',null,m.form?.away?.name||'Borta'),h('p','rd-muted','Inget särskilt.'))));
+      if(m.news.general&&m.news.general.length)parts.push(list(m.news.general));
+      if(parts.length)body.append(section('Nyheter och uttalanden',...parts));
+    }
     if(m.h2h)body.append(section('Tidigare möten',para(m.h2h)));
     const market=marketBlock(m.market);if(market)body.append(market);
     if(m.upset)body.append(section('Skrällvakt',para(m.upset)));

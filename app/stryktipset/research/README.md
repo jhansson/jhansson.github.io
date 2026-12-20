@@ -34,7 +34,8 @@ Per match i `matches[]`:
   - `record`: skriv "7V 5O 3F" för en ruta, annan text visas som en rad under
   - `last`: senaste fem matcher som bokstäver, t.ex. "VVOFV" (nyast först, äldst sist (som hos Svenska Spel), V=vinst, O=oavgjort, F=förlust). Ska vara verkliga resultat i rätt ordning; lämna fältet tomt om det inte går att verifiera
 - `injuries`: `{home[], away[]}`
-- `news[]`, `h2h`, `upset`
+- `news`: `{home[], away[], general[]}`, nyheter per lag (visas i varsin ruta) och övrigt som gäller matchen. Namn på spelare från ett annat lag än rutans ska följas av laget i parentes, och i `general` ska alla namn följas av lag, t.ex. "Mateta (Crystal Palace)". En vanlig lista (`news[]`) fungerar fortfarande men visas osorterad
+- `h2h`, `upset`
 - `market`: `{odds[3], implied[3], streck[3], note}`
 - `sources[]` (strängar eller `{label, url}`)
 

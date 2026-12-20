@@ -25,7 +25,7 @@ Per match, hitta och fyll i (se README för fältnamn):
 - Text om form och spelsätt (hemma/borta-siffror, målskillnad). Var inte för kortfattad: `summary` och `form.*.text` ska ge en läsare en riktig bild av läget, gärna 3–5 meningar var.
 - **Målstatistik** (`goals`): xG och xGC, snitt gjorda/insläppta mål över säsongen, snitt gjorda mål i inbördes möten (5 senaste) och hemma/borta-snitt, för båda lagen. Siffrorna får bara komma från källor du faktiskt hittar (xG saknas ofta i lägre divisioner). Saknas en siffra: `null`. Saknas allt: utelämna `goals`, appen visar då "Ingen data tillgänglig". Räkna aldrig ut eller gissa en xG.
 - Skador, avstängningar och sena besked för båda lagen.
-- Relevanta nyheter och uttalanden (tränarkonferenser, byten, rotation, kalenderbelastning).
+- Relevanta nyheter och uttalanden (tränarkonferenser, byten, rotation, kalenderbelastning). Dela upp dem per lag i `news` som `{home[], away[], general[]}` så att varje lag får sina egna nyheter. `general` är bara för sådant som gäller matchen eller båda lagen. Läsaren kan inte förutsätta att hen vet vilket lag en spelare spelar i: nämner en rad en spelare eller tränare från motståndarlaget, skriv laget inom parentes efter namnet, t.ex. "Jean-Philippe Mateta (Crystal Palace) gjorde båda målen mot United". I `general` ska alla namn följas av lag i parentes.
 - Tidigare möten.
 - Marknaden: odds, oddsens implicita sannolikheter (marginal bortrensad) och streck (folkets procent) om du kan hitta dem ur offentligt publicerade siffror. Hittar du dem inte: utelämna `market`.
 - Skrällvakt där det finns en tydlig skrällkandidat.
