@@ -58,10 +58,10 @@
   let result=null,busy=false,runId=0;
   const current=()=>app.products[app.activeProduct];
   function persist(){try{localStorage.setItem(STORAGE_KEY,JSON.stringify(app))}catch{}}
-  function status(message,kind=''){const el=$('status');el.textContent=message;el.className='status'+(kind?' '+kind:'')}
+  function status(message,kind=''){const el=$('status');const show=kind==='error'||kind==='note'||(kind===''&&busy);el.textContent=show?message:'';el.className='status'+(kind?' '+kind:'');el.hidden=!show}
   function invalidate(message='Inställningarna har ändrats. Skapa rader igen.'){
     if(busy)runId++;
-    result=null;clearDistribution();$('download').disabled=true;$('copy').disabled=true;
+    result=null;clearDistribution();$('download').disabled=true;$('svenska-spel-link').classList.remove('ready');
     $('eligible').textContent='—';$('count').textContent='—';$('price').textContent='—';$('guarantee').textContent='—';
     $('preview').textContent='Inga rader skapade ännu.';
     status(message);persist();
@@ -166,7 +166,7 @@
     const fill=document.createElement('span');fill.className='distribution-fill';fill.setAttribute('aria-hidden','true');
     const glyph=document.createElement('span');glyph.className='pick-sign';glyph.textContent=sign;
     btn.replaceChildren(fill,glyph);
-    if(weighted){const star=document.createElement('span');star.className='star';star.textContent='★';star.setAttribute('aria-hidden','true');btn.append(star)}
+    if(weighted){const star=document.createElement('span');star.className='star mi';star.textContent='star';star.setAttribute('aria-hidden','true');btn.append(star)}
     if(selected)btn.append(makeHandMark(Number(btn.dataset.matchIndex||0),sign,weighted));
   }
   function clearDistribution(){
@@ -502,11 +502,9 @@
     const guarantee=await calculateGuarantee(rows,choices,token);
     busy=false;$('generate').disabled=false;if(token!==runId||guarantee===null)return;
     result={product:productName,rows};renderDistribution(rows);
-    $('count').textContent=format(rows.length);$('price').textContent=format(rows.length)+' kr';$('guarantee').textContent=guarantee+' rätt';$('download').disabled=false;$('copy').disabled=false;
+    $('count').textContent=format(rows.length);$('price').textContent=format(rows.length)+' kr';$('guarantee').textContent=guarantee+' rätt';$('download').disabled=false;$('svenska-spel-link').classList.add('ready');
     $('preview').textContent=makeText(result,false);
-    const weighted=product.matches.some(m=>Object.keys(m.weights).length);
-    const message=eligible<target?`Endast ${format(eligible)} rader klarar reglerna. Alla valdes.`:`${format(rows.length)} av ${format(eligible)} giltiga rader valda${weighted?' med viktade tecken prioriterade':''}.`;
-    status(message,'good');
+    status(eligible<target?`Endast ${format(eligible)} rader klarar reglerna. Alla valdes.`:'','note');
   }
   function makeText(selection,windowsLineEndings=true,limit=Infinity){const lines=[selection.product,...selection.rows.slice(0,limit).map(row=>'E,'+row.join(','))];return lines.join(windowsLineEndings?'\r\n':'\n')+(windowsLineEndings?'\r\n':'')}
   function download(filename,content,mime){const url=URL.createObjectURL(new Blob([content],{type:mime}));const link=document.createElement('a');link.href=url;link.download=filename;document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),30000)}
@@ -532,7 +530,6 @@
   $('add-rule').addEventListener('click',()=>{current().rules.push({id:id(),name:'Ny regel',matches:[],signs:['X'],min:0,max:2});renderRules();invalidate()});
   $('generate').addEventListener('click',generate);
   $('download').addEventListener('click',()=>{if(!result)return;const slug=result.product==='Stryktipset'?'stryktipset':'europatipset';download(slug+'-enkelrader-'+todayStamp()+'.txt',makeText(result),'text/plain;charset=us-ascii')});
-  $('copy').addEventListener('click',async()=>{if(!result)return;try{await navigator.clipboard.writeText(makeText(result,false));status('Raderna kopierades till urklipp.','good')}catch{status('Det gick inte att kopiera. Ladda ned textfilen i stället.','error')}});
 
   renderAll();refreshFixtures();
   window.ReducerarenPicks={
