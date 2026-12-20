@@ -116,13 +116,12 @@ html[data-product="europatipset"] .rd-gbest{background:#2f9e44}
 .rd-picks .pick{touch-action:manipulation;-webkit-user-select:none;user-select:none}
 .rd-nav{flex:none;min-width:46px;height:36px;font-weight:700}
 html[data-theme="retro"] .rd-toolbar{background:#ffffff66;border-bottom:1px solid #cdb78e}
-html[data-theme="retro"] .rd-nav{border:1.5px solid #194b80;background:#194b80;color:#fff0d4;border-radius:3px;font-size:1.5rem;padding:0 6px}
-html[data-theme="retro"][data-product="europatipset"] .rd-nav{border-color:#31704a;background:#31704a}
-html[data-theme="retro"] .rd-nav:hover,html[data-theme="retro"] .rd-nav:focus-visible{filter:brightness(1.15);color:#fff}
+html[data-theme="retro"] .rd-btn.rd-nav{display:inline-flex;align-items:center;justify-content:center;border:1.5px solid #afafaf;background:#edece3;color:#434343;border-radius:3px;font-size:2rem;line-height:1;padding:0 22px .22em}
+html[data-theme="retro"] .rd-btn.rd-nav:hover,html[data-theme="retro"] .rd-btn.rd-nav:focus-visible{border-color:#8a8a8a;color:#222}
 /* Header padding and larger picks in the popup */
 .rd-head{padding:9px}
 .rd-picks .pick{zoom:1.3}
-@media(max-width:360px){.rd-picks .pick{zoom:1.1}.rd-nav{min-width:40px}}
+@media(max-width:360px){.rd-picks .pick{zoom:1.1}html[data-theme="retro"] .rd-btn.rd-nav{padding:0 14px .22em}}
 /* Paper texture on the header bar and the toolbar as well (retro) */
 html[data-theme="retro"] .rd-head,html[data-theme="retro"] .rd-toolbar{position:relative}
 html[data-theme="retro"] .rd-head::after,html[data-theme="retro"] .rd-toolbar::after{content:"";position:absolute;inset:0;z-index:50;pointer-events:none;background:url("paper-texture.jpg") left top / 1024px 1024px repeat;opacity:.45;mix-blend-mode:multiply}
