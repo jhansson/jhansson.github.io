@@ -74,31 +74,33 @@
     dialog=h('dialog','research-dialog');
     dialog.setAttribute('aria-labelledby','research-title');
     dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});
-    dialog.addEventListener('close',()=>{openIndex=-1});
+    dialog.addEventListener('close',()=>{openIndex=-1;window.ReducerarenPicks?.flush()});
     document.body.append(dialog);
     return dialog;
   }
   // The scroller holds the content, so the paper texture (drawn inside it) scrolls with the text.
-  function mount(d,head,body){
+  function mount(d,head,body,toolbar){
     const scroller=h('div','rd-scroll',null,body);
-    d.replaceChildren(head,scroller);
+    d.replaceChildren(...[head,toolbar,scroller].filter(Boolean));
     if(!d.open)d.showModal();
     scroller.scrollTop=0;
   }
-  function headBar(title,subtitle,withNav){
+  function headBar(title,subtitle){
     const head=h('div','rd-head');
     const t=h('div','rd-titles',null,h('h2','rd-title',title),subtitle?h('div','rd-sub',subtitle):null);
     t.firstChild.id='research-title';
-    const tools=h('div','rd-tools');
-    if(withNav){
-      const prev=h('button','rd-btn','‹');prev.type='button';prev.setAttribute('aria-label','Föregående match');prev.addEventListener('click',()=>step(-1));
-      const next=h('button','rd-btn','›');next.type='button';next.setAttribute('aria-label','Nästa match');next.addEventListener('click',()=>step(1));
-      tools.append(prev,next);
-    }
+    t.firstChild.title=title;
     const close=h('button','rd-btn rd-close','×');close.type='button';close.setAttribute('aria-label','Stäng');close.addEventListener('click',()=>dialog.close());
-    tools.append(close);
-    head.append(t,tools);
+    head.append(t,close);
     return head;
+  }
+  // Row under the header: previous match, 1 X 2, next match.
+  function toolBar(picks){
+    const bar=h('div','rd-toolbar');
+    const prev=h('button','rd-btn rd-nav','‹');prev.type='button';prev.setAttribute('aria-label','Föregående match');prev.addEventListener('click',()=>step(-1));
+    const next=h('button','rd-btn rd-nav','›');next.type='button';next.setAttribute('aria-label','Nästa match');next.addEventListener('click',()=>step(1));
+    bar.append(prev,picks||h('span'),next);
+    return bar;
   }
   function section(title,...kids){return h('section','rd-sec',null,h('h3',null,title),...kids.filter(Boolean))}
   function para(text){return text?h('p',null,text):null}
@@ -195,10 +197,10 @@
 
   function renderMatch(i){
     const m=matchFor(i);if(!m)return;
+    window.ReducerarenPicks?.flush();
     openIndex=i;
     const d=ensureDialog();
     const domName=rows()[i]?.querySelector('.match-name')?.textContent||'';
-    const sub=[m.league,m.kickoff?fmtDate(m.kickoff):''].filter(Boolean).join(' · ');
     const body=h('div','rd-body');
     if(m.match&&domName&&norm(m.match)!==norm(domName))
       body.append(h('div','rd-warn','Research gäller "'+m.match+'" men kupongen visar "'+domName+'". Kontrollera att rätt omgång är inläst.'));
@@ -233,7 +235,10 @@
     }
     const src=sources(m.sources||data.sources);if(src)body.append(src);
     body.append(h('p','rd-disclaimer','Skrivet utifrån öppna källor och inte ett säkert facit. Fakta kan vara felaktiga eller ha ändrats; kontrollera laguppställningar och skador innan du spelar.'));
-    mount(d,headBar(String(i+1).padStart(2,'0')+' · '+(m.match||domName),sub,true),body);
+    const pickButtons=window.ReducerarenPicks?window.ReducerarenPicks.make(i):[];
+    const picks=pickButtons.length?h('div','rd-picks pick-group',null,...pickButtons):null;
+    if(picks){picks.setAttribute('role','group');picks.setAttribute('aria-label','Tecken för match '+(i+1))}
+    mount(d,headBar(String(i+1).padStart(2,'0')+' · '+(m.match||domName)),body,toolBar(picks));
   }
   function openOverview(){
     if(!data||data.missing)return;

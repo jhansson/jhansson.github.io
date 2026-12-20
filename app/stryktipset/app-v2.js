@@ -191,6 +191,13 @@
       });
     });
   }
+  // Keep every pick button of a match (list row and research popup) in step.
+  function syncPicks(index){
+    document.querySelectorAll('button.pick[data-match-index="'+index+'"]').forEach(btn=>{
+      const sign=btn.dataset.sign,match=current().matches[index];
+      if(sign&&match)setPickAppearance(btn,match,sign);
+    });
+  }
   function changePick(index,sign,button,mode,strength=DEFAULT_WEIGHT){
     const match=current().matches[index];
     if(mode==='weight'||mode==='set-weight'){
@@ -201,6 +208,7 @@
       match.signs=match.signs.filter(s=>s!==sign);delete match.weights[sign];
     }else match.signs=SIGNS.filter(s=>s===sign||match.signs.includes(s));
     setPickAppearance(button,match,sign);
+    syncPicks(index);
     invalidate(mode==='set-weight'?`Match ${index+1}, ${sign}: viktning ${weightLabel(strength)}. Skapa rader igen.`:undefined);
   }
   let pendingPick=null;
@@ -210,13 +218,13 @@
     if(toggle&&pending.button.isConnected&&pending.product===app.activeProduct)pending.toggle();
   }
   function makePick(index,sign,match){
-    const button=document.createElement('button');button.type='button';button.dataset.matchIndex=index;setPickAppearance(button,match,sign);
+    const button=document.createElement('button');button.type='button';button.dataset.matchIndex=index;button.dataset.sign=sign;setPickAppearance(button,match,sign);
     const product=app.activeProduct;
     const toggle=()=>changePick(index,sign,button,'toggle');
     let holdTimer=0,held=false,activePointer=null,moved=false,adjusting=false;
     let startX=0,startY=0,startStrength=DEFAULT_WEIGHT,previewStrength=DEFAULT_WEIGHT,bubble=null;
     const showStrength=y=>{
-      if(!bubble){bubble=document.createElement('div');bubble.className='weight-bubble';document.body.append(bubble)}
+      if(!bubble){bubble=document.createElement('div');bubble.className='weight-bubble';(button.closest('dialog')||document.body).append(bubble)}
       bubble.textContent='Viktning '+weightLabel(previewStrength);
       const rect=button.getBoundingClientRect();
       bubble.style.left=Math.max(75,Math.min(window.innerWidth-75,rect.left+rect.width/2))+'px';
@@ -527,5 +535,9 @@
   $('copy').addEventListener('click',async()=>{if(!result)return;try{await navigator.clipboard.writeText(makeText(result,false));status('Raderna kopierades till urklipp.','good')}catch{status('Det gick inte att kopiera. Ladda ned textfilen i stället.','error')}});
 
   renderAll();refreshFixtures();
+  window.ReducerarenPicks={
+    make:index=>{const match=current().matches[index];return match?['1','X','2'].map(sign=>makePick(index,sign,match)):[]},
+    flush:()=>finishPendingPick()
+  };
 })();
 
