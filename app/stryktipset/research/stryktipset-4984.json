@@ -19,19 +19,19 @@
     "Kryss i Southampton och Middlesbrough: båda favoriterna saknar viktiga spelare."
   ],
   "caveats": [
-    "Streck och odds är avlästa ca 13:30 på matchdagen och rör sig fram till spelstopp 15:59. Kontrollera den officiella kupongen.",
+    "Streck och odds rör sig fram till spelstopp 15:59. Kontrollera den officiella kupongen.",
     "Skadelägena bygger på presskonferenser och förhandsartiklar, inte på startelvor. Elvorna till 16-matcherna brukar komma en dryg timme före avspark.",
     "Källorna går isär om Mosquera och Bellegarde (Wolves), Johnson och Galbraith (Stoke), Hedges (Derby), Aluko (Leicester) och Kouhyar (Notts County).",
     "Stoke, Leicester och Reading kan stå en placering högre i äldre förhandsartiklar, eftersom andra lag redan har spelat sin match i omgången."
   ],
   "sources": [
-    "ESPN (resultat och tabeller)",
+    "ESPN",
     "Sports Mole",
     "Klubbarnas egna lagbesked",
     "The72",
     "The Hard Tackle",
     "Last Word on Sports",
-    "epto.se, probet.se och vinnstort.se (streck och odds)",
+    "epto.se, probet.se och vinnstort.se",
     "HurBra"
   ],
   "matches": [
@@ -102,7 +102,7 @@
       "sources": [
         "Liverpool FC",
         "Sports Mole",
-        "ESPN (resultat och tabell)"
+        "ESPN"
       ]
     },
     {
@@ -169,7 +169,7 @@
       "sources": [
         "Sports Mole",
         "HurBra",
-        "ESPN (resultat och tabell)"
+        "ESPN"
       ]
     },
     {
@@ -240,7 +240,7 @@
         "Sports Mole",
         "The False 9",
         "Fulham FC",
-        "ESPN (resultat och tabell)"
+        "ESPN"
       ]
     },
     {
@@ -308,7 +308,7 @@
       "sources": [
         "Sports Mole",
         "HurBra",
-        "ESPN (resultat och tabell)"
+        "ESPN"
       ]
     },
     {
@@ -376,7 +376,7 @@
         "Burnley FC",
         "Sports Mole",
         "The Hard Tackle",
-        "ESPN (resultat och tabell)"
+        "ESPN"
       ]
     },
     {
@@ -445,7 +445,7 @@
         "The72",
         "The Stacey West",
         "Sports Mole",
-        "ESPN (resultat och tabell)"
+        "ESPN"
       ]
     },
     {
@@ -514,7 +514,7 @@
       "sources": [
         "Sports Mole",
         "The Hard Tackle",
-        "ESPN (resultat och tabell)"
+        "ESPN"
       ]
     },
     {
@@ -585,7 +585,7 @@
         "Last Word on Sports",
         "The Hard Tackle",
         "HurBra",
-        "ESPN (resultat och tabell)"
+        "ESPN"
       ]
     },
     {
@@ -656,7 +656,7 @@
         "Sports Mole",
         "Oddschecker",
         "HurBra",
-        "ESPN (resultat och tabell)"
+        "ESPN"
       ]
     },
     {
@@ -724,7 +724,7 @@
       "sources": [
         "Sports Mole",
         "BBC",
-        "ESPN (resultat och tabell)"
+        "ESPN"
       ]
     },
     {
@@ -792,7 +792,7 @@
       "sources": [
         "Sports Mole",
         "HurBra",
-        "ESPN (resultat och tabell)"
+        "ESPN"
       ]
     },
     {
@@ -861,7 +861,7 @@
         "Sports Mole",
         "Last Word on Sports",
         "Foxes of Leicester",
-        "ESPN (resultat och tabell)"
+        "ESPN"
       ]
     },
     {
@@ -932,7 +932,7 @@
         "Sports Mole",
         "WhoScored",
         "HurBra",
-        "ESPN (resultat och tabell)"
+        "ESPN"
       ]
     }
   ]

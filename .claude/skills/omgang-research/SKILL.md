@@ -33,12 +33,20 @@ Per match, hitta och fyll i (se README för fältnamn):
 
 Därefter på omgångsnivå: `overview` (summary + points), `skrall[]`, `caveats[]` (motstridiga källor, sena besked), `sources[]`.
 
+**Översikten ska beskriva kupongen, inte lägga ett system.** Appen är till för alla spelare, och de bygger sina system på olika sätt. Därför:
+- Ange aldrig ett fast antal spikar, halvgarderingar eller helgarderingar och skriv inte "de tre spikarna", "fem halvgarderingar" eller liknande. Räkna inte rader och föreslå inte hur man ska spela.
+- Nämn de matcher som verkligen ser säkrast ut, så många eller så få som det faktiskt finns (kan vara noll, två eller fem), med skälet och om de är över- eller underspelade. Exempel: "Tryggast ser Arsenal och Real Madrid ut, båda något överspelade."
+- Nämn var osäkerheten och skrällriskerna finns på samma sätt, utan att säga hur man ska gardera.
+
 ## 3. Regler för innehållet
 - Skriv på svenska och sakligt. Fullständiga meningar hellre än stolpar; var utförlig där det hjälper läsaren (tips, sammanfattning, form). Egna ord, inga kopierade stycken, tabeller eller bilder. Fakta (siffror, namn, resultat) får återges.
 - Nämn aldrig "Claude" eller "AI" i texten, och skriv inte i jag-form.
 - Svenska Spels publika matchsidor (stryktipset/europatipset, matchfakta, xG och liknande statistik) får läsas som en människa skulle göra, en match i taget, och är en bra källa för xG, målstatistik, tabeller, streck och odds. Läs bara sidor som är öppna utan inloggning. Gå inte runt inloggning, API-nycklar eller blockeringar och ladda inte ned sidor i bulk. Återge siffror och fakta med egna ord, kopiera aldrig deras analystexter, tabeller eller bilder, och skriv alltid ut Svenska Spel som källa i `sources` när du använt dem. Kommer du inte åt en sida: gå vidare med andra öppna källor eller lämna uppgiften tom.
 - Hellre ingen uppgift än en gissad. Osäkert ska stå som osäkert i texten eller i `caveats`.
 - Källor: lista sajtnamn (eller `{label,url}`), inte långa citat.
+- **Nämn inte källor i löptexten.** Källorna listas bara i `sources` (sidfoten). Skriv aldrig i `note`, `caveats`, `summary`, skadelistor eller någon annan text vilken sajt en uppgift kommer från (inte "xG från Svenska Spel", inte "enligt Sports Mole", inte "avläst hos Svenska Spel kl. 12:47"). Berätta inte heller hur eller när siffror hämtats. Det kan misstolkas och behövs inte. Allmänna förbehåll är bra: "Streck och odds rör sig fram till spelstopp. Kontrollera den officiella kupongen", "Uppgifterna om skadeläget går isär", "Startelvor är inte kända". Uttalanden av en namngiven person (tränare, spelare) får återges som uttalanden.
+- `sources[]` är en enkel lista med bara sajtnamn. Skriv inga parenteser eller förklaringar om vad varje sajt bidragit med (alltså "ESPN", inte "ESPN (resultat och tabell)").
+- Skriv inget i `goals.note`. Appen visar själv ett allmänt förbehåll under målstatistiken. Lämna fältet tomt: inga anmärkningar om vilka matcher som ingår, hur snitt räknats eller var xG kommer ifrån.
 
 ## 4. Skriv, validera, publicera
 1. Skriv `app/stryktipset/research/<produkt>-<drawNumber>.json` (UTF-8, ingen BOM, indrag 2 mellanslag).

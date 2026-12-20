@@ -57,6 +57,8 @@ for i, m in enumerate(matches):
                     errors.append(f'{tag}: goals.{side}.{key} är okänt fält')
                 elif val is not None and not isinstance(val, (int, float)):
                     errors.append(f'{tag}: goals.{side}.{key} ska vara ett tal eller null')
+    if g and g.get('note'):
+        warnings.append(f'{tag}: goals.note ska vara tom (appen visar ett allmänt förbehåll)')
     if len(str(tip.get('why') or '')) < 350:
         warnings.append(f'{tag}: tip.why är kort (under 350 tecken); skriv mer pratigt och utförligt')
     mk = m.get('market') or {}
@@ -68,6 +70,18 @@ for i, m in enumerate(matches):
             warnings.append(f'{tag}: market.{key} summerar till {sum(mk[key])}')
 
 blob = json.dumps(data, ensure_ascii=False)
+for src in list(data.get('sources') or []) + [x for mm in data.get('matches') or [] for x in (mm.get('sources') or [])]:
+    label = src.get('label') if isinstance(src, dict) else src
+    if isinstance(label, str) and '(' in label:
+        warnings.append(f'källan "{label}" har förklaring i parentes: skriv bara sajtnamnet')
+_text = json.dumps(
+    {**{k: v for k, v in data.items() if k not in ('sources', 'matches')},
+     'matches': [{k: v for k, v in (mm or {}).items() if k != 'sources'} for mm in data.get('matches') or []]},
+    ensure_ascii=False)
+for mm in re.finditer(r'(från|hos|enligt|av)\s+(Svenska Spel|Sports Mole|Racing Post|DAZN|LaPresse|Eurosport|FotMob|Comunio|Sky|Transfermarkt|BBC|ESPN)\w*|avläst|hämtad[e]? (från|hos)', _text, re.I):
+    warnings.append(f'källa nämns i löptexten ("{mm.group(0)}"): lista källor bara i sources')
+for mm in re.finditer(r'\b(ett|två|tre|fyra|fem|sex|sju|\d+)\s+(spikar|spikarna|halvgarderingar|helgarderingar)\b|\bde\s+(två|tre|fyra|fem)\s+spikarna', blob, re.I):
+    warnings.append(f'fast antal spikar/garderingar i texten ("{mm.group(0)}"): beskriv matcherna, lägg inget system')
 if re.search(r'\bClaude', blob):
     errors.append('Ordet "Claude" ska inte förekomma i texten')
 for u in re.findall(r'"url":\s*"([^"]+)"', blob):

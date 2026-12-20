@@ -170,7 +170,7 @@
       wrap.append(h('div','rd-grow',null,cell(a,'home'),h('span','rd-glabel',label),cell(b,'away')));
     });
     if(!shown)return section('Målstatistik',h('p','rd-muted','Ingen data tillgänglig.'));
-    return section('Målstatistik',wrap,g.note?para(g.note):null);
+    return section('Målstatistik',wrap,h('p','rd-muted','Statistiken kan inte garanteras vara korrekt.'));
   }
   function marketBlock(m){
     if(!m)return null;
