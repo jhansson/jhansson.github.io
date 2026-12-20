@@ -29,7 +29,7 @@ html[data-theme="retro"] .research-link{color:#a7252c}
 .rd-team h4{margin:0 0 4px;font-size:1rem}
 .rd-muted{color:var(--muted,#91a8bd);font-size:.85rem}
 .rd-warn{margin:0 0 12px;padding:8px 10px;border:1px solid var(--danger,#d44);border-radius:6px;font-size:.88rem}
-.rd-tip{margin-top:6px;display:flex;gap:12px;align-items:center;margin:0 0 14px;padding:10px 12px;border:1px solid var(--lime);border-radius:8px}
+.rd-tip{margin:6px 0 14px;padding:12px 14px;border:1px solid var(--lime);border-radius:8px}
 .rd-tipsign{flex:none;min-width:54px;text-align:center;padding:6px 8px;border-radius:6px;background:var(--lime);color:var(--navy,#061529);font-weight:900;font-size:1.25rem}
 html[data-theme="retro"] .rd-tipsign{color:#fff1d6}
 .rd-market{display:grid;gap:8px;margin-bottom:6px}
@@ -82,3 +82,20 @@ html[data-theme] .match-name.has-research:focus-visible{text-decoration-style:so
 html[data-theme="retro"] .rd-body::after{content:"";position:absolute;inset:0;z-index:50;pointer-events:none;background:url("paper-texture.jpg") left top / 1024px 1024px repeat;opacity:.45;mix-blend-mode:multiply}
 html[data-theme="retro"] .research-dialog{background:linear-gradient(#f7e9d1,#f4e5cb 60%,#ecd9b8)}
 html[data-theme="retro"] .rd-card{background:#fff8e9b3}
+
+/* Goal statistics (xG etc.) */
+.rd-goals{display:grid;gap:6px}
+.rd-grow{display:grid;grid-template-columns:64px 1fr 64px;gap:8px;align-items:center}
+.rd-ghead{font-weight:700;font-size:.82rem;margin-bottom:2px}
+.rd-ghead span:last-child{text-align:right}
+.rd-glabel{text-align:center;font-size:.88rem;line-height:1.2}
+.rd-gval{text-align:center;padding:5px 4px;border-radius:3px;background:rgba(128,128,128,.22);font-weight:700;font-variant-numeric:tabular-nums}
+.rd-gbest{background:#2f6fd0;color:#fff}
+/* Tip block */
+.rd-tiphead{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:8px}
+.rd-tiphead strong{font-size:1rem}
+.rd-tipsigns{display:flex;gap:6px}
+.rd-tipbox{min-width:30px;text-align:center;padding:3px 6px;border:1px solid currentColor;border-radius:3px;font-weight:700;opacity:.55}
+.rd-tipbox-on{opacity:1;background:#1f8a4c;border-color:#1f8a4c;color:#fff}
+.rd-tiptext{margin:0 0 8px;line-height:1.45}
+.rd-tiptext:last-child{margin-bottom:0}

@@ -22,20 +22,21 @@ Använd webbsökning och sidhämtning. Matcherna är oberoende, så du kan dela 
 
 Per match, hitta och fyll i (se README för fältnamn):
 - Tabellplacering och poäng för båda lagen, säsongsrekord, och **de fem senaste ligaresultaten i rätt ordning** (`last`, t.ex. `"VVOFV"`, nyast först, äldst sist (som hos Svenska Spel)). Hittar du inte verkliga resultat i verifierbar ordning: utelämna `last`, hitta aldrig på.
-- Kort text om form och spelsätt (hemma/borta-siffror, målskillnad).
+- Text om form och spelsätt (hemma/borta-siffror, målskillnad). Var inte för kortfattad: `summary` och `form.*.text` ska ge en läsare en riktig bild av läget, gärna 3–5 meningar var.
+- **Målstatistik** (`goals`): xG och xGC, snitt gjorda/insläppta mål över säsongen, snitt gjorda mål i inbördes möten (5 senaste) och hemma/borta-snitt, för båda lagen. Siffrorna får bara komma från källor du faktiskt hittar (xG saknas ofta i lägre divisioner). Saknas en siffra: `null`. Saknas allt: utelämna `goals`, appen visar då "Ingen data tillgänglig". Räkna aldrig ut eller gissa en xG.
 - Skador, avstängningar och sena besked för båda lagen.
 - Relevanta nyheter och uttalanden (tränarkonferenser, byten, rotation, kalenderbelastning).
 - Tidigare möten.
 - Marknaden: odds, oddsens implicita sannolikheter (marginal bortrensad) och streck (folkets procent) om du kan hitta dem ur offentligt publicerade siffror. Hittar du dem inte: utelämna `market`.
 - Skrällvakt där det finns en tydlig skrällkandidat.
-- **Tips**: exakt ett tecken (`1`, `X` eller `2`), det mest sannolika resultatet. I `why`: förklara kort och säg hur man bäst täcker upp om man inte spikar, t.ex. "Halvgardera med en 2:a" eller "Helgardera om möjligt, annars 1X". Känns matchen som en spik: skriv "Spik" och varför.
+- **Tips**: exakt ett tecken (`1`, `X` eller `2`), det mest sannolika resultatet. I `why`: skriv en pratig, mänsklig spelanalys som en erfaren tipsskribent, 2–4 stycken (skilj med en tom rad), ungefär 600–1 000 tecken. Beskriv hur matchen troligen utvecklas, vad som talar för och emot tecknet, skador/rotation/motivation och oddsen mot streck. Avsluta med hur man bäst täcker upp om man inte spikar, t.ex. "Halvgardera med en 2:a" eller "Helgardera om möjligt, annars 1X". Känns matchen som en spik: skriv att det är en spik och varför. Ingen jag-form, inget namn, ingen signatur. Texten ska låta som en människa, inte som en punktlista.
 
 Därefter på omgångsnivå: `overview` (summary + points), `skrall[]`, `caveats[]` (motstridiga källor, sena besked), `sources[]`.
 
 ## 3. Regler för innehållet
-- Skriv på svenska, sakligt och kortfattat. Egna ord, inga kopierade stycken, tabeller eller bilder. Fakta (siffror, namn, resultat) får återges.
+- Skriv på svenska och sakligt. Fullständiga meningar hellre än stolpar; var utförlig där det hjälper läsaren (tips, sammanfattning, form). Egna ord, inga kopierade stycken, tabeller eller bilder. Fakta (siffror, namn, resultat) får återges.
 - Nämn aldrig "Claude" eller "AI" i texten, och skriv inte i jag-form.
-- Skrapa inte Svenska Spels sidor och kopiera inte deras material. Hämta streck och odds bara från offentligt publicerade sammanställningar.
+- Svenska Spels publika matchsidor (stryktipset/europatipset, matchfakta, xG och liknande statistik) får läsas som en människa skulle göra, en match i taget, och är en bra källa för xG, målstatistik, tabeller, streck och odds. Läs bara sidor som är öppna utan inloggning. Gå inte runt inloggning, API-nycklar eller blockeringar och ladda inte ned sidor i bulk. Återge siffror och fakta med egna ord, kopiera aldrig deras analystexter, tabeller eller bilder, och skriv alltid ut Svenska Spel som källa i `sources` när du använt dem. Kommer du inte åt en sida: gå vidare med andra öppna källor eller lämna uppgiften tom.
 - Hellre ingen uppgift än en gissad. Osäkert ska stå som osäkert i texten eller i `caveats`.
 - Källor: lista sajtnamn (eller `{label,url}`), inte långa citat.
 

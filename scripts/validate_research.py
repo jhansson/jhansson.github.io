@@ -47,6 +47,18 @@ for i, m in enumerate(matches):
             errors.append(f"{tag}: form.{side}.last måste vara fem bokstäver V/O/F (är {last!r})")
         if not last:
             warnings.append(f'{tag}: form.{side}.last saknas (inga resultatbollar)')
+    g = m.get('goals')
+    if g is None:
+        warnings.append(f'{tag}: goals saknas (visas som "Ingen data tillgänglig")')
+    else:
+        for side in ('home', 'away'):
+            for key, val in (g.get(side) or {}).items():
+                if key not in ('xg', 'xgc', 'scored', 'conceded', 'h2h', 'venue'):
+                    errors.append(f'{tag}: goals.{side}.{key} är okänt fält')
+                elif val is not None and not isinstance(val, (int, float)):
+                    errors.append(f'{tag}: goals.{side}.{key} ska vara ett tal eller null')
+    if len(str(tip.get('why') or '')) < 350:
+        warnings.append(f'{tag}: tip.why är kort (under 350 tecken); skriv mer pratigt och utförligt')
     mk = m.get('market') or {}
     for key in ('odds', 'implied', 'streck'):
         if key in mk and len(mk[key]) != 3:

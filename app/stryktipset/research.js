@@ -144,6 +144,34 @@
     });
     return wrap;
   }
+  function goalsBlock(g,form){
+    const home=g&&g.home||{},away=g&&g.away||{};
+    // key, label, true if a higher value is better
+    const defs=[
+      ['xg','Förväntade mål (xG)',true],
+      ['xgc','Förväntade insläppta mål (xGC)',false],
+      ['scored','Snitt gjorda mål, hela säsongen',true],
+      ['conceded','Snitt insläppta mål, hela säsongen',false],
+      ['h2h','Snitt gjorda mål i inbördes möten (5 senaste)',true],
+      ['venue','Snitt gjorda mål hemma resp. borta',true]
+    ];
+    const num=v=>typeof v==='number'&&isFinite(v)?v:null;
+    const fmt=v=>String(Math.round(v*100)/100);
+    const wrap=h('div','rd-goals');
+    wrap.append(h('div','rd-grow rd-ghead',null,h('span',null,form?.home?.name||'Hemma'),h('span'),h('span',null,form?.away?.name||'Borta')));
+    let shown=0;
+    defs.forEach(([key,label,higher])=>{
+      const a=num(home[key]),b=num(away[key]);
+      if(a===null&&b===null)return;
+      shown++;
+      let better=null;
+      if(a!==null&&b!==null&&a!==b)better=(higher?a>b:a<b)?'home':'away';
+      const cell=(v,side)=>h('span','rd-gval'+(better===side?' rd-gbest':''),v===null?'–':fmt(v));
+      wrap.append(h('div','rd-grow',null,cell(a,'home'),h('span','rd-glabel',label),cell(b,'away')));
+    });
+    if(!shown)return section('Målstatistik',h('p','rd-muted','Ingen data tillgänglig.'));
+    return section('Målstatistik',wrap,g.note?para(g.note):null);
+  }
   function marketBlock(m){
     if(!m)return null;
     const wrap=h('div','rd-market');
@@ -176,6 +204,7 @@
       body.append(h('div','rd-warn','Research gäller "'+m.match+'" men kupongen visar "'+domName+'". Kontrollera att rätt omgång är inläst.'));
     if(m.summary)body.append(section('Sammanfattning',para(m.summary)));
     if(m.form)body.append(section('Tabell och form',columns(teamBlock(m.form.home?.name||'Hemma',m.form.home),teamBlock(m.form.away?.name||'Borta',m.form.away))));
+    body.append(goalsBlock(m.goals,m.form));
     if(m.injuries){
       const side=(label,items)=>h('div','rd-team rd-card',null,h('h4',null,label),list(items)||h('p','rd-muted','Inga kända.'));
       body.append(section('Skador och avstängningar',columns(side(m.form?.home?.name||'Hemma',m.injuries.home),side(m.form?.away?.name||'Borta',m.injuries.away))));
@@ -185,9 +214,13 @@
     const market=marketBlock(m.market);if(market)body.append(market);
     if(m.upset)body.append(section('Skrällvakt',para(m.upset)));
     if(m.tip){
-      body.append(h('div','rd-tip',null,
-        h('span','rd-tipsign',m.tip.sign||'?'),
-        h('div',null,null,h('strong',null,'Rekommenderat tips'),m.tip.why?h('div',null,m.tip.why):null)));
+      const paras=String(m.tip.why||'').split(/\n\s*\n/).map(t=>t.trim()).filter(Boolean);
+      const signs=h('div','rd-tipsigns');
+      ['1','X','2'].forEach(x=>signs.append(h('span','rd-tipbox'+(m.tip.sign===x?' rd-tipbox-on':''),x)));
+      const tip=h('div','rd-tip');
+      tip.append(h('div','rd-tiphead',null,h('strong',null,'Rekommenderat tips'),signs));
+      paras.forEach(t=>tip.append(h('p','rd-tiptext',t)));
+      body.append(tip);
     }
     const src=sources(m.sources||data.sources);if(src)body.append(src);
     body.append(h('p','rd-disclaimer','Skrivet utifrån öppna källor och inte ett säkert facit. Fakta kan vara felaktiga eller ha ändrats; kontrollera laguppställningar och skador innan du spelar.'));
