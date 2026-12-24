@@ -58,11 +58,11 @@
   let result=null,busy=false,runId=0;
   const current=()=>app.products[app.activeProduct];
   function persist(){try{localStorage.setItem(STORAGE_KEY,JSON.stringify(app))}catch{}}
-  function status(message,kind=''){const el=$('status');const show=kind==='error'||kind==='note'||(kind===''&&busy);el.textContent=show?message:'';el.className='status'+(kind?' '+kind:'');el.hidden=!show}
+  function status(message,kind=''){const el=$('status');const show=Boolean(message)&&(kind==='error'||kind==='note'||busy);el.textContent=show?message:'';el.className='status'+(kind?' '+kind:'');el.hidden=!show}
   function invalidate(message='Inställningarna har ändrats. Skapa rader igen.'){
     if(busy)runId++;
     result=null;clearDistribution();$('download').disabled=true;$('svenska-spel-link').classList.remove('ready');
-    $('eligible').textContent='—';$('count').textContent='—';$('price').textContent='—';$('guarantee').textContent='—';
+    $('eligible').textContent='—';$('guarantee').textContent='—';
     $('preview').textContent='Inga rader skapade ännu.';
     status(message);persist();
   }
@@ -492,7 +492,7 @@
     }
     if(token!==runId){busy=false;$('generate').disabled=false;return}
     $('eligible').textContent=format(eligible);
-    if(!eligible){busy=false;$('generate').disabled=false;$('count').textContent='0';$('price').textContent='0 kr';status('Inga rader uppfyller alla regler.','error');return}
+    if(!eligible){busy=false;$('generate').disabled=false;status('Inga rader uppfyller alla regler.','error');return}
     let rows;
     if(eligible<=target)rows=pool;
     else if(target<=200){status('Väljer spridda rader …');rows=await chooseDiverse(pool,target,product.matches,token)}
@@ -502,7 +502,7 @@
     const guarantee=await calculateGuarantee(rows,choices,token);
     busy=false;$('generate').disabled=false;if(token!==runId||guarantee===null)return;
     result={product:productName,rows};renderDistribution(rows);
-    $('count').textContent=format(rows.length);$('price').textContent=format(rows.length)+' kr';$('guarantee').textContent=guarantee+' rätt';$('download').disabled=false;$('svenska-spel-link').classList.add('ready');
+    $('guarantee').textContent=guarantee+' rätt';$('download').disabled=false;$('svenska-spel-link').classList.add('ready');
     $('preview').textContent=makeText(result,false);
     status(eligible<target?`Endast ${format(eligible)} rader klarar reglerna. Alla valdes.`:'','note');
   }
@@ -519,7 +519,7 @@
     try{localStorage.setItem(THEME_KEY,theme)}catch{}
   }
   document.querySelectorAll('[data-theme-choice]').forEach(btn=>btn.addEventListener('click',()=>setTheme(btn.dataset.themeChoice)));
-  setTheme(document.documentElement.dataset.theme==='sport'?'sport':'retro');
+  setTheme(document.documentElement.dataset.theme==='modern'?'modern':'retro');
   $('reset-signs').addEventListener('click',()=>{current().matches.forEach(m=>{m.signs=[];m.weights={}});renderMatches();invalidate('Alla tecken rensade. Välj minst ett per match.')});
   $('refresh-fixture').addEventListener('click',refreshFixtures);
   for(let n=1;n<=MAX_ROWS;n++){

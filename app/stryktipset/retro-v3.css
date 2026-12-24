@@ -163,23 +163,23 @@ html[data-theme="retro"][data-product="europatipset"] .stat-row strong.accent{co
 html[data-theme="retro"][data-product="europatipset"] .custom-sign.selected{background:#31704a;border-color:#31704a}
 html[data-theme="retro"][data-product="europatipset"] .retro-ball{filter:grayscale(1) sepia(1) hue-rotate(70deg) saturate(2)}
 
-html[data-theme="sport"][data-product="europatipset"]{--navy:#061e19;--navy2:#092d25;--panel:#09271f;--panel-deep:#071f19;--line:#376e5a;--line-soft:#244e3f;--lime:#9bea6a;--lime-dark:#72c443;--gold:#d0ef82}
-html[data-theme="sport"][data-product="europatipset"] body{background:radial-gradient(ellipse at 50% -10%,#1e4b38 0%,#0b2c25 48%,#061b17 100%)}
-html[data-theme="sport"][data-product="europatipset"] .hero{background:linear-gradient(100deg,#071d19 0%,#123f32 65%,#09271f 100%);border-bottom-color:#2b644d}
-html[data-theme="sport"][data-product="europatipset"] .panel{background:linear-gradient(160deg,#12392f 0%,#092b23 65%,#07221c 100%);border-color:#3d755d}
-html[data-theme="sport"][data-product="europatipset"] .match-row{background:#0e3229;border-bottom-color:#2c5948}
-html[data-theme="sport"][data-product="europatipset"] .match-row:nth-child(even){background:#0a2b2488}
-html[data-theme="sport"][data-product="europatipset"] .fixture-bar{background:#174333;border-color:#3b755b}
-html[data-theme="sport"][data-product="europatipset"] .product-switch{background:#07231dcc;border-color:#4c8666}
-html[data-theme="sport"][data-product="europatipset"] .hero-art{background:repeating-linear-gradient(30deg,transparent 0 35px,#9ad6aa2e 36px 38px,transparent 39px 70px),repeating-linear-gradient(150deg,transparent 0 35px,#9ad6aa2e 36px 38px,transparent 39px 70px)}
-html[data-theme="sport"][data-product="europatipset"] .pick{background:linear-gradient(#497a60,#2b5541)}
-html[data-theme="sport"][data-product="europatipset"] .pick.selected{background:linear-gradient(#c4f49b,#77ca48)}
-html[data-theme="sport"][data-product="europatipset"] .pick.weighted{background:linear-gradient(#ffdc84,#f6aa31)}
-html[data-theme="sport"][data-product="europatipset"] .target-row input,
-html[data-theme="sport"][data-product="europatipset"] .global-rule input,
-html[data-theme="sport"][data-product="europatipset"] .custom-fields input{background:#143d31;border-color:#4e8065}
-html[data-theme="sport"][data-product="europatipset"] .export-actions button,
-html[data-theme="sport"][data-product="europatipset"] .status{background:#164332;border-color:#3d7357}
+html[data-theme="modern"][data-product="europatipset"]{--navy:#061e19;--navy2:#092d25;--panel:#09271f;--panel-deep:#071f19;--line:#376e5a;--line-soft:#244e3f;--lime:#9bea6a;--lime-dark:#72c443;--gold:#d0ef82}
+html[data-theme="modern"][data-product="europatipset"] body{background:radial-gradient(ellipse at 50% -10%,#1e4b38 0%,#0b2c25 48%,#061b17 100%)}
+html[data-theme="modern"][data-product="europatipset"] .hero{background:linear-gradient(100deg,#071d19 0%,#123f32 65%,#09271f 100%);border-bottom-color:#2b644d}
+html[data-theme="modern"][data-product="europatipset"] .panel{background:linear-gradient(160deg,#12392f 0%,#092b23 65%,#07221c 100%);border-color:#3d755d}
+html[data-theme="modern"][data-product="europatipset"] .match-row{background:#0e3229;border-bottom-color:#2c5948}
+html[data-theme="modern"][data-product="europatipset"] .match-row:nth-child(even){background:#0a2b2488}
+html[data-theme="modern"][data-product="europatipset"] .fixture-bar{background:#174333;border-color:#3b755b}
+html[data-theme="modern"][data-product="europatipset"] .product-switch{background:#07231dcc;border-color:#4c8666}
+html[data-theme="modern"][data-product="europatipset"] .hero-art{background:repeating-linear-gradient(30deg,transparent 0 35px,#9ad6aa2e 36px 38px,transparent 39px 70px),repeating-linear-gradient(150deg,transparent 0 35px,#9ad6aa2e 36px 38px,transparent 39px 70px)}
+html[data-theme="modern"][data-product="europatipset"] .pick{background:linear-gradient(#497a60,#2b5541)}
+html[data-theme="modern"][data-product="europatipset"] .pick.selected{background:linear-gradient(#c4f49b,#77ca48)}
+html[data-theme="modern"][data-product="europatipset"] .pick.weighted{background:linear-gradient(#ffdc84,#f6aa31)}
+html[data-theme="modern"][data-product="europatipset"] .target-row input,
+html[data-theme="modern"][data-product="europatipset"] .global-rule input,
+html[data-theme="modern"][data-product="europatipset"] .custom-fields input{background:#143d31;border-color:#4e8065}
+html[data-theme="modern"][data-product="europatipset"] .export-actions button,
+html[data-theme="modern"][data-product="europatipset"] .status{background:#164332;border-color:#3d7357}
 .upload-link{display:block;margin-top:11px;color:var(--lime);font-size:.77rem;font-weight:800;text-align:center;text-underline-offset:3px}
 .upload-link:hover{color:#fff}.upload-link:focus-visible{outline:2px solid #fff;outline-offset:3px}
 .upload-hint{margin:5px 0 0;color:#8fa9bd;font-size:.7rem;text-align:center}

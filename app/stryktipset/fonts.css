@@ -158,7 +158,7 @@ html .mi{font-family:'Material Symbols Outlined'!important;font-style:normal!imp
 .export-actions .upload-link.step-btn{margin:0;display:flex;background:#102f4e;color:#e4edf5;border:1px solid #355775;border-radius:7px;font-size:.88rem;font-weight:800}
 .export-actions .upload-link.step-btn:not(.ready){opacity:.6}
 .export-actions .upload-link.step-btn:hover{border-color:var(--lime);color:var(--lime);opacity:1}
-html[data-theme="sport"][data-product="europatipset"] .export-actions .upload-link.step-btn{background:#164332;border-color:#3d7357}
+html[data-theme="modern"][data-product="europatipset"] .export-actions .upload-link.step-btn{background:#164332;border-color:#3d7357}
 html[data-theme="retro"] .export-actions .upload-link.step-btn{background:#f6e9d0;border:1px solid #2d527a;border-radius:2px;color:#174472;font-family:var(--f-sans);font-style:normal;font-weight:700;font-size:.94rem;letter-spacing:.02em}
 html[data-theme="retro"] .export-actions .upload-link.step-btn:hover{color:#a72a2f;border-color:#a72a2f}
 html[data-theme="retro"][data-product="europatipset"] .export-actions .upload-link.step-btn{border-color:#397954;color:#245a3d}
