@@ -1,0 +1,908 @@
+{
+  "product": "Stryktipset",
+  "drawNumber": 4985,
+  "updatedAt": "2026-12-24T09:21:25+01:00",
+  "overview": {
+    "summary": "En renodlad engelsk annandagskupong med sex matcher från Premier League och sju från Championship. Spelstopp är 15:59 på lördagen. Elva matcher börjar 16:00, medan Hull–Liverpool spelas 18:30 och Newcastle–Manchester City 21:00, så i de två sista finns inga startelvor att gå på. Sju av de tretton oddsfavoriterna spelar på bortaplan, och flera av dem möter lag som är klart starkare hemma än borta.",
+    "points": [
+      "Tryggast ser Liverpool, Brentford och West Ham ut. Liverpool är underspelat mot oddsen, Brentford något överspelat och West Ham överspelat.",
+      "Mest överspelade favoriter, folket mot oddsen: Stoke (60 % mot 43 %), Cardiff (55 % mot 45 %), West Bromwich (57 % mot 48 %), Everton (62 % mot 53 %) och Tottenham (51 % mot 44 %).",
+      "Favoriter som folket tror mindre på än oddsen: Liverpool (55 % mot 64 %), Manchester City (47 % mot 53 %) och Birmingham (41 % mot 45 %).",
+      "Svårast att tippa: Preston–Derby, Tottenham–Bournemouth, Stoke–Wrexham, Blackburn–Birmingham och Charlton–Southampton.",
+      "Chansstatistiken går emot tabellen på flera håll: Newcastle och Stoke har fått ut mer än spelet visat, medan Bournemouth, Sunderland, Lincoln, Millwall och Preston har fått ut mindre."
+    ]
+  },
+  "skrall": [
+    "Wrexham borta mot Stoke: 17 % mot ca 28 % i oddsen. Lagen är jämna i chansstatistiken trots åtta placeringars skillnad.",
+    "Millwall borta mot Cardiff: 19 % mot ca 31 %. Millwall skapar betydligt mer än poängen visar och har fyra raka matcher utan förlust.",
+    "Bournemouth borta mot Tottenham: 23 % mot ca 30 %. Bournemouth är obesegrat i de fyra senaste mötena.",
+    "Lincoln hemma mot West Bromwich: 19 % mot ca 24 %. Lincoln är obesegrat under sin nya tränare.",
+    "Norwich borta mot West Ham: 15 % mot ca 21 %. Norwich har elva raka ligamatcher utan förlust, men många spelare saknas."
+  ],
+  "caveats": [
+    "Streck och odds rör sig fram till spelstopp 15:59. Kontrollera den officiella kupongen.",
+    "Skadelägena bygger på presskonferenser och förhandsartiklar från dagarna före jul, inte på startelvor. Sena besked kan komma på juldagen och på matchdagen.",
+    "Uppgifterna går isär om Dedic (Newcastle), Ballard (Sunderland), Julian Araujo (Bournemouth), Ben Johnson och Galbraith (Stoke), Price (West Bromwich), Matt Clarke (Derby), Wiley (Preston) samt Areola (West Ham) och Mattsson (Norwich).",
+    "Ipswich sparkade Gary O'Neil den 20 december. Vem som leder laget mot Brentford var inte bekräftat när texten skrevs.",
+    "Southampton har fått fyra poängs avdrag. Tabellplatsen och poängen här är efter avdraget.",
+    "Lagen spelar tätt under helgerna, så rotation är att vänta även där inget har sagts."
+  ],
+  "sources": [
+    "Svenska Spel",
+    "ESPN",
+    "Sports Mole",
+    "WhoScored",
+    "Fantasy Football Scout",
+    "RotoWire",
+    "Sky Sports",
+    "LiveScore",
+    "Hayters",
+    "Read Everton",
+    "Brentford FC",
+    "TWTD",
+    "Saints Marching",
+    "Charlton Athletic FC",
+    "Southwark News",
+    "The Stacey West",
+    "Racecourse Ramble",
+    "Claret & Hugh"
+  ],
+  "matches": [
+    {
+      "no": 1,
+      "match": "Newcastle - Manchester City",
+      "league": "Premier League",
+      "kickoff": "2026-12-26T21:00:00+01:00",
+      "tip": {
+        "sign": "2",
+        "why": "Newcastle kommer in i matchen med två raka segrar, 3–0 i Ipswich och 4–1 i Brentford, och Harvey Barnes gör mål på det mesta. Men båda segrarna kom på bortaplan, och den senaste mot tio man i en timme. Hemma på St James' Park har laget bara vunnit två av åtta ligamatcher.\n\nCity har varit bättre i nästan allt som går att mäta. De skapar mest av de två, släpper till minst och har så gott som full trupp. Det som stör bilden är att bortaspelet har hackat. Ingen bortaseger i ligan sedan början av oktober är en lång torka för ett topplag, och Maresca har sagt rakt ut att Haaland inte kan spela allt under helgerna.\n\nFolket är lite svalare för tvåan än oddsen, så City är inget dåligt streck. Samtidigt är det en kvällsmatch utan kända startelvor, på en arena där det kan bli stökigt. Halvgardera gärna med ett kryss."
+      },
+      "summary": "Åttan tar emot tvåan i annandagens sista match. Newcastle har två raka segrar men har tagit 16 av sina 25 poäng på bortaplan och är sämre hemma än ryktet säger. City är sex poäng bakom serieledande Arsenal och behöver vinna för att hänga på. Sett till chanserna är skillnaden mellan lagen större än sex poäng: Newcastle har fått ut betydligt mer än spelet visat.",
+      "form": {
+        "home": {
+          "name": "Newcastle",
+          "position": "8:a",
+          "points": "25",
+          "record": "7V 4O 5F",
+          "last": "VVFVV",
+          "text": "Hemma 2V 3O 3F med 10–11 i mål. Fyra segrar på de fem senaste, bland annat 2–1 mot Manchester United och 4–1 i Brentford, där motståndarna fick en man utvisad efter en halvtimme. Den senaste hemmamatchen slutade med förlust 0–1 mot Sunderland. Laget skapar för 1,26 förväntade mål per match och släpper till för 1,65, vilket normalt räcker till en klart lägre placering."
+        },
+        "away": {
+          "name": "Manchester City",
+          "position": "2:a",
+          "points": "31",
+          "record": "9V 4O 3F",
+          "last": "VOOVO",
+          "text": "Borta 3V 2O 2F med 13–9 i mål, men ingen bortaseger i ligan sedan början av oktober. Senast blev det 2–1 hemma mot Hull efter två mål av Haaland. Dessförinnan 5–0 mot Bradford i cupen, 3–3 mot Chelsea och 1–2 borta mot Barcelona i Champions League. City skapar för 1,93 förväntade mål per match och släpper till för drygt ett."
+        }
+      },
+      "injuries": {
+        "home": [
+          "Yoane Wissa är avstängd efter fem gula kort",
+          "Tino Livramento (hamstring) och Jaouen saknas",
+          "Dan Burn (fotled) är ett stort frågetecken enligt tränaren Jaissle",
+          "Sven Botman (rygg) är tveksam",
+          "Amar Dedic: uppgifterna går isär, men han kan vara tillbaka"
+        ],
+        "away": [
+          "Mateo Kovacic (häl) tränar ännu inte med laget",
+          "Antoine Semenyo är tillbaka och ger ett alternativ i anfallet"
+        ]
+      },
+      "news": {
+        "home": [
+          "Harvey Barnes gjorde två mål i Brentford och är uppe i åtta för säsongen.",
+          "Lewis Miley har fått spela högerback när Livramento är borta."
+        ],
+        "away": [
+          "Enzo Maresca säger att det är omöjligt för Haaland att spela alla matcher och att han behöver vila någon gång. Haaland har gjort 15 mål.",
+          "Maresca försvarade målvakten Donnarumma efter misstaget bakom Hulls mål senast.",
+          "City spelar borta mot Everton redan den 29 december."
+        ],
+        "general": [
+          "Matchen börjar fem timmar efter spelstopp, så laguppställningarna är inte kända när kupongen lämnas in."
+        ]
+      },
+      "h2h": "City har vunnit fyra av de fem senaste mötena, senast 3–1 på St James' Park i FA-cupen i mars 2026. Newcastles enda seger i raden är 2–1 hemma i ligan i november 2025.",
+      "market": {
+        "odds": [4.1, 4.2, 1.87],
+        "implied": [24, 23, 53],
+        "streck": [28, 25, 47],
+        "note": "Folket tror lite mer på Newcastle än oddsen gör. City är svagt underspelat."
+      },
+      "upset": "Vilar Haaland och Barnes håller i formen finns läget för Newcastle, men hemmafacit talar emot.",
+      "goals": {
+        "home": { "xg": 1.26, "xgc": 1.65, "scored": 1.56, "conceded": 1.31, "h2h": 1.0, "venue": 1.25 },
+        "away": { "xg": 1.93, "xgc": 1.05, "scored": 2.0, "conceded": 1.31, "h2h": 2.2, "venue": 1.86 }
+      },
+      "sources": ["Svenska Spel", "ESPN", "Sports Mole", "Fantasy Football Scout"]
+    },
+    {
+      "no": 2,
+      "match": "Hull - Liverpool",
+      "league": "Premier League",
+      "kickoff": "2026-12-26T18:30:00+01:00",
+      "tip": {
+        "sign": "2",
+        "why": "Hull är en av säsongens stora överraskningar. Nykomlingen ligger nia och har inte förlorat en enda hemmamatch i ligan. Spurs åkte därifrån med 0–2 i den senaste hemmamatchen, och i helgen gjorde Hull livet surt för Manchester City i en 1–2-förlust.\n\nÄndå är det svårt att komma runt klasskillnaden. Liverpool skapar nästan dubbelt så mycket som Hull, som har levt på ett tajt försvar och bra utdelning. Fem av Hulls åtta hemmamatcher har dessutom slutat oavgjort, så obesegrat betyder inte att det regnar segrar. Oron hos Liverpool gäller försvaret: Araujo är avstängd, van Dijk har inte tränat med laget och det har gått sjukdom i truppen. Framåt har Isak tystnat, men Gakpo klev fram med två mål senast.\n\nFolket är försiktigare än oddsen här, och det gör tvåan till ett av kupongens bättre favoritstreck. Den går att spika. Vill man ha ett skydd är det krysset som ligger närmast till hands."
+      },
+      "summary": "Nian mot fyran, och bara fem poäng skiljer. Hull är obesegrat hemma men har byggt sin placering på få insläppta mål snarare än på många egna chanser. Liverpool har varit ojämnt under hösten men förlorar sällan borta. Skade- och sjukdomsläget i Liverpools försvar är det som främst håller liv i skrällchansen.",
+      "form": {
+        "home": {
+          "name": "Hull",
+          "position": "9:a",
+          "points": "24",
+          "record": "6V 6O 4F",
+          "last": "FVVOV",
+          "text": "Hemma 3V 5O 0F med 12–6 i mål. Förlusten med 1–2 mot Manchester City senast bröt en svit på sex matcher utan nederlag, där 2–0 mot Spurs och 2–0 i Bournemouth var de tyngsta resultaten. Laget släpper in ett mål per match i snitt. Chanserna är däremot få, ungefär ett förväntat mål per match framåt och ett och ett halvt bakåt."
+        },
+        "away": {
+          "name": "Liverpool",
+          "position": "4:a",
+          "points": "29",
+          "record": "8V 5O 3F",
+          "last": "VOFVO",
+          "text": "Borta 4V 2O 1F med 11–8 i mål. Vann med 2–1 mot Spurs senast efter två mål av Gakpo, men hade dessförinnan 0–0 mot Leeds och 0–3 mot Chelsea i ligan samt en förlust mot Porto i Champions League. Skapar för 1,96 förväntade mål per match men har bara gjort 1,44, så avsluten har varit en svag punkt."
+        }
+      },
+      "injuries": {
+        "home": [
+          "Oli McBurnie (lår), Iroegbunam, Stroud, Morita, Targett och Matazo saknas",
+          "Lewie Coyle är borta efter en hjärnskakning",
+          "Ryan Giles (vad) är tveksam men kan komma tillbaka"
+        ],
+        "away": [
+          "Ronald Araujo är avstängd efter för många gula kort",
+          "Virgil van Dijk (knä) har bara tränat individuellt och är osäker",
+          "Ryan Gravenberch (häl) väntas inte hinna",
+          "Wataru Endo, Hugo Ekitike och Conor Bradley saknas",
+          "Flera spelare har varit sjuka, bland dem Szoboszlai"
+        ]
+      },
+      "news": {
+        "home": [
+          "Tränaren Sergej Jakirovic ger spelarna ledigt på juldagen.",
+          "Ansah gjorde målet borta mot Manchester City och leder troligen anfallet när McBurnie är borta."
+        ],
+        "away": [
+          "Andoni Iraola säger att Gravenberch har tagit ett stort kliv framåt men troligen inte är redo.",
+          "Unge mittbacken Giovanni Leoni närmar sig sina första minuter efter en lång knäskada.",
+          "Alexander Isak har gått fem raka ligaomgångar utan mål."
+        ],
+        "general": [
+          "Matchen börjar två och en halv timme efter spelstopp, så startelvorna är inte kända när kupongen lämnas in."
+        ]
+      },
+      "h2h": "Lagen har inte mötts i ligan sedan säsongen 2016/17, då de tog varsin hemmaseger: Liverpool 5–1 och Hull 2–0. Hull har faktiskt två segrar och ett kryss på de fem senaste, men de matcherna säger lite om dagens lag.",
+      "market": {
+        "odds": [6.25, 4.7, 1.54],
+        "implied": [16, 21, 64],
+        "streck": [22, 23, 55],
+        "note": "Liverpool är underspelat, vilket är ovanligt för en så klar favorit."
+      },
+      "upset": "Hull är obesegrat hemma, men har kryssat fem av åtta. Ett oavgjort resultat är en troligare överraskning än en hemmaseger.",
+      "goals": {
+        "home": { "xg": 1.0, "xgc": 1.51, "scored": 1.38, "conceded": 1.0, "h2h": 0.8, "venue": 1.5 },
+        "away": { "xg": 1.96, "xgc": 1.36, "scored": 1.44, "conceded": 1.0, "h2h": 1.4, "venue": 1.57 }
+      },
+      "sources": ["Svenska Spel", "ESPN", "Sports Mole", "Fantasy Football Scout"]
+    },
+    {
+      "no": 3,
+      "match": "Everton - Sunderland",
+      "league": "Premier League",
+      "kickoff": "2026-12-26T16:00:00+01:00",
+      "tip": {
+        "sign": "1",
+        "why": "Två lag som längtar efter en seger. Everton har gått sex ligamatcher utan att vinna och Sunderland har bara vunnit en av sina fem senaste. Skillnaden är att Everton får spela hemma, där det bara har blivit en ligaförlust på hela säsongen, medan Sunderland har åtta mål framåt och femton bakåt på resande fot.\n\nDet största argumentet för ettan är annars Sunderlands frånvarolista. Brobbey är borta, Xhaka har fått ett bakslag och Talbi saknas. Det är ryggraden i laget. Everton saknar i sin tur avstängde Garner, och det gnisslar i anfallet, där Moyes öppet har kritiserat Barry. Armstrong kan få chansen efter målet som inhoppare i Nottingham.\n\nFolket har dragit iväg med ettan mer än oddsen motiverar. Sunderland har skapat bättre än placeringen visar och spelade kryss i båda de senaste omgångarna. Ettan är rätt tecken, men formen är för svag för att den ska kännas helt säker. Halvgardera med 1X om det finns utrymme."
+      },
+      "summary": "Fjortonde mot sextonde, med fyra poäng emellan. Båda lagen har svag form, men Everton har en stabil hemmaplan att luta sig mot och Sunderland har bara vunnit en bortamatch. Gästerna saknar dessutom flera av sina viktigaste spelare. Everton är en rimlig favorit, men är hårt streckat för ett lag som inte har vunnit på sex omgångar.",
+      "form": {
+        "home": {
+          "name": "Everton",
+          "position": "14:e",
+          "points": "18",
+          "record": "4V 6O 6F",
+          "last": "FFOFO",
+          "text": "Hemma 3V 3O 1F med 10–7 i mål, borta bara en seger på nio försök. Förlorade med 1–2 i Nottingham senast, i David Moyes femhundrade ligamatch som tränare för klubben. De tre senaste ligaförlusterna har alla slutat 1–2. En cupseger med 4–0 mot Fleetwood är det enda ljuset i december."
+        },
+        "away": {
+          "name": "Sunderland",
+          "position": "16:e",
+          "points": "14",
+          "record": "3V 5O 8F",
+          "last": "OOVFF",
+          "text": "Borta 1V 2O 5F med 8–15 i mål. Den enda bortasegern är 1–0 i derbyt mot Newcastle. De två senaste ligamatcherna har slutat 2–2, mot Nottingham Forest och Crystal Palace, och däremellan åkte laget ur cupen mot Palace. Målsnittet på 0,88 är lågt, men chanserna har räckt till ungefär 1,3 förväntade mål per match."
+        }
+      },
+      "injuries": {
+        "home": [
+          "James Garner är avstängd efter fem gula kort",
+          "Christian Nørgaard är långtidsskadad"
+        ],
+        "away": [
+          "Brian Brobbey har en allvarligare skada enligt tränaren Le Bris",
+          "Granit Xhaka har fått ett bakslag och saknas, liksom Talbi och Browne",
+          "Enzo Le Fée (ledband) missar troligen matchen",
+          "Wilson Isidor är tillbaka i träning och nära spel",
+          "Omar Alderete (sjuk) är tveksam och Chris Rigg är sliten",
+          "Dan Ballard: uppgifterna går isär om han är redo"
+        ]
+      },
+      "news": {
+        "home": [
+          "David Moyes riktade kritik mot anfallaren Barry efter förlusten i Nottingham. Barry har ändå gjort 13 mål i alla tävlingar.",
+          "Armstrong gjorde mål som inhoppare senast och är ett alternativ från start.",
+          "Jack Grealish och Jake O'Brien byttes in i halvtid i den senaste matchen."
+        ],
+        "away": [
+          "Régis Le Bris räknar med att Isidor snart är tillbaka, vilket kan bli viktigt när Brobbey är borta.",
+          "Ballard och Mundle har börjat träna med laget igen."
+        ],
+        "general": []
+      },
+      "h2h": "Sunderland vann med 3–1 på Hill Dickinson Stadium i maj 2026. Förra säsongen kryssade lagen dessutom 1–1 både i ligan och i FA-cupen.",
+      "market": {
+        "odds": [1.86, 3.6, 4.8],
+        "implied": [53, 27, 20],
+        "streck": [62, 24, 14],
+        "note": "Everton är överspelat. Både krysset och tvåan är understreckade."
+      },
+      "upset": "Sunderland vann på samma arena i maj och skapar mer än tabellen visar. Frånvaron av Brobbey och Xhaka drar ned chansen.",
+      "goals": {
+        "home": { "xg": 1.42, "xgc": 1.71, "scored": 1.13, "conceded": 1.44, "h2h": 1.6, "venue": 1.43 },
+        "away": { "xg": 1.3, "xgc": 1.57, "scored": 0.88, "conceded": 1.56, "h2h": 1.0, "venue": 1.0 }
+      },
+      "sources": ["Svenska Spel", "ESPN", "Read Everton", "Fantasy Football Scout"]
+    },
+    {
+      "no": 4,
+      "match": "Fulham - Brighton",
+      "league": "Premier League",
+      "kickoff": "2026-12-26T16:00:00+01:00",
+      "tip": {
+        "sign": "2",
+        "why": "Fulham är i fritt fall. Nio ligamatcher utan seger, sämst facit av alla på hemmaplan och en tränare i Arbeloa som sitter löst. Till det kommer två avstängningar, Antonee Robinson och Shea Charles, i en trupp som redan saknar folk på mitten och kanterna.\n\nBrighton är motsatsen. Laget ligger trea, har släppt in minst mål i hela ligan och krossade Ipswich med 4–0 i helgen. Chansstatistiken backar upp det: 2,18 förväntade mål framåt per match är bäst på kupongens Premier League-del. Lewis Dunk och Mitoma saknas, men i övrigt är truppen i bra skick.\n\nInvändningen är att Brighton inte är lika vasst borta, tre segrar på åtta matcher, och att Craven Cottage har varit en besvärlig adress genom åren. Fulham har bara förlorat ett av de fem senaste mötena. Tvåan är ändå klart mest trolig och rimligt streckad. Den duger som spik för den som vill våga, annars är X2 det naturliga skyddet."
+      },
+      "summary": "Trean gästar sjuttonde laget, och 17 poäng skiljer. Fulham har inte vunnit i ligan på nio omgångar och har svårt både framåt och bakåt, medan Brighton har byggt sin säsong på ett försvar som bara släppt in elva mål. Fulham saknar dessutom två avstängda spelare. Det som ger hemmalaget hopp är historiken mellan lagen och att Brighton har tappat en del poäng på bortaplan.",
+      "form": {
+        "home": {
+          "name": "Fulham",
+          "position": "17:e",
+          "points": "13",
+          "record": "2V 7O 7F",
+          "last": "FFOOF",
+          "text": "Hemma 1V 2O 4F med 7–11 i mål, svagast i ligan. Föll med 0–3 i Leeds senast, där Robinson blev utvisad, och med 0–2 hemma mot Brentford omgången före. Dessförinnan kryss borta mot både Everton och Spurs. Laget gör mindre än ett mål per match trots chanser för 1,41, så effektiviteten har svikit."
+        },
+        "away": {
+          "name": "Brighton",
+          "position": "3:a",
+          "points": "30",
+          "record": "9V 3O 4F",
+          "last": "VVOOF",
+          "text": "Borta 3V 2O 3F med 11–8 i mål. Slog Ipswich med 4–0 och Everton med 2–1 i de två senaste ligamatcherna, med 1–1 mot Panathinaikos i Conference League emellan. De två närmast föregående bortamatcherna i ligan slutade 0–0. Tio hållna nollor på sexton omgångar säger det mesta om försvarsspelet."
+        }
+      },
+      "injuries": {
+        "home": [
+          "Antonee Robinson är avstängd efter rött kort",
+          "Shea Charles är avstängd efter fem gula kort",
+          "King (fotled), Oscar Bobb, Ryan Sessegnon och Lecomte saknas",
+          "Larsson och Emile Smith Rowe är osäkra"
+        ],
+        "away": [
+          "Lewis Dunk (muskelskada) är borta till början av januari",
+          "Kaoru Mitoma (hamstring) börjar träna först nästa vecka",
+          "Evan Ferguson (fotled) och Malick Yalcouyé (knä) saknas"
+        ]
+      },
+      "news": {
+        "home": [
+          "Tränaren Álvaro Arbeloa är hårt pressad efter nio ligamatcher utan seger."
+        ],
+        "away": [
+          "Fabian Hürzeler berömmer Yankuba Minteh, som gjorde mål direkt efter sitt inhopp mot Ipswich och närmar sig toppform.",
+          "Diego Gómez gjorde två mål mot Ipswich.",
+          "Stefanos Tzimas är skadefri efter nästan ett år och bygger matchform i U21-laget."
+        ],
+        "general": []
+      },
+      "h2h": "Fulham har tre segrar, ett kryss och en förlust på de fem senaste. Senast på Craven Cottage, i januari 2026, vann Fulham med 2–1.",
+      "market": {
+        "odds": [4.2, 3.85, 1.92],
+        "implied": [23, 26, 51],
+        "streck": [22, 24, 54],
+        "note": "Folk och odds är nästan överens. Brighton är marginellt överspelat."
+      },
+      "upset": "Fulham brukar trivas mot Brighton, men formen och avstängningarna gör en hemmaseger svår att tro på.",
+      "goals": {
+        "home": { "xg": 1.41, "xgc": 1.58, "scored": 0.94, "conceded": 1.44, "h2h": 2.0, "venue": 1.0 },
+        "away": { "xg": 2.18, "xgc": 1.32, "scored": 2.0, "conceded": 0.69, "h2h": 1.0, "venue": 1.38 }
+      },
+      "sources": ["Svenska Spel", "ESPN", "Sports Mole", "Fantasy Football Scout"]
+    },
+    {
+      "no": 5,
+      "match": "Tottenham - Bournemouth",
+      "league": "Premier League",
+      "kickoff": "2026-12-26T16:00:00+01:00",
+      "tip": {
+        "sign": "1",
+        "why": "En riktigt lurig match mellan två lag som inte får ihop det just nu. Spurs har gått fyra ligamatcher utan seger och Bournemouth sex matcher i alla tävlingar. Någon måste ta tag i det, och hemmaplan ger Spurs ett litet övertag. James Maddison har dessutom hittat målformen med tre mål på fyra matcher.\n\nTittar man på chanserna är det däremot Bournemouth som borde ligga högre. De skapar mer än Spurs och har fått klart färre poäng än spelet förtjänat. Problemet är att de läcker: 1–4 mot Arsenal, 2–4 mot Liverpool i cupen och ett sent kvitteringsmål mot Coventry i helgen. Borta har målen ramlat in åt båda håll hela säsongen. Och Spurs har inte slagit Bournemouth på fyra försök.\n\nEttan är mest trolig, men bara med liten marginal, och folket har streckat den hårdare än oddsen. Tvåan är underspelad. Det här är en match att helgardera om möjligt, annars 12."
+      },
+      "summary": "Tolvan mot elvan, med tre poäng emellan. Båda har tappat fart under december, men Bournemouth har den bättre chansbilden och en stark svit mot just Spurs. Spurs har hemmaplan och ett försvar som hållit ihop hyggligt. Oddsen lutar åt hemmaseger, men det är en av kupongens öppnaste matcher.",
+      "form": {
+        "home": {
+          "name": "Tottenham",
+          "position": "12:a",
+          "points": "20",
+          "record": "5V 5O 6F",
+          "last": "FFOOV",
+          "text": "Hemma 3V 3O 2F med 11–8 i mål. Förlorade med 1–2 mot Liverpool och 0–2 mot Hull i de två senaste, båda borta. De två senaste hemmamatcherna, mot Arsenal och Fulham, slutade 1–1. Laget gör bara drygt ett mål per match, och chanserna har varit värda omkring ett och ett halvt."
+        },
+        "away": {
+          "name": "Bournemouth",
+          "position": "11:a",
+          "points": "23",
+          "record": "6V 5O 5F",
+          "last": "OFFOV",
+          "text": "Borta 3V 1O 3F med 12–15 i mål, alltså nästan fyra mål per match. Tappade segern mot Coventry sent senast, 1–1, och har dessutom förlorat mot Arsenal, Hull, Liverpool i cupen och Plzen i Europa League den senaste tiden. Chansstatistiken, 1,83 framåt mot 1,41 bakåt, hör hemma betydligt högre upp i tabellen."
+        }
+      },
+      "injuries": {
+        "home": [
+          "Tosin (vad) är borta i minst tio dagar",
+          "Savio (hamstring), Xavi Simons, Wilson Odobert och Mychajlo Mudryk saknas",
+          "Williams-Barnett är tillgänglig igen"
+        ],
+        "away": [
+          "Juanlu Sánchez (fotled) och Alex Toth (hamstring) saknas",
+          "Alex Scott har tränat efter smällen mot ögat och väntas kunna spela",
+          "Julian Araujo: uppgifterna går isär"
+        ]
+      },
+      "news": {
+        "home": [
+          "Roberto De Zerbi tar Dominic Solanke i försvar efter flera missade målchanser.",
+          "Maddison har gjort tre mål på de fyra senaste matcherna.",
+          "Micky van de Ven är ett gult kort från avstängning."
+        ],
+        "away": [
+          "Marco Rose ser ingen större oro kring Scott.",
+          "Laget har inte vunnit på sex matcher i alla tävlingar, men skadelistan är kort."
+        ],
+        "general": []
+      },
+      "h2h": "Bournemouth är obesegrat i de fyra senaste mötena, med tre segrar och ett kryss. Förra säsongen vann de både borta, 1–0, och hemma, 3–2.",
+      "market": {
+        "odds": [2.2, 3.75, 3.3],
+        "implied": [44, 26, 30],
+        "streck": [51, 26, 23],
+        "note": "Tottenham är överspelat och Bournemouth underspelat."
+      },
+      "upset": "Bournemouth har både historiken och chansstatistiken på sin sida, och bara 23 procent av folket.",
+      "goals": {
+        "home": { "xg": 1.48, "xgc": 1.3, "scored": 1.06, "conceded": 1.06, "h2h": 1.4, "venue": 1.38 },
+        "away": { "xg": 1.83, "xgc": 1.41, "scored": 1.38, "conceded": 1.38, "h2h": 1.6, "venue": 1.71 }
+      },
+      "sources": ["Svenska Spel", "ESPN", "Hayters", "Fantasy Football Scout"]
+    },
+    {
+      "no": 6,
+      "match": "Ipswich - Brentford",
+      "league": "Premier League",
+      "kickoff": "2026-12-26T16:00:00+01:00",
+      "tip": {
+        "sign": "2",
+        "why": "Ipswich är i kris. Tio ligamatcher utan seger, fyra raka förluster och nio insläppta mål på de tre senaste. Gary O'Neil fick gå dagen efter 0–4 i Brighton, och vem som sitter på bänken på annandagen är inte klart. Anthony Barry ligger bäst till men var inte presenterad när det här skrevs.\n\nBrentford åker dit som sexa och har bara förlorat en av sju bortamatcher i ligan. Den stora smällen kom i helgen, 1–4 hemma mot Newcastle, men då spelade laget med en man mindre i en timme efter Kellehers röda kort. Han är nu avstängd och ersätts av Valdimarsson, som såg lite osäker ut när han kom in. Det är väl den tydligaste svagheten.\n\nEn ny tränare kan ge en kick, och Portman Road har varit Ipswichs bästa plats. Men skillnaden i kvalitet och självförtroende är stor, och strecken ligger nära oddsen. Tvåan är en av kupongens stabilare favoriter och kan spikas. Den som är rädd för tränareffekten tar med krysset."
+      },
+      "summary": "Sexan möter nittonde laget. Ipswich har sparkat sin tränare efter tio ligamatcher utan seger och släpper till mest chanser av kupongens Premier League-lag. Brentford kommer från en tung förlust med tio man men har varit svårslaget på bortaplan. Osäkerheten handlar om vad ett tränarbyte kan göra och om reservmålvakten i Brentford.",
+      "form": {
+        "home": {
+          "name": "Ipswich",
+          "position": "19:e",
+          "points": "12",
+          "record": "3V 3O 10F",
+          "last": "FFFFO",
+          "text": "Hemma 2V 2O 3F med 8–12 i mål. Fyra raka förluster: 0–2 i Coventry, 1–2 i Leeds, 0–3 hemma mot Newcastle och 0–4 i Brighton. Den senaste poängen kom i 2–2 mot Aston Villa. Laget släpper in drygt två mål per match, och de förväntade målen bakåt ligger på nästan samma nivå."
+        },
+        "away": {
+          "name": "Brentford",
+          "position": "6:a",
+          "points": "25",
+          "record": "6V 7O 3F",
+          "last": "FVOOV",
+          "text": "Borta 2V 4O 1F med 12–8 i mål, bland annat 4–0 mot Manchester United och 2–0 mot Fulham. Tog dessutom poäng av både Arsenal och Manchester City före förlusten mot Newcastle. Sju kryss på sexton matcher visar att laget är svårt att slå men inte alltid stänger matcherna. Chanserna framåt och bakåt är ungefär lika stora."
+        }
+      },
+      "injuries": {
+        "home": [
+          "Palacios (hamstring) och Darnell Furlong (knä) saknas",
+          "Leif Davis och Jaden Philogene är tveksamma efter sjukdom"
+        ],
+        "away": [
+          "Målvakten Caoimhín Kelleher är avstängd en match; Hákon Valdimarsson ersätter",
+          "Nathan Collins (knä), Rico Henry, Aaron Hickey, Schuster och Callum Wilson saknas",
+          "Inga nya skador efter senaste matchen"
+        ]
+      },
+      "news": {
+        "home": [
+          "Gary O'Neil sparkades den 20 december, dagen efter 0–4 i Brighton.",
+          "Anthony Barry, assisterande i Englands landslag, är huvudkandidat. Klubben hoppades få honom på plats till matchen, men inget var bekräftat."
+        ],
+        "away": [
+          "Keith Andrews ger Valdimarsson sitt fulla stöd inför matchen."
+        ],
+        "general": []
+      },
+      "h2h": "Brentford är obesegrat i de fem senaste mötena, med fyra segrar och ett kryss. Säsongen 2024/25 vann laget båda ligamatcherna, 4–3 hemma och 1–0 i Ipswich.",
+      "market": {
+        "odds": [4.8, 4.3, 1.72],
+        "implied": [20, 23, 57],
+        "streck": [20, 20, 60],
+        "note": "Strecken följer oddsen väl. Brentford är något överspelat."
+      },
+      "upset": "En ny tränare på plats till matchen kan ge energi, men Ipswich har inte vunnit på tio ligamatcher.",
+      "goals": {
+        "home": { "xg": 1.0, "xgc": 2.04, "scored": 1.13, "conceded": 2.19, "h2h": 0.8, "venue": 1.14 },
+        "away": { "xg": 1.79, "xgc": 1.78, "scored": 1.81, "conceded": 1.06, "h2h": 1.8, "venue": 1.71 }
+      },
+      "sources": ["Svenska Spel", "ESPN", "TWTD", "Brentford FC", "Fantasy Football Scout"]
+    },
+    {
+      "no": 7,
+      "match": "Blackburn - Birmingham",
+      "league": "Championship",
+      "kickoff": "2026-12-26T16:00:00+01:00",
+      "tip": {
+        "sign": "2",
+        "why": "Två lag som haft det motigt i december, men av olika skäl. Blackburn har gått fyra matcher utan seger och leds tillfälligt av Damien Johnson sedan Tony Mowbray klivit av. Birmingham har bara vunnit en av fem, men ligger ändå femma och är bland det bästa serien har att bjuda på bortaplan, med sex segrar på elva resor.\n\nChanserna pekar åt samma håll. Birmingham skapar klart mer och släpper till mindre, och 7 000 tillresta fans ser till att det knappast känns som bortaplan. Mot det står att Blackburn är ett helt annat lag på Ewood Park, där sex av elva matcher har gett tre poäng, och att Birmingham har släppt in elva mål på de fem senaste.\n\nTvåan är något underspelad och det mest troliga tecknet, men marginalen är för liten för att lita blint på den. Halvgardera med X2, eller helgardera om Gudjohnsen blir klar för spel i Blackburn."
+      },
+      "summary": "Femman besöker femtonde laget. Birmingham har den bättre truppen, den bättre chansstatistiken och ett av seriens bästa bortafacit, men formen har dalat de senaste veckorna. Blackburn är betydligt starkare hemma än borta men har fyra matcher utan seger och en tillfällig tränare. Matchen är öppnare än tabellen antyder.",
+      "form": {
+        "home": {
+          "name": "Blackburn",
+          "position": "15:e",
+          "points": "29",
+          "record": "8V 5O 9F",
+          "last": "FFOFV",
+          "text": "Hemma 6V 1O 4F med 17–13 i mål, borta bara två segrar. Fyra matcher utan seger: 1–3 i Bolton, 2–2 mot Norwich, 0–1 mot Derby och 2–3 i Southampton. Den senaste segern var 1–0 hemma mot Charlton. Laget släpper till chanser för 1,7 mål per match, vilket är mycket i den här serien."
+        },
+        "away": {
+          "name": "Birmingham",
+          "position": "5:a",
+          "points": "36",
+          "record": "10V 6O 6F",
+          "last": "FVOFF",
+          "text": "Borta 6V 1O 4F med 13–9 i mål, näst bäst i serien. Föll med 0–2 hemma mot West Ham senast, efter 1–0 i Portsmouth och 3–3 mot Watford. Före det kom två raka förluster, mot Bolton och Charlton. Försvaret som var så stabilt under hösten har alltså börjat läcka, men anfallet skapar fortfarande för 1,82 förväntade mål per match."
+        }
+      },
+      "injuries": {
+        "home": [
+          "Beyuku är avstängd efter rött kort",
+          "Atcheson (ljumske) saknas",
+          "Ribeiro och Morishita är osäkra",
+          "Andri Gudjohnsen och Montgomery har tränat; sent beslut",
+          "Sam Morsy är tillbaka efter avstängning"
+        ],
+        "away": [
+          "Tomoki Iwata fick en lårkaka men väntas kunna starta"
+        ]
+      },
+      "news": {
+        "home": [
+          "Tony Mowbray har klivit av som tränare och Damien Johnson leder laget tillfälligt.",
+          "Gudjohnsen är lagets bästa målskytt, så beskedet om honom är viktigt."
+        ],
+        "away": [
+          "Chris Davies lag får stöd av omkring 7 000 tillresta supportrar.",
+          "Priske har gjort nio mål."
+        ],
+        "general": []
+      },
+      "h2h": "Bortalaget vann båda mötena förra säsongen: Birmingham 2–1 på Ewood Park i augusti 2025 och Blackburn 1–0 i Birmingham i april 2026. De fem senaste har alla fått en vinnare.",
+      "market": {
+        "odds": [3.45, 3.55, 2.18],
+        "implied": [28, 27, 45],
+        "streck": [32, 27, 41],
+        "note": "Birmingham är något underspelat."
+      },
+      "upset": "Blackburn har vunnit sex av elva hemma och möter ett Birmingham som släppt in många mål på sistone.",
+      "goals": {
+        "home": { "xg": 1.14, "xgc": 1.7, "scored": 1.41, "conceded": 1.55, "h2h": 1.2, "venue": 1.55 },
+        "away": { "xg": 1.82, "xgc": 1.46, "scored": 1.68, "conceded": 1.18, "h2h": 1.2, "venue": 1.18 }
+      },
+      "sources": ["Svenska Spel", "ESPN", "Sports Mole", "WhoScored"]
+    },
+    {
+      "no": 8,
+      "match": "Cardiff - Millwall",
+      "league": "Championship",
+      "kickoff": "2026-12-26T16:00:00+01:00",
+      "tip": {
+        "sign": "1",
+        "why": "Cardiff hemma brukar betyda mål. 27 framåt och 19 bakåt på elva matcher är siffror som hör hemma i en annan sport, och laget kommer dessutom från två raka 4–1-segrar. Moylan har varit en av seriens stora målskyttar i höst och Salech har kommit igång bredvid honom.\n\nMillwall är dock inget lag att räkna bort. De är svåra att slå just nu, tre raka kryss och en seger på de fyra senaste, och har skapat för betydligt fler poäng än de 24 de har. Cardiff har också fått en besvärlig skadelista med Chambers, Lawlor och flera andra borta i försvaret, och det är inte som att bakdörren var stängd innan. Bortafacit talar förstås emot Millwall, med tolv gjorda och 22 insläppta.\n\nEttan är rätt i grunden men tydligt överspelad, och tvåan får bara 19 procent av folket mot drygt 30 i oddsen. Det är en match att helgardera om möjligt, annars 1X, med Millwall som en av kupongens bättre skrällar."
+      },
+      "summary": "Sextonde mot artonde, med fyra poäng emellan. Cardiff har två raka 4–1-segrar och är starkt framåt hemma, men försvaret är tunt på folk och släpper till mycket. Millwall har fyra raka matcher utan förlust och har skapat klart mer än poängen visar. Folket har lutat sig tungt mot Cardiff, mer än oddsen ger stöd för.",
+      "form": {
+        "home": {
+          "name": "Cardiff",
+          "position": "16:e",
+          "points": "28",
+          "record": "7V 7O 8F",
+          "last": "VVOVF",
+          "text": "Hemma 6V 4O 1F med 27–19 i mål, borta bara en seger. Vann med 4–1 i Bristol och med samma siffror hemma mot tio man från Southampton i de två senaste. Dessförinnan 1–1 i West Bromwich och 3–2 mot Lincoln. Skapar för drygt två förväntade mål per match, mest av kupongens Championship-lag, men släpper också in 1,86."
+        },
+        "away": {
+          "name": "Millwall",
+          "position": "18:e",
+          "points": "24",
+          "record": "6V 6O 10F",
+          "last": "OOOVF",
+          "text": "Borta 3V 2O 6F med 12–22 i mål, men utan förlust i de två senaste bortamatcherna: 2–1 mot Watford och 1–1 mot Wolverhampton. Senast blev det 1–1 hemma mot ett Charlton som spelade med tio man. Chanserna har varit värda 1,8 mål per match framåt och 1,44 bakåt, alltså ett klart bättre lag än placeringen."
+        }
+      },
+      "injuries": {
+        "home": [
+          "Calum Chambers (knäoperation) och Lawlor (hamstring, minst åtta veckor) saknas",
+          "Perry Ng, Will Fish och Rubin Colwill saknas",
+          "Gabriel Osho är osäker",
+          "Joel Colwill har inte tränat i veckan"
+        ],
+        "away": [
+          "Josh Coburn (vad), Kelly, Marschall och Massimo Luongo saknas",
+          "Zak Sturge kan vara tillbaka"
+        ]
+      },
+      "news": {
+        "home": [
+          "Jack Moylan har gjort minst 15 mål och bär anfallet tillsammans med Yousef Salech, som står på åtta.",
+          "Isaak Davies var tillbaka på bänken senast."
+        ],
+        "away": [
+          "Lyndon Dykes väntas leda anfallet när Coburn är borta.",
+          "Alex Neils lag har kryssat tre matcher i rad."
+        ],
+        "general": []
+      },
+      "h2h": "Jämnt genom åren: två segrar var och ett kryss på de fem senaste. Senast, i januari 2025, slutade det 2–2.",
+      "market": {
+        "odds": [2.17, 3.95, 3.15],
+        "implied": [45, 25, 31],
+        "streck": [55, 26, 19],
+        "note": "Cardiff är klart överspelat och Millwall ett av kupongens mest underspelade tecken."
+      },
+      "upset": "Millwall är svårslaget just nu och möter ett försvar med många skador. 19 procent är lågt.",
+      "goals": {
+        "home": { "xg": 2.09, "xgc": 1.69, "scored": 1.82, "conceded": 1.86, "h2h": 1.0, "venue": 2.45 },
+        "away": { "xg": 1.8, "xgc": 1.44, "scored": 1.36, "conceded": 1.64, "h2h": 1.2, "venue": 1.09 }
+      },
+      "sources": ["Svenska Spel", "ESPN", "Southwark News", "WhoScored"]
+    },
+    {
+      "no": 9,
+      "match": "Charlton - Southampton",
+      "league": "Championship",
+      "kickoff": "2026-12-26T16:00:00+01:00",
+      "tip": {
+        "sign": "2",
+        "why": "Southampton är det bättre laget, det råder det ingen tvekan om. Utan poängavdraget hade de legat ännu närmare toppen. Frågan är vilket Southampton som kliver av bussen. Hemma är laget obesegrat, borta har det bara blivit två segrar på elva försök, och de två senaste resorna slutade med 1–4 både i Cardiff och Wolverhampton.\n\nCharlton har samtidigt hittat hem på The Valley. Tio poäng på de fyra senaste hemmamatcherna är riktigt starkt, och Nathan Jones har extra motivation mot sin gamla klubb. Han minns också 1–5 från förra säsongen. Det som gör det svårare är att mittbacken Bindon är avstängd och att laget gör få mål, ett per match i snitt.\n\nOddsen håller fast vid Southampton, och folket är med på det. Tvåan får stå som mest troliga tecken i kraft av kvaliteten, men det är en skakig favorit. Helgardera om möjligt, annars X2."
+      },
+      "summary": "Sexan gästar sjuttonde laget, och tio poäng skiljer trots Southamptons poängavdrag. Gästerna har bättre trupp och bättre chansstatistik men tar nästan alla sina segrar hemma. Charlton har tagit tio poäng på de fyra senaste hemmamatcherna. Det gör matchen betydligt jämnare än tabellen.",
+      "form": {
+        "home": {
+          "name": "Charlton",
+          "position": "17:e",
+          "points": "25",
+          "record": "6V 7O 9F",
+          "last": "OOFVF",
+          "text": "Hemma 5V 4O 2F med 14–9 i mål. Tre segrar och ett kryss på de fyra senaste på The Valley, bland annat 2–1 mot Birmingham. Senast 1–1 borta mot Millwall trots utvisning. Laget gör bara ett mål per match över säsongen och skapar för 1,21, så det är försvarsspelet och hemmaplanen som bär."
+        },
+        "away": {
+          "name": "Southampton",
+          "position": "6:a",
+          "points": "35",
+          "record": "11V 6O 5F",
+          "last": "VFOFV",
+          "text": "Hemma 9V 2O 0F men borta bara 2V 4O 5F med 12–19 i mål, och fem raka bortamatcher utan seger. Slog Blackburn med 3–2 senast efter två mål av Cyle Larin. Poängen är räknad efter fyra poängs avdrag. Chanserna är värda 1,78 mål framåt och 1,59 bakåt per match."
+        }
+      },
+      "injuries": {
+        "home": [
+          "Tyler Bindon är avstängd efter rött kort mot Millwall",
+          "Danny McNamara, Harvey Knibbs, Nathaniel Chalobah, Will Mannion och Rob Apter saknas",
+          "Collins Sichenje (korsband) är borta länge",
+          "Sonny Carey (muskelskada) är osäker"
+        ],
+        "away": [
+          "Flynn Downes (bruten fot) väntas tillbaka först i februari",
+          "Welington (hamstring) och James Bree (opererad) saknas",
+          "Caspar Jander är tillbaka efter avstängning"
+        ]
+      },
+      "news": {
+        "home": [
+          "Nathan Jones, tidigare tränare i Southampton, säger att laget har varit utmärkt hemma och att konkurrensen i försvaret är en helt annan än förra säsongen.",
+          "Billy Koumetio och Lloyd Jones väntas bilda mittbackspar. Miles Leaburn har fått mer träning i benen."
+        ],
+        "away": [
+          "Mads Roerslev och Ryan Manning är de enda renodlade ytterbackarna som är tillgängliga.",
+          "Tonda Eckerts lag släppte in fyra mål i var och en av de två senaste bortamatcherna."
+        ],
+        "general": []
+      },
+      "h2h": "Southampton är obesegrat i de fem senaste. Förra säsongen vann laget med 5–1 på The Valley, medan returen slutade 1–1.",
+      "market": {
+        "odds": [4.0, 3.8, 1.92],
+        "implied": [24, 25, 50],
+        "streck": [25, 26, 49],
+        "note": "Streck och odds är i stort sett överens."
+      },
+      "upset": "Charlton har tio poäng på fyra hemmamatcher och Southampton har inte vunnit borta på fem försök.",
+      "goals": {
+        "home": { "xg": 1.21, "xgc": 1.62, "scored": 1.0, "conceded": 1.41, "h2h": 0.6, "venue": 1.27 },
+        "away": { "xg": 1.78, "xgc": 1.59, "scored": 1.82, "conceded": 1.23, "h2h": 2.0, "venue": 1.09 }
+      },
+      "sources": ["Svenska Spel", "ESPN", "Charlton Athletic FC", "Saints Marching", "WhoScored"]
+    },
+    {
+      "no": 10,
+      "match": "Lincoln - West Bromwich",
+      "league": "Championship",
+      "kickoff": "2026-12-26T16:00:00+01:00",
+      "tip": {
+        "sign": "2",
+        "why": "West Bromwich har dubbelt så många poäng som Lincoln och är bäst i serien på bortaplan. Laget släpper in minst av alla kupongens Championship-lag och svarade direkt efter förlusten i Stoke genom att slå Sheffield United med 2–0. På papperet är det här ganska rakt på sak.\n\nMen Lincoln är inte samma lag som för en månad sedan. Alan Sheehan har börjat med 2–0 mot Stoke och kryss mot Norwich och Derby, och laget hade redan tidigare skapat mer än poängen visade. Dessutom har West Bromwich problem på kanterna, där tre ytterbackar är skadade. Får Isaac Price göra comeback blir det ett lyft för gästerna, men beskeden om honom spretar.\n\nFolket har gått hårdare på tvåan än oddsen, så värdet finns inte där. Kvaliteten talar ändå för en bortaseger, gärna en tajt sådan. Halvgardera med X2, för ett kryss skulle inte förvåna någon."
+      },
+      "summary": "Trean möter nittonde laget. West Bromwich har seriens bästa bortafacit och ett mycket stabilt försvar, men skadelistan har vuxit på ytterbacks- och mittfältsplatserna. Lincoln är obesegrat på tre matcher under Alan Sheehan och har haft bättre chanser än tabellen visar. Gästerna är klara favoriter men något för hårt streckade.",
+      "form": {
+        "home": {
+          "name": "Lincoln",
+          "position": "19:e",
+          "points": "21",
+          "record": "5V 6O 11F",
+          "last": "OOVFO",
+          "text": "Hemma 2V 4O 5F med 12–19 i mål. Tre matcher utan förlust sedan tränarbytet: 2–0 mot Stoke, 2–2 mot Norwich och 1–1 i Derby, där hemmalaget kvitterade sent. Över säsongen har laget gjort ett mål per match trots chanser för 1,36, och poängskörden är klart lägre än spelet har varit värt."
+        },
+        "away": {
+          "name": "West Bromwich",
+          "position": "3:a",
+          "points": "42",
+          "record": "12V 6O 4F",
+          "last": "VFOVV",
+          "text": "Borta 6V 2O 3F med 17–12 i mål, bäst i serien. En lång svit utan förlust bröts med 0–1 i Stoke, men laget kom tillbaka med 2–0 mot Sheffield United. Bara antalet gjorda mål skiljer laget från en direktplats. Släpper till för 1,16 förväntade mål per match och har släppt in ännu färre."
+        }
+      },
+      "injuries": {
+        "home": [
+          "Conor McGrandles (muskelskada) saknas",
+          "Tendayi Darikwa (knä) är borta länge"
+        ],
+        "away": [
+          "Toby Collyer och Brayann Pereira (hamstring) samt Ousmane Diakité (vad) saknas",
+          "Conor Townsend är borta i några veckor",
+          "Nolan Galves (korsband) är borta resten av säsongen",
+          "Isaac Price (knä) är tillbaka på gräset, men uppgifterna går isär om han hinner"
+        ]
+      },
+      "news": {
+        "home": [
+          "Alan Sheehan säger att laget går in i matchen med en positiv känsla och att det kan bli förändringar i startelvan.",
+          "Spelarna tränar på julafton och är lediga på juldagen."
+        ],
+        "away": [
+          "James Morrison hoppas på Price, vars comeback vore ett stort lyft.",
+          "Jimmy-Jay Morgan har gjort nio mål och väntas bilda anfallspar med Felix Horn Myhre."
+        ],
+        "general": []
+      },
+      "h2h": "Inga tävlingsmöten på senare år. I en träningsmatch sommaren 2025 vann Lincoln med 4–2.",
+      "market": {
+        "odds": [4.0, 3.55, 2.0],
+        "implied": [24, 27, 48],
+        "streck": [19, 24, 57],
+        "note": "West Bromwich är överspelat. Både ettan och krysset får färre streck än oddsen motiverar."
+      },
+      "upset": "Lincoln slog Stoke hemma så sent som i december och är obesegrat under den nya tränaren.",
+      "goals": {
+        "home": { "xg": 1.36, "xgc": 1.68, "scored": 1.0, "conceded": 1.68, "h2h": null, "venue": 1.09 },
+        "away": { "xg": 1.87, "xgc": 1.16, "scored": 1.55, "conceded": 0.91, "h2h": null, "venue": 1.55 }
+      },
+      "sources": ["Svenska Spel", "ESPN", "The Stacey West", "WhoScored"]
+    },
+    {
+      "no": 11,
+      "match": "Stoke - Wrexham",
+      "league": "Championship",
+      "kickoff": "2026-12-26T16:00:00+01:00",
+      "tip": {
+        "sign": "1",
+        "why": "Här har folket bestämt sig, och det är lätt att förstå varför. Stoke ligger fyra och har vunnit fem raka hemma. West Bromwich åkte på stryk där senast. Wrexham har å sin sida bara två bortasegrar och gör knappt ett mål på två av tre resor.\n\nMen skrapar man på ytan är skillnaden mindre. Lagen skapar ungefär lika mycket, och Wrexham släpper till mindre än Stoke. Mark Robins lag har tagit tolv poäng fler än chanserna motsvarar, och sådant brukar jämna ut sig. Wrexham är dessutom ett lag som är svårt att göra mål på, med åtta kryss på 22 omgångar. Det kan mycket väl bli en trång match som avgörs av ett enda mål.\n\nEttan är mest trolig, men 60 procent av folket mot drygt 40 i oddsen gör den till kupongens mest överspelade favorit. Som spik är den alldeles för dyr. Helgardera om möjligt, annars 1X."
+      },
+      "summary": "Fyran mot tolvan. Stoke har fem raka hemmasegrar och tio poängs försprång i tabellen, men chansstatistiken visar två jämna lag. Wrexham är välorganiserat och släpper till lite, men har svårt att göra mål på bortaplan. Stoke är kupongens mest överspelade favorit.",
+      "form": {
+        "home": {
+          "name": "Stoke",
+          "position": "4:a",
+          "points": "42",
+          "record": "13V 3O 6F",
+          "last": "OVFVF",
+          "text": "Hemma 8V 1O 2F med 17–7 i mål och fem raka segrar, senast 1–0 mot både QPR och West Bromwich. I helgen blev det 3–3 i Burnley efter tvåmålsledning, med ett självmål av målvakten Viktor Johansson. Chanserna, 1,19 framåt mot 1,37 bakåt, är värda ungefär en mittenplacering, så laget har varit mycket effektivt."
+        },
+        "away": {
+          "name": "Wrexham",
+          "position": "12:a",
+          "points": "32",
+          "record": "8V 8O 6F",
+          "last": "VFVOV",
+          "text": "Borta 2V 5O 4F med 7–13 i mål och tre raka bortamatcher utan seger. Hemma går det bättre, senast 2–1 mot QPR efter mål av Kaboré och Moore. Tre segrar på de fem senaste totalt. Laget är jämnt i chansstatistiken, 1,12 framåt och 1,13 bakåt, och spelar ofta målsnåla matcher."
+        }
+      },
+      "injuries": {
+        "home": [
+          "Ampah, Soumaré och Cissé saknas",
+          "Ben Johnson och Ethan Galbraith fick känningar mot West Bromwich; uppgifterna går isär men de kan starta"
+        ],
+        "away": [
+          "Ben Sheaf (hamstring), Josh Windass (fotled) och Callum O'Hare saknas",
+          "Sam Smith är borta resten av säsongen",
+          "Ollie Rathbone och Zak Vyner kan vara tillbaka"
+        ]
+      },
+      "news": {
+        "home": [
+          "Mark Robins lag tappade en tvåmålsledning i Burnley senast men är fortsatt med i toppstriden."
+        ],
+        "away": [
+          "Phil Parkinson får klara sig utan flera offensiva spelare, men Kieffer Moore gjorde mål senast."
+        ],
+        "general": []
+      },
+      "h2h": "Hemmalaget vann båda mötena förra säsongen: Stoke 1–0 i oktober 2025 och Wrexham 2–0 i april 2026. Stoke vann även ett cupmöte 2015 med 3–1.",
+      "market": {
+        "odds": [2.28, 3.35, 3.45],
+        "implied": [43, 29, 28],
+        "streck": [60, 23, 17],
+        "note": "Stoke är kupongens mest överspelade favorit. Både krysset och tvåan är klart underspelade."
+      },
+      "upset": "Wrexham får bara 17 procent av folket mot 28 i oddsen, och lagen är jämna sett till chanser.",
+      "goals": {
+        "home": { "xg": 1.19, "xgc": 1.37, "scored": 1.45, "conceded": 1.14, "h2h": null, "venue": 1.55 },
+        "away": { "xg": 1.12, "xgc": 1.13, "scored": 1.18, "conceded": 1.09, "h2h": null, "venue": 0.64 }
+      },
+      "sources": ["Svenska Spel", "ESPN", "Racecourse Ramble", "WhoScored"]
+    },
+    {
+      "no": 12,
+      "match": "Preston - Derby",
+      "league": "Championship",
+      "kickoff": "2026-12-26T16:00:00+01:00",
+      "tip": {
+        "sign": "1",
+        "why": "Kupongens svåraste match, utan större konkurrens. Preston ligger sist, har vunnit två av elva hemma och går på fem matcher utan seger. Ändå är de knappa favoriter, och det finns en tanke bakom. Laget har skapat betydligt mer än 15 poäng är värda och tog senast en poäng i Swansea.\n\nDerby har å andra sidan fått ihop det. Fem matcher utan förlust, bland annat 3–0 mot Bristol City och en bortaseger i Blackburn, har lyft laget till platsen precis ovanför nedflyttningsstrecket. Men John Eustaces lag släpper till fler chanser än något annat Championship-lag på kupongen och har varit svagt på resande fot sett över hela hösten. Skadelistorna är långa på båda sidor.\n\nEttan får stå, med minsta möjliga marginal och med hemmaplanen som avgörande argument. Ett kryss är nästan lika troligt, och formen talar för Derby. Spika inte. Helgardera om möjligt, annars 1X."
+      },
+      "summary": "Jumbon möter laget på tjugoförsta plats i ett rent bottenmöte. Preston har varit bättre än poängen visar men vinner nästan aldrig, inte ens hemma. Derby är obesegrat på fem matcher men släpper till mycket chanser. Odds och streck är jämna, och alla tre tecknen lever.",
+      "form": {
+        "home": {
+          "name": "Preston",
+          "position": "24:a",
+          "points": "15",
+          "record": "3V 6O 13F",
+          "last": "OFFOO",
+          "text": "Hemma 2V 2O 7F med 10–18 i mål. Fem matcher utan seger, med kryss mot Norwich, Burnley och Swansea och förluster hemma mot Portsmouth och Middlesbrough. Laget gör ett mål per match och skapar för 1,21. Sett till chanserna borde Preston ligga kring sextonde plats i stället för sist."
+        },
+        "away": {
+          "name": "Derby",
+          "position": "21:a",
+          "points": "19",
+          "record": "4V 7O 11F",
+          "last": "OVVOO",
+          "text": "Borta 2V 3O 6F med 9–21 i mål, men 1–0 i Blackburn och 1–1 i Middlesbrough i de två senaste. Fem raka utan förlust, senast 1–1 hemma mot Lincoln efter en sen kvittering. Släpper till chanser för drygt två mål per match, mest av kupongens Championship-lag, och skapar själva för knappt 1,1."
+        }
+      },
+      "injuries": {
+        "home": [
+          "Liam Lindsay, Ali McCann, Callum Lang, Clarke, Valentin, Kenny och Erabi saknas",
+          "Gibbs är tveksam",
+          "Caleb Wiley (fotled): uppgifterna går isär"
+        ],
+        "away": [
+          "Taylor, Craig Forsyth, David Ozoh, Murkin, Meister och Sondre Langås saknas",
+          "Matt Clarke gick av mot Lincoln; uppgifterna går isär om han kan spela",
+          "Hedges är osäker"
+        ]
+      },
+      "news": {
+        "home": [
+          "Graham Alexander tog över i slutet av september men har inte fått fart på resultaten.",
+          "Alfie Devine gjorde målet i Swansea senast."
+        ],
+        "away": [
+          "John Eustace är hoppfull om att Matt Clarke ska kunna spela.",
+          "Salvesen räddade en poäng med sin sena kvittering mot Lincoln."
+        ],
+        "general": []
+      },
+      "h2h": "Bortalaget vann båda mötena förra säsongen med 1–0. Derby har tre segrar på de fem senaste, Preston en, och målen är få: högst två i någon av matcherna.",
+      "market": {
+        "odds": [2.45, 3.45, 2.95],
+        "implied": [39, 28, 33],
+        "streck": [40, 30, 30],
+        "note": "Strecken följer oddsen. Inget tecken sticker ut som fel streckat, Derby är marginellt underspelat."
+      },
+      "upset": "En bortaseger vore ingen större skräll. Derby är laget i form.",
+      "goals": {
+        "home": { "xg": 1.21, "xgc": 1.83, "scored": 1.0, "conceded": 1.73, "h2h": 0.4, "venue": 0.91 },
+        "away": { "xg": 1.06, "xgc": 2.06, "scored": 0.91, "conceded": 1.68, "h2h": 1.0, "venue": 0.82 }
+      },
+      "sources": ["Svenska Spel", "ESPN", "WhoScored", "Sports Mole"]
+    },
+    {
+      "no": 13,
+      "match": "West Ham - Norwich",
+      "league": "Championship",
+      "kickoff": "2026-12-26T16:00:00+01:00",
+      "tip": {
+        "sign": "1",
+        "why": "Åttan mot nian låter jämnt, och hade alla varit friska hade det kanske varit det. Norwich har inte förlorat en ligamatch sedan mitten av oktober och slog Wolverhampton med 3–1 i helgen. Men den segern kostade. Kaptenen McLean och målskytten Kvistgaarden blev båda utvisade och är avstängda, och bakom dem finns en lång rad skadade.\n\nWest Ham har hittat balansen med två raka 2–0-segrar. Laget skapar mest av de två och släpper till minst, även om Bowen fortfarande är borta och Solomon nu också har gått sönder. Unge Ajala har tagit chansen och gjorde mål i Birmingham. Orosmomentet är hemmafacit, med fyra förluster på elva matcher i London.\n\nFolket är lite väl säkert på ettan, men frånvaron hos Norwich väger tungt. Det här är en av kupongens stabilare favoriter och går att spika. Vill man vara försiktig är 1X rätt väg, för Norwich har kryssat sina tre senaste bortamatcher."
+      },
+      "summary": "Två poäng skiljer lagen åt i jakten på en playoffplats. Norwich har elva raka ligamatcher utan förlust men kan sakna upp till nio spelare, däribland två avstängda nyckelspelare. West Ham har vunnit två raka utan att släppa in mål och har den bättre chansstatistiken. Frånvaron gör West Ham till en tydligare favorit än tabellen visar.",
+      "form": {
+        "home": {
+          "name": "West Ham",
+          "position": "8:a",
+          "points": "34",
+          "record": "9V 7O 6F",
+          "last": "VVFOV",
+          "text": "Hemma 5V 2O 4F med 22–14 i mål. Vann med 2–0 i Birmingham senast och med samma siffror hemma mot Bristol City, efter 0–2 mot Middlesbrough. Två gjorda mål per match i snitt, precis i nivå med chanserna. Släpper till för 1,22 förväntade mål per match, vilket är bland de bättre siffrorna på kupongen."
+        },
+        "away": {
+          "name": "Norwich",
+          "position": "9:a",
+          "points": "32",
+          "record": "9V 5O 8F",
+          "last": "VOOOO",
+          "text": "Borta 4V 3O 4F med 23–16 i mål, sex raka bortamatcher utan förlust och tre raka kryss på resande fot. Elva ligamatcher i rad utan nederlag efter två uddamålsförluster i oktober. Laget är mycket målfarligt borta, men har gjort fler mål än chanserna egentligen motsvarar, 2,0 mot 1,54 per match."
+        }
+      },
+      "injuries": {
+        "home": [
+          "Jarrod Bowen (vad), Manor Solomon, Edvin Austbø, Edson Álvarez och Keiber Lamadrid saknas",
+          "Kyle Walker-Peters är tveksam och matchen kommer troligen för tidigt",
+          "Alphonse Areola: uppgifterna går isär; Mads Hermansen väntas stå i mål"
+        ],
+        "away": [
+          "Kenny McLean är avstängd efter rött kort och Mathias Kvistgaarden efter två gula",
+          "Anis Ben Slimane, Oscar Schwartau, Papa Diallo, Mohamed Touré och Ali Ahmed saknas",
+          "Ruairi McConville och Gabriel Forsyth är osäkra eller borta",
+          "Pelle Mattsson: uppgifterna går isär"
+        ]
+      },
+      "news": {
+        "home": [
+          "Joshua Ajala imponerade och gjorde mål i Birmingham och kan få fortsatt förtroende när Solomon är skadad.",
+          "Scott Parkers lag har hållit nollan i två raka matcher."
+        ],
+        "away": [
+          "Ryan Garry leder laget tillfälligt medan Philippe Clement behandlas för cancer i bukspottkörteln.",
+          "Truppen ringde upp Clement på video efter segern mot Wolverhampton."
+        ],
+        "general": []
+      },
+      "h2h": "West Ham är obesegrat i de fem senaste, med fyra segrar och ett kryss. Senast lagen möttes, i maj 2022, vann West Ham med 4–0.",
+      "market": {
+        "odds": [1.73, 4.2, 4.6],
+        "implied": [56, 23, 21],
+        "streck": [62, 23, 15],
+        "note": "West Ham är något överspelat och Norwich underspelat, men frånvaron i Norwich förklarar en del."
+      },
+      "upset": "Norwich har elva matcher utan förlust och är målfarligt borta. Med full trupp hade det varit en klar skrällkandidat.",
+      "goals": {
+        "home": { "xg": 2.0, "xgc": 1.22, "scored": 2.0, "conceded": 1.27, "h2h": 2.8, "venue": 2.0 },
+        "away": { "xg": 1.54, "xgc": 1.4, "scored": 2.0, "conceded": 1.5, "h2h": 0.4, "venue": 2.09 }
+      },
+      "sources": ["Svenska Spel", "ESPN", "Claret & Hugh", "WhoScored"]
+    }
+  ]
+}
