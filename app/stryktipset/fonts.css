@@ -165,3 +165,9 @@ html[data-theme="retro"][data-product="europatipset"] .export-actions .upload-li
 html[data-theme="retro"] .export-actions .upload-link.step-btn strong{text-decoration:underline;text-underline-offset:3px}
 html[data-theme="retro"] .export-actions .step-label small{font-weight:400}
 .generate-button .step-label,.generate-button .step-no{margin-right:0}
+
+/* Utdelning: two wide amount fields */
+.global-rule.payout-rule{grid-template-columns:1fr 1fr;gap:10px}
+.payout-rule input{box-sizing:border-box;min-height:44px}
+.payout-rule input::placeholder{color:inherit;opacity:.6;font-weight:400}
+.payout-range{font-weight:700}

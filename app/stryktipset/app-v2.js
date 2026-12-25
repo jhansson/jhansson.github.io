@@ -10,6 +10,8 @@
   const DEFAULT_WEIGHT=3,MIN_WEIGHT=1,MAX_WEIGHT=5;
   const weightLabel=value=>value.toFixed(1).replace('.',',')+'×';
   const POOL_SIZE=12000;
+  // Share of the turnover that goes to 13 rätt (checked against finished rounds).
+  const TOP_PRIZE_SHARE={Stryktipset:.26,Europatipset:.2535};
   const $=id=>document.getElementById(id);
   const format=n=>new Intl.NumberFormat('sv-SE').format(n);
   const todayStamp=()=>{const date=new Date(),pad=n=>String(n).padStart(2,'0');return `${date.getFullYear()}-${pad(date.getMonth()+1)}-${pad(date.getDate())}`};
@@ -19,7 +21,7 @@
     return {
       matches:Array.from({length:13},()=>({name:'',signs:[],weights:{}})),
       global:{'1':{min:0,max:13},'X':{min:0,max:13},'2':{min:0,max:13}},
-      rules:[],target:'',drawNumber:null
+      rules:[],payout:{min:'',max:''},target:'',drawNumber:null
     };
   }
   function numberInRange(value,fallback,min,max){const n=Number(value);return Number.isInteger(n)&&n>=min&&n<=max?n:fallback}
@@ -41,7 +43,9 @@
     });
     const global={};for(const s of SIGNS){const r=raw.global?.[s]||{};global[s]={min:numberInRange(r.min,0,0,13),max:numberInRange(r.max,13,0,13)}}
     const rules=(Array.isArray(raw.rules)?raw.rules:[]).slice(0,50).map(r=>({id:String(r.id||id()),name:String(r.name||'Egen regel').slice(0,80),matches:normalizeRuleMatches(r.matches),signs:SIGNS.filter(s=>Array.isArray(r.signs)&&r.signs.includes(s)),min:numberInRange(r.min,0,0,13),max:numberInRange(r.max,13,0,13)}));
-    return {matches,global,rules,target:raw.target===''?'':Math.min(MAX_ROWS,numberInRange(raw.target,40,1,10000)),drawNumber:raw.drawNumber!=null&&Number.isInteger(Number(raw.drawNumber))?Number(raw.drawNumber):null};
+    const kronor=value=>{const n=Number(value);return value!==''&&value!=null&&Number.isSafeInteger(n)&&n>=0?n:''};
+    const payout={min:kronor(raw.payout?.min),max:kronor(raw.payout?.max)};
+    return {matches,global,rules,payout,target:raw.target===''?'':Math.min(MAX_ROWS,numberInRange(raw.target,40,1,10000)),drawNumber:raw.drawNumber!=null&&Number.isInteger(Number(raw.drawNumber))?Number(raw.drawNumber):null};
   }
   function normalizeState(raw){
     if(raw?.products){return {activeProduct:PRODUCTS.includes(raw.activeProduct)?raw.activeProduct:PRODUCTS[0],products:Object.fromEntries(PRODUCTS.map(name=>[name,raw.products[name]?normalizeProduct(raw.products[name]):newProduct()]))}}
@@ -61,7 +65,7 @@
   function status(message,kind=''){const el=$('status');const show=Boolean(message)&&(kind==='error'||kind==='note'||busy);el.textContent=show?message:'';el.className='status'+(kind?' '+kind:'');el.hidden=!show}
   function invalidate(message='Inställningarna har ändrats. Skapa rader igen.'){
     if(busy)runId++;
-    result=null;clearDistribution();$('download').disabled=true;$('svenska-spel-link').classList.remove('ready');
+    result=null;clearDistribution();renderPayoutInfo();$('download').disabled=true;$('svenska-spel-link').classList.remove('ready');
     $('eligible').textContent='—';$('guarantee').textContent='—';
     $('preview').textContent='Inga rader skapade ännu.';
     status(message);persist();
@@ -110,7 +114,7 @@
         product.drawNumber=fixture.drawNumber;
       }else if(product.matches.every(m=>!m.name.trim()))product.matches.forEach((m,i)=>m.name=fixture.names[i]);
     }
-    persist();renderMatches();renderFixtureInfo();
+    persist();renderMatches();renderFixtureInfo();renderPayout();
     if(activeRoundChanged)invalidate('Ny omgång. Välj tecken och skapa rader igen.');
     else if(result?.product===app.activeProduct)renderDistribution(result.rows);
   }
@@ -342,6 +346,25 @@
       root.append(row);
     }
   }
+  function kronorText(value){
+    if(value<999500)return format(value<1000?Math.round(value):Number(value.toPrecision(2)))+' kr';
+    return new Intl.NumberFormat('sv-SE',{maximumFractionDigits:1}).format(value/1e6)+' milj. kr';
+  }
+  function renderPayoutInfo(){
+    const model=payoutModel(),info=$('payout-info'),range=$('payout-range');
+    if(!model){info.textContent='Streckprocenten saknas just nu, så utdelningen kan inte beräknas.';range.hidden=true;return}
+    info.textContent=`Räknat på ${kronorText(model.turnover)} i omsättning${model.jackpot?` och ${kronorText(model.jackpot)} i jackpott`:''}. Det är en uppskattning, den riktiga utdelningen kan bli både högre och lägre.`;
+    const picked=current().matches.map((m,i)=>m.signs.map(s=>model.logs[i][SIGNS.indexOf(s)]));
+    range.hidden=!picked.every(values=>values.length);
+    if(range.hidden)return;
+    const sum=pick=>picked.reduce((total,values)=>total+pick(...values),0);
+    const least=kronorText(model.payout(sum(Math.max))),most=kronorText(model.payout(sum(Math.min)));
+    range.textContent=least===most?`Dina tecken ger ungefär ${least}.`:`Dina tecken ger från ungefär ${least} till ${most}.`;
+  }
+  function renderPayout(){
+    for(const key of ['min','max']){const value=current().payout[key];$('payout-'+key).value=value===''?'':format(value)}
+    renderPayoutInfo();
+  }
   function renderRules(){
     const root=$('custom-rules');root.replaceChildren();
     current().rules.forEach(rule=>{
@@ -375,13 +398,41 @@
       card.append(top,fields);root.append(card);
     });
   }
-  function renderAll(){renderHeader();renderMatches();renderGlobals();renderRules()}
+  function renderAll(){renderHeader();renderMatches();renderGlobals();renderPayout();renderRules()}
 
   function parseMatches(text){
     const result=new Set(),parts=text.replace(/\s/g,'').split(',');
     if(!text.trim()||parts.some(p=>!p))throw Error('Ange matcher som 1-6, 9, 11-13.');
     for(const part of parts){const m=/^(\d{1,2})(?:-(\d{1,2}))?$/.exec(part);if(!m)throw Error('Ogiltigt matchintervall: '+part);const a=Number(m[1]),b=m[2]?Number(m[2]):a;if(a<1||b>13||a>b)throw Error('Matchnummer måste vara mellan 1 och 13.');for(let i=a;i<=b;i++)result.add(i-1)}
     return [...result].sort((a,b)=>a-b);
+  }
+  // Expected 13-rätt payout: the prize pool divided by how many rows the public is expected to have like this one.
+  function payoutModel(){
+    const fixture=fixtures[app.activeProduct];
+    if(!fixture||fixture.drawNumber!==current().drawNumber)return null;
+    const {folk,turnover}=fixture,jackpot=Number(fixture.jackpot)||0;
+    if(!Array.isArray(folk)||folk.length!==13||!(turnover>0))return null;
+    // The percentages are whole numbers, so 0 % really means "under half a percent".
+    const logs=folk.map(match=>SIGNS.map((_,s)=>Math.log(Math.max(.5,Number(match[s])||0)/100)));
+    const pool=turnover*TOP_PRIZE_SHARE[app.activeProduct]+jackpot;
+    return {logs,pool,turnover,jackpot,payout:log=>pool/Math.max(1,turnover*Math.exp(log))};
+  }
+  function payoutLimits(product,choices){
+    const {min,max}=product.payout;
+    if(min===''&&max==='')return null;
+    if(min!==''&&max!==''&&min>max)throw Error('Utdelning: min får inte vara högre än max.');
+    const model=payoutModel();
+    if(!model)throw Error('Utdelning: streckprocenten saknas just nu. Töm min och max för att skapa rader ändå.');
+    const low=Array(14).fill(0),high=Array(14).fill(0);
+    for(let i=12;i>=0;i--){
+      const values=choices[i].map(s=>model.logs[i][SIGNS.indexOf(s)]);
+      low[i]=low[i+1]+Math.min(...values);high[i]=high[i+1]+Math.max(...values);
+    }
+    const least=min===''?0:min,most=max===''?Infinity:max;
+    return (row,depth)=>{
+      let sum=0;for(let i=0;i<depth;i++)sum+=model.logs[i][SIGNS.indexOf(row[i])];
+      return model.payout(sum+low[depth])>=least&&model.payout(sum+high[depth])<=most;
+    };
   }
   function compile(product){
     const choices=product.matches.map((m,i)=>{if(!m.signs.length)throw Error('Välj minst ett tecken för match '+(i+1)+'.');return SIGNS.filter(s=>m.signs.includes(s))});
@@ -396,7 +447,7 @@
       const forced=c.indices.filter(i=>choices[i].every(s=>c.signs.includes(s))).length;
       if(c.min>possible||c.max<forced)throw Error(c.name+': regeln kan inte uppfyllas med valda tecken.');
     }
-    return {choices,constraints};
+    return {choices,constraints,payoutOk:payoutLimits(product,choices)};
   }
   function passesPrefix(row,depth,constraints,choices){
     for(const c of constraints){let count=0,possible=0;for(const i of c.indices){if(i<depth){if(c.signs.includes(row[i]))count++}else if(choices[i].some(s=>c.signs.includes(s)))possible++}if(count>c.max||count+possible<c.min)return false}return true;
@@ -481,13 +532,13 @@
     const target=Number($('target').value);
     if(!Number.isInteger(target)||target<1||target>MAX_ROWS){status('Ange ett antal mellan 1 och 500.','error');return}
     product.target=target;invalidate();busy=true;const token=++runId;$('generate').disabled=true;status('Beräknar rader som klarar reglerna …');
-    const {choices,constraints}=compiled,pool=[],row=Array(13),stack=[{depth:0,next:0}];let visited=0,eligible=0;
+    const {choices,constraints,payoutOk}=compiled,pool=[],row=Array(13),stack=[{depth:0,next:0}];let visited=0,eligible=0;
     while(stack.length){
       const frame=stack[stack.length-1];
       if(frame.depth===13){eligible++;if(pool.length<POOL_SIZE)pool.push(row.slice());else{const slot=Math.floor(Math.random()*eligible);if(slot<POOL_SIZE)pool[slot]=row.slice()}stack.pop();continue}
       if(frame.next>=choices[frame.depth].length){stack.pop();continue}
       row[frame.depth]=choices[frame.depth][frame.next++];
-      if(passesPrefix(row,frame.depth+1,constraints,choices))stack.push({depth:frame.depth+1,next:0});
+      if((!payoutOk||payoutOk(row,frame.depth+1))&&passesPrefix(row,frame.depth+1,constraints,choices))stack.push({depth:frame.depth+1,next:0});
       if(++visited%10000===0){await new Promise(resolve=>setTimeout(resolve,0));if(token!==runId)break}
     }
     if(token!==runId){busy=false;$('generate').disabled=false;return}
@@ -527,6 +578,11 @@
   }
   $('target').addEventListener('input',()=>{$('target-picker').value=$('target').value;current().target=$('target').value;invalidate()});
   $('target-picker').addEventListener('change',()=>{$('target').value=$('target-picker').value;current().target=$('target-picker').value;invalidate()});
+  for(const key of ['min','max']){
+    const input=$('payout-'+key);
+    input.addEventListener('input',()=>{const digits=input.value.replace(/\D/g,'').slice(0,10);current().payout[key]=digits===''?'':Number(digits);invalidate()});
+    input.addEventListener('blur',()=>{const value=current().payout[key];input.value=value===''?'':format(value)});
+  }
   $('add-rule').addEventListener('click',()=>{current().rules.push({id:id(),name:'Ny regel',matches:[],signs:['X'],min:0,max:2});renderRules();invalidate()});
   $('generate').addEventListener('click',generate);
   $('download').addEventListener('click',()=>{if(!result)return;const slug=result.product==='Stryktipset'?'stryktipset':'europatipset';download(slug+'-enkelrader-'+todayStamp()+'.txt',makeText(result),'text/plain;charset=us-ascii')});

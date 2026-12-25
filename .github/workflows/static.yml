@@ -6,6 +6,10 @@ on:
     branches: ["master"]
   schedule:
     - cron: '17 */6 * * *'
+    # Hourly on match days until the round closes (times are UTC; 06 and 12 are covered above).
+    # Saturday: Stryktipset closes 15:59 Swedish time. Sunday: Europatipset closes 14:59.
+    - cron: '17 1-5,7-11,13,14 * * 6'
+    - cron: '17 1-5,7-11,13 * * 0'
   workflow_dispatch:
 
 permissions:
