@@ -210,3 +210,8 @@ html[data-theme="modern"] .match-list{display:block;background:var(--card);borde
 html[data-theme="modern"][data-product] .match-list .match-row:nth-child(n){background:none;border:0;border-radius:0;min-height:0;padding-top:8px;padding-bottom:8px}
 html[data-theme="modern"][data-product] .match-list .match-row:nth-child(n+2){border-top:1px solid var(--card-line)}
 html[data-theme="modern"] .match-list .round-closed-note{margin:0;border:0}
+
+/* Radfördelning */
+html[data-theme="modern"] .spread{--bar:var(--acc);--line:var(--card-line);padding:2px 0 0;color:#fff}
+html[data-theme="modern"] .spread-bar{border-radius:4px 4px 0 0}
+html[data-theme="modern"] .spread-axis{color:var(--mut)}

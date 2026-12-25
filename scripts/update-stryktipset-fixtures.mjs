@@ -20,6 +20,12 @@ function publicPicks(events){
   return folk.every(p=>p.every(v=>v!==null)&&Math.abs(p[0]+p[1]+p[2]-100)<=5)?folk:null;
 }
 
+// Decimal odds per match as [1,X,2], or null unless all 13 matches are complete.
+function matchOdds(events){
+  const odds=events.map(e=>['one','x','two'].map(key=>amount(e.odds?.[key])));
+  return odds.every(o=>o.every(v=>v>1))?odds:null;
+}
+
 // Final turnover is not known until the round closes: use the median of recent rounds closing on the same weekday.
 async function expectedTurnover(slug,draw){
   const numbers=Array.from({length:14},(_,i)=>draw.drawNumber-1-i);
@@ -38,7 +44,7 @@ async function currentJackpot(name,drawNumber){
   return (item?.jackpots||[]).filter(j=>j.windiv===0).reduce((sum,j)=>sum+(amount(j.jackpotAmount)??0),0);
 }
 
-// The payout filter is an extra: a failure here must never stop the match list.
+// The row distribution chart is an extra: a failure here must never stop the match list.
 async function optional(label,promise,fallback){
   try{return await promise}catch(error){console.warn(`${label}: ${error.message}`);return fallback}
 }
@@ -62,7 +68,7 @@ async function currentDraw({name,slug}) {
     optional(`${name}, omsättning`,expectedTurnover(slug,draw),null),
     optional(`${name}, jackpott`,currentJackpot(name,draw.drawNumber),0),
   ]);
-  return {drawNumber:draw.drawNumber,regCloseTime:draw.regCloseTime,fetchedAt:new Date().toISOString(),names,folk:publicPicks(events),turnover,jackpot};
+  return {drawNumber:draw.drawNumber,regCloseTime:draw.regCloseTime,fetchedAt:new Date().toISOString(),names,folk:publicPicks(events),odds:matchOdds(events),turnover,jackpot};
 }
 
 const fixturePath=new URL('../app/stryktipset/fixtures.json',import.meta.url);
