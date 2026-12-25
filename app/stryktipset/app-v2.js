@@ -357,10 +357,10 @@
     if(!model)return {values:product.spread,message:'Odds saknas för omgången just nu, så raderna kan inte fördelas.'};
     if(!product.matches.every(m=>m.signs.length))return {values:product.spread,message:'Välj minst ett tecken i varje match så visas dina rader här.'};
     const stats=columnStats(product,model);
-    if(!stats)return {values:null,message:'Dina tecken ger bara rader med samma odds, så det finns inget att fördela.'};
+    if(!stats)return {values:null,message:'Alla rader har samma odds, så det finns inget att fördela.'};
     const made=result?.product===app.activeProduct?result.columns:null;
-    const basis=product.spread||made||stats.counts,top=Math.max(...basis);
-    const values=product.spread||basis.map(v=>v*85/top);
+    const drawn=product.spread&&inUse(product.spread,stats.counts),basis=drawn||made||stats.counts,top=Math.max(...basis);
+    const values=drawn||basis.map(v=>v*85/top);
     const target=Number(product.target),known=Number.isInteger(target)&&target>0;
     const rows=made||(known?allocate(basis,stats.counts,Math.min(target,MAX_ROWS)):null);
     return {values,rows,model,stats,made};
@@ -373,32 +373,41 @@
     $('spread-reset').hidden=!custom;
     const wanted=rows?rows.reduce((a,b)=>a+b,0):0;
     let short=false;
-    [...chart.children].forEach((column,i)=>{
+    const chances=model?columnChances(model):null,line=chart.querySelector('.spread-line');
+    line.toggleAttribute('hidden',!chances);
+    if(chances){const top=Math.max(...chances);line.firstElementChild.setAttribute('points',chances.map((v,i)=>`${(i+.5)*100/COLUMNS},${(100-v*85/top).toFixed(2)}`).join(' '))}
+    chart.querySelectorAll('.spread-column').forEach((column,i)=>{
       const value=values?values[i]:0,ideal=total?value/total*wanted:0;
       const filled=!custom||!rows||rows[i]>=Math.floor(ideal)?1:rows[i]/ideal;
       if(filled<1)short=true;
-      const label=view.message?'':rows?format(rows[i]):total?Math.round(value/total*100)+'%':'0';
+      const empty=!view.message&&!stats.counts[i];
+      column.classList.toggle('empty',empty);
+      const label=view.message||empty?'':rows?format(rows[i]):total?Math.round(value/total*100)+'%':'0';
       column.style.setProperty('--height',value.toFixed(1)+'%');column.style.setProperty('--h',(value/100).toFixed(3));
       column.style.setProperty('--filled',(filled*100).toFixed(1)+'%');
       column.firstElementChild.textContent=label;
       column.tabIndex=view.message?-1:0;
       column.setAttribute('aria-disabled',String(Boolean(view.message)));
       column.setAttribute('aria-valuenow',String(Math.round(value)));
-      column.setAttribute('aria-valuetext',label+(rows?' rader':''));
+      column.setAttribute('aria-valuetext',empty?'inga rader':label+(rows?' rader':''));
       column.classList.toggle('active',i===activeColumn&&!view.message);
     });
     if(view.message){info.textContent=view.message;return}
     const kronor=i=>model.payout&&stats.counts[i]?kronorText(model.payout(stats.logs[i])):'';
     if(activeColumn>=0){
-      const amount=kronor(activeColumn);
-      info.textContent=!stats.counts[activeColumn]?'Dina tecken ger inga rader i den här spalten.':(rows?`${format(rows[activeColumn])} ${rows[activeColumn]===1?'rad':'rader'}. `:'')+(amount?`13 rätt här ger ungefär ${amount}.`:'');
+      const amount=kronor(activeColumn),percent=chances[activeColumn]*100;
+      const often=`Rätt rad hamnar här ${percent<1?'mindre än 1':'ungefär '+Math.round(percent)} % av gångerna.`;
+      info.textContent=!stats.counts[activeColumn]?'Dina tecken ger inga rader i den här spalten. '+often:(rows?`${format(rows[activeColumn])} ${rows[activeColumn]===1?'rad':'rader'}. `:'')+(amount?`13 rätt här ger ungefär ${amount}. `:'')+often;
       return;
     }
-    if(!total){info.textContent='Alla spalter är nere på noll. Dra upp minst en.';return}
+    if(!total){info.textContent='Alla dina spalter är nere på noll. Dra upp minst en.';return}
     const used=stats.counts.map((n,i)=>n&&values[i]>0?i:-1).filter(i=>i>=0);
     const parts=[];
     if(short)parts.push('Ljusa delar visar rader som inte finns med dina tecken och regler. De läggs i spalterna intill.');
-    if(used.length&&model.payout)parts.push(used.length>1?`13 rätt ger ungefär ${kronor(used[0])} längst till vänster och ${kronor(used[used.length-1])} längst till höger.`:`13 rätt ger ungefär ${kronor(used[0])}.`);
+    if(model.payout){
+      const least=kronor(used[0]),most=kronor(used[used.length-1]);
+      parts.push(`Vinner alla favoriter ger 13 rätt ungefär ${kronorText(model.payout(model.favourites))}.`,least===most?`Dina rader ger ungefär ${least}.`:`Dina rader ger från ungefär ${least} till ${most}.`);
+    }
     info.textContent=parts.join(' ');
   }
   function buildSpread(){
@@ -444,6 +453,9 @@
       column.addEventListener('blur',()=>{if(pointer===null){activeColumn=-1;renderSpread()}});
       chart.append(column);
     }
+    const svg=name=>document.createElementNS('http://www.w3.org/2000/svg',name),line=svg('svg');
+    line.classList.add('spread-line');line.setAttribute('viewBox','0 0 100 100');line.setAttribute('preserveAspectRatio','none');line.setAttribute('aria-hidden','true');
+    line.append(svg('polyline'));chart.append(line);
     chart.addEventListener('pointerdown',event=>{
       if(event.button!==0||pointer!==null||chart.classList.contains('disabled'))return;
       event.preventDefault();pointer=event.pointerId;
@@ -507,39 +519,50 @@
     const odds=complete(fixture.odds)?fixture.odds.map(match=>{const sum=match.reduce((a,o)=>a+1/o,0);return match.map(o=>Math.log(1/o/sum))}):null;
     const chance=odds||folk;
     if(!chance)return null;
-    const turnover=Number(fixture.turnover)||0,pool=turnover*TOP_PRIZE_SHARE[app.activeProduct]+(Number(fixture.jackpot)||0);
-    return {chance,folk:folk||chance,payout:folk&&turnover?log=>pool/Math.max(1,turnover*Math.exp(log)):null};
+    const turnover=Number(fixture.turnover)||0,ordinary=turnover*TOP_PRIZE_SHARE[app.activeProduct]+(Number(fixture.rollover)||0);
+    // An advertised jackpot is the size of the whole pot, not an extra on top of it.
+    const pool=Math.max(ordinary,Number(fixture.jackpot)||0);
+    const favourites=folk?chance.reduce((sum,values,i)=>sum+folk[i][values.indexOf(Math.max(...values))],0):0;
+    return {fixture,chance,folk:folk||chance,favourites,payout:folk&&turnover?log=>pool/Math.max(1,turnover*Math.exp(log)):null};
   }
-  // The most and least likely row with the chosen signs, and which column a row belongs to.
-  function columnScale(product,model){
+  // The most and least likely row on the whole coupon (not just the chosen signs), and which column a row belongs to.
+  function columnScale(model){
     let high=0,low=0;
-    product.matches.forEach((match,i)=>{const values=match.signs.map(s=>model.chance[i][SIGNS.indexOf(s)]);high+=Math.max(...values);low+=Math.min(...values)});
+    for(const values of model.chance){high+=Math.max(...values);low+=Math.min(...values)}
     const width=(high-low)/COLUMNS;
     return width>1e-9?{high,width,column:sum=>Math.max(0,Math.min(COLUMNS-1,Math.floor((high-sum)/width)))}:null;
   }
   // Rows per column and their average public log share, before the user's rules.
   // Two halves combined with binary search, so 1.6 million rows stay instant on a phone.
   function columnStats(product,model){
-    const scale=columnScale(product,model);
+    const scale=columnScale(model);
     if(!scale)return null;
     const half=(from,to)=>{
       let rows=[[0,0]];
       for(let i=from;i<to;i++)rows=rows.flatMap(([c,f])=>product.matches[i].signs.map(s=>{const k=SIGNS.indexOf(s);return [c+model.chance[i][k],f+model.folk[i][k]]}));
       return rows;
     };
-    const first=half(0,7),second=half(7,13).sort((a,b)=>b[0]-a[0]),prefix=[0];
-    for(const [,f] of second)prefix.push(prefix[prefix.length-1]+f);
-    const counts=Array(COLUMNS).fill(0),logs=Array(COLUMNS).fill(0);
+    const first=half(0,7),second=half(7,13).sort((a,b)=>b[0]-a[0]),prefix=[0],likely=[0];
+    for(const [c,f] of second){prefix.push(prefix[prefix.length-1]+f);likely.push(likely[likely.length-1]+Math.exp(c))}
+    const counts=Array(COLUMNS).fill(0),logs=Array(COLUMNS).fill(0),chances=Array(COLUMNS).fill(0);
     for(const [chance,folk] of first){
       let start=0;
       for(let column=0;column<COLUMNS&&start<second.length;column++){
         let a=start,b=second.length;
         while(a<b){const mid=(a+b)>>1;if(scale.column(chance+second[mid][0])>column)b=mid;else a=mid+1}
-        counts[column]+=a-start;logs[column]+=(a-start)*folk+prefix[a]-prefix[start];start=a;
+        counts[column]+=a-start;logs[column]+=(a-start)*folk+prefix[a]-prefix[start];chances[column]+=Math.exp(chance)*(likely[a]-likely[start]);start=a;
       }
     }
-    return {counts,logs:logs.map((sum,i)=>counts[i]?sum/counts[i]:0)};
+    return {counts,chances,logs:logs.map((sum,i)=>counts[i]?sum/counts[i]:0)};
   }
+  // Chance that the correct row lands in each column, counting every row on the coupon.
+  const chanceCache=new WeakMap();
+  function columnChances(model){
+    if(!chanceCache.has(model.fixture))chanceCache.set(model.fixture,columnStats({matches:model.chance.map(()=>({signs:SIGNS}))},model)?.chances||null);
+    return chanceCache.get(model.fixture);
+  }
+  // Heights drawn in columns without any rows don't count.
+  const inUse=(values,counts)=>values.map((v,i)=>counts[i]?v:0);
   // Split the target by column height. Rows a column can't supply go to the nearest column in use.
   function allocate(values,available,target){
     const total=values.reduce((a,b)=>a+b,0),rows=Array(COLUMNS).fill(0);
@@ -560,10 +583,11 @@
   function compileSpread(product){
     const model=spreadModel(product);
     if(!model){if(product.spread)throw Error('Radfördelning: odds saknas just nu. Tryck på Återställ för att skapa rader ändå.');return null}
-    const scale=columnScale(product,model);
+    const scale=columnScale(model);
     if(!scale)return null;
-    if(product.spread&&!product.spread.some(v=>v>0))throw Error('Radfördelning: dra upp minst en spalt.');
-    return {values:product.spread&&product.spread.slice(),columnOf:row=>{let sum=0;for(let i=0;i<13;i++)sum+=model.chance[i][SIGNS.indexOf(row[i])];return scale.column(sum)}};
+    const values=product.spread&&inUse(product.spread,columnStats(product,model).counts);
+    if(values&&!values.some(v=>v>0))throw Error('Radfördelning: dra upp minst en spalt där du har rader.');
+    return {values,columnOf:row=>{let sum=0;for(let i=0;i<13;i++)sum+=model.chance[i][SIGNS.indexOf(row[i])];return scale.column(sum)}};
   }
   function compile(product){
     const choices=product.matches.map((m,i)=>{if(!m.signs.length)throw Error('Välj minst ett tecken för match '+(i+1)+'.');return SIGNS.filter(s=>m.signs.includes(s))});

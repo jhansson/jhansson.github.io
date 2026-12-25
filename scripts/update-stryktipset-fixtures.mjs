@@ -1,8 +1,8 @@
 import fs from 'node:fs';
 
 const PRODUCTS = [
-  {name:'Stryktipset',slug:'stryktipset'},
-  {name:'Europatipset',slug:'europatipset'},
+  {name:'Stryktipset',slug:'stryktipset',share:.26},
+  {name:'Europatipset',slug:'europatipset',share:.2535},
 ];
 
 const API='https://api.spela.svenskaspel.se/draw/1/';
@@ -39,6 +39,19 @@ async function expectedTurnover(slug,draw){
   return Math.round(Math.max(median,amount(draw.currentNetSale)??0))||null;
 }
 
+// 13-rätt money carried over from earlier rounds in a row without a winner.
+async function rolledOver(slug,share,drawNumber){
+  let sum=0;
+  for(let n=drawNumber-1;n>drawNumber-6;n--){
+    const {result}=await getJson(`${slug}/draws/${n}/result`);
+    if(result?.distribution?.[0]?.winners!==0)break;
+    const {draw}=await getJson(`${slug}/draws/${n}`);
+    sum+=(amount(draw.currentNetSale)??0)*share;
+  }
+  return Math.round(sum);
+}
+
+// The advertised jackpot is the whole 13-rätt pot, shared by all winners, not money on top of it.
 async function currentJackpot(name,drawNumber){
   const item=(await getJson('jackpots')).jackpots.find(j=>j.productName===name&&j.drawNumber===drawNumber);
   return (item?.jackpots||[]).filter(j=>j.windiv===0).reduce((sum,j)=>sum+(amount(j.jackpotAmount)??0),0);
@@ -49,7 +62,7 @@ async function optional(label,promise,fallback){
   try{return await promise}catch(error){console.warn(`${label}: ${error.message}`);return fallback}
 }
 
-async function currentDraw({name,slug}) {
+async function currentDraw({name,slug,share}) {
   const payload=await getJson(`${slug}/draws`);
   const draw=(Array.isArray(payload.draws)?payload.draws:[])
     .filter(d=>d.drawState==='Open'&&Array.isArray(d.drawEvents)&&d.drawEvents.length===13)
@@ -64,11 +77,12 @@ async function currentDraw({name,slug}) {
     if(typeof home!=='string'||!home.trim()||typeof away!=='string'||!away.trim())throw Error(`${name}: ofullständigt lagnamn i match ${index+1}`);
     return `${home} - ${away}`;
   });
-  const [turnover,jackpot]=await Promise.all([
+  const [turnover,jackpot,rollover]=await Promise.all([
     optional(`${name}, omsättning`,expectedTurnover(slug,draw),null),
     optional(`${name}, jackpott`,currentJackpot(name,draw.drawNumber),0),
+    optional(`${name}, rullpott`,rolledOver(slug,share,draw.drawNumber),0),
   ]);
-  return {drawNumber:draw.drawNumber,regCloseTime:draw.regCloseTime,fetchedAt:new Date().toISOString(),names,folk:publicPicks(events),odds:matchOdds(events),turnover,jackpot};
+  return {drawNumber:draw.drawNumber,regCloseTime:draw.regCloseTime,fetchedAt:new Date().toISOString(),names,folk:publicPicks(events),odds:matchOdds(events),turnover,jackpot,rollover};
 }
 
 const fixturePath=new URL('../app/stryktipset/fixtures.json',import.meta.url);
