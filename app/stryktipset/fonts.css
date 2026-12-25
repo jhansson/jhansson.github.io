@@ -184,14 +184,15 @@ html[data-theme="retro"] .export-actions .step-label small{font-weight:400}
 .spread-line[hidden]{display:none}
 .spread-line polyline{fill:none;stroke:var(--guide);stroke-width:2.5;stroke-dasharray:6 5;stroke-linejoin:round;vector-effect:non-scaling-stroke}
 .spread-legend{display:flex;align-items:center;gap:8px;margin-top:8px;font-size:.82rem;font-weight:600}
-.spread-legend::before{content:'';width:26px;border-top:2.5px dashed var(--guide)}
+.spread-difficulty{margin-top:6px;font-size:.82rem;font-weight:600}
+.spread-legend::before{content:'';flex:none;width:26px;border-top:2.5px dashed var(--guide)}
 .spread-axis{display:flex;justify-content:space-between;gap:12px;padding-top:6px;font-size:.82rem;font-weight:600}
 html .settings-panel .spread-info{min-height:2.8em;margin-top:10px}
 /* Keeps its space while hidden, so the chart never moves under the finger. */
 html #spread-reset[hidden]{display:inline-block;visibility:hidden}
-/* The visible edge is thin; the area that catches the finger also covers the number above it. */
-.spread-handle{position:absolute;left:0;right:0;bottom:calc((100% - 22px)*var(--h,0) - 14px);height:42px;z-index:2;touch-action:none;cursor:ns-resize}
-.spread-handle::after{content:'';position:absolute;left:2px;right:2px;bottom:11px;height:4px;border-radius:2px;background:var(--grip)}
+/* The visible edge is thin; the area that catches the finger reaches about 30px below it and 45px above it. */
+.spread-handle{position:absolute;left:0;right:0;bottom:calc((100% - 22px)*var(--h,0) - 32px);height:78px;z-index:2;touch-action:none;cursor:ns-resize}
+.spread-handle::after{content:'';position:absolute;left:2px;right:2px;bottom:29px;height:4px;border-radius:2px;background:var(--grip)}
 .spread-column.empty .spread-handle,.spread-chart.disabled .spread-handle{display:none}
 html[data-theme="retro"] .spread{color:#16375d;font-family:var(--f-sans)}
 html[data-theme="retro"][data-product="europatipset"] .spread{--bar:#245a3d;--line:#397954;color:#245a3d}

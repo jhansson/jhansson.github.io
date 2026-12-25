@@ -11,6 +11,8 @@
   const weightLabel=value=>value.toFixed(1).replace('.',',')+'×';
   const POOL_SIZE=12000;
   // Columns in the row distribution chart, from most to least likely.
+  // Expected number of winning favourites: thirds of 170 finished rounds, November 2025 to December 2026.
+  const HARD_BELOW=6.35,EASY_FROM=6.7;
   const COLUMNS=10,COLUMN_POOL=POOL_SIZE/COLUMNS;
   // Share of the turnover that goes to 13 rätt (checked against finished rounds).
   const TOP_PRIZE_SHARE={Stryktipset:.26,Europatipset:.2535};
@@ -366,10 +368,19 @@
     const rows=made||(known?allocate(basis,stats.counts,Math.min(target,MAX_ROWS)):null);
     return {values,rows,model,stats,made};
   }
+  function renderDifficulty(){
+    const el=$('spread-difficulty'),model=spreadModel(current());
+    el.hidden=!model?.odds;
+    if(el.hidden)return;
+    const wins=model.chance.reduce((sum,values)=>sum+Math.exp(Math.max(...values)),0),near=Math.round(wins);
+    const count=Math.abs(wins-near)<.2?near:`${Math.floor(wins)}–${Math.ceil(wins)}`;
+    el.textContent=`${wins<HARD_BELOW?'Svår':wins<EASY_FROM?'Medelsvår':'Lättare'} kupong: ungefär ${count} av 13 favoriter väntas vinna.`;
+  }
   let activeColumn=-1;
   function renderSpread(){
     const chart=$('spread-chart'),info=$('spread-info'),view=spreadView(),custom=current().spread;
     const {values,rows,model,stats}=view,total=values?values.reduce((a,b)=>a+b,0):0;
+    renderDifficulty();
     chart.classList.toggle('disabled',Boolean(view.message));
     $('spread-reset').hidden=!custom;
     const wanted=rows?rows.reduce((a,b)=>a+b,0):0;
@@ -533,7 +544,7 @@
     // An advertised jackpot is the size of the whole pot, not an extra on top of it.
     const pool=Math.max(ordinary,Number(fixture.jackpot)||0);
     const favourites=folk?chance.reduce((sum,values,i)=>sum+folk[i][values.indexOf(Math.max(...values))],0):0;
-    return {fixture,chance,folk:folk||chance,favourites,payout:folk&&turnover?log=>pool/Math.max(1,turnover*Math.exp(log)):null};
+    return {fixture,odds,chance,folk:folk||chance,favourites,payout:folk&&turnover?log=>pool/Math.max(1,turnover*Math.exp(log)):null};
   }
   // The most and least likely row on the whole coupon (not just the chosen signs), and which column a row belongs to.
   function columnScale(model){
