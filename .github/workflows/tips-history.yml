@@ -1,0 +1,42 @@
+# Save finished Stryktipset and Europatipset rounds in app/stryktipset/history/.
+name: Save finished tips rounds
+
+on:
+  schedule:
+    # Every morning; most mornings there is nothing new and nothing is committed.
+    - cron: '43 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: "tips-history"
+  cancel-in-progress: false
+
+jobs:
+  save:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Add new finished rounds
+        id: update
+        continue-on-error: true
+        run: node scripts/update-tips-history.mjs
+      - name: Commit new rounds
+        run: |
+          git add app/stryktipset/history
+          if git diff --cached --quiet; then echo "Nothing new"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Save finished tips rounds"
+          git pull --rebase origin master
+          git push origin HEAD:master
+      - name: Report a failed update
+        if: steps.update.outcome == 'failure'
+        run: exit 1
