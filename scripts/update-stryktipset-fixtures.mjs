@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import {estimateTurnover} from './tips-turnover.mjs';
 
 const PRODUCTS = [
   {name:'Stryktipset',slug:'stryktipset',share:.26},
@@ -26,17 +27,14 @@ function matchOdds(events){
   return odds.every(o=>o.every(v=>v>1))?odds:null;
 }
 
-// Final turnover is not known until the round closes: use the median of recent rounds closing on the same weekday.
-async function expectedTurnover(slug,draw){
-  const numbers=Array.from({length:14},(_,i)=>draw.drawNumber-1-i);
-  const past=(await Promise.allSettled(numbers.map(n=>getJson(`${slug}/draws/${n}`))))
-    .filter(r=>r.status==='fulfilled').map(r=>r.value.draw)
-    .filter(d=>d?.drawState==='Finalized'&&amount(d.currentNetSale)>0);
-  const weekday=d=>new Date(d.regCloseTime.slice(0,10)).getUTCDay();
-  const same=past.filter(d=>weekday(d)===weekday(draw));
-  const sales=(same.length>=3?same:past).map(d=>amount(d.currentNetSale)).sort((a,b)=>a-b);
-  const median=sales.length?sales[Math.floor(sales.length/2)]:0;
-  return Math.round(Math.max(median,amount(draw.currentNetSale)??0))||null;
+// Final turnover is not known until the round closes, so it is estimated from the saved finished rounds.
+function expectedTurnover({name,slug,share},draw,jackpot,rollover){
+  const history=JSON.parse(fs.readFileSync(new URL(`../app/stryktipset/history/${slug}.json`,import.meta.url),'utf8'));
+  // Tested on finished rounds (December 2026): adjusting for the pot made payouts more accurate for
+  // Stryktipset, but not for Europatipset, which keeps the plain recent level.
+  const stryktipset=name==='Stryktipset';
+  const estimate=estimateTurnover(history,{closed:draw.regCloseTime,share,jackpot,rollover,learnFromPot:stryktipset,singleWinnerGuarantee:stryktipset});
+  return Math.round(Math.max(estimate??0,amount(draw.currentNetSale)??0))||null;
 }
 
 // 13-rätt money carried over from earlier rounds in a row without a winner.
@@ -62,7 +60,8 @@ async function optional(label,promise,fallback){
   try{return await promise}catch(error){console.warn(`${label}: ${error.message}`);return fallback}
 }
 
-async function currentDraw({name,slug,share}) {
+async function currentDraw(product) {
+  const {name,slug,share}=product;
   const payload=await getJson(`${slug}/draws`);
   const draw=(Array.isArray(payload.draws)?payload.draws:[])
     .filter(d=>d.drawState==='Open'&&Array.isArray(d.drawEvents)&&d.drawEvents.length===13)
@@ -77,11 +76,11 @@ async function currentDraw({name,slug,share}) {
     if(typeof home!=='string'||!home.trim()||typeof away!=='string'||!away.trim())throw Error(`${name}: ofullständigt lagnamn i match ${index+1}`);
     return `${home} - ${away}`;
   });
-  const [turnover,jackpot,rollover]=await Promise.all([
-    optional(`${name}, omsättning`,expectedTurnover(slug,draw),null),
+  const [jackpot,rollover]=await Promise.all([
     optional(`${name}, jackpott`,currentJackpot(name,draw.drawNumber),0),
     optional(`${name}, rullpott`,rolledOver(slug,share,draw.drawNumber),0),
   ]);
+  const turnover=await optional(`${name}, omsättning`,(async()=>expectedTurnover(product,draw,jackpot,rollover))(),null);
   return {drawNumber:draw.drawNumber,regCloseTime:draw.regCloseTime,fetchedAt:new Date().toISOString(),names,folk:publicPicks(events),odds:matchOdds(events),turnover,jackpot,rollover};
 }
 
