@@ -356,8 +356,9 @@
     const product=current(),model=spreadModel(product);
     if(!model)return {values:product.spread,message:'Odds saknas för omgången just nu, så raderna kan inte fördelas.'};
     if(!product.matches.every(m=>m.signs.length))return {values:product.spread,message:'Välj minst ett tecken i varje match så visas dina rader här.'};
-    const stats=columnStats(product,model);
+    const stats=productStats(product,model);
     if(!stats)return {values:null,message:'Alla rader har samma odds, så det finns inget att fördela.'};
+    if(!stats.counts.some(n=>n))return {values:null,message:'Inga rader klarar dina tecken och regler tillsammans.'};
     const made=result?.product===app.activeProduct?result.columns:null;
     const drawn=product.spread&&inUse(product.spread,stats.counts),basis=drawn||made||stats.counts,top=Math.max(...basis);
     const values=drawn||basis.map(v=>v*85/top);
@@ -398,7 +399,7 @@
     if(activeColumn>=0){
       const amount=kronor(activeColumn),percent=chances[activeColumn]*100;
       const often=`Rätt rad hamnar här ${percent<1?'mindre än 1':'ungefär '+Math.round(percent)} % av gångerna.`;
-      info.textContent=!stats.counts[activeColumn]?'Dina tecken ger inga rader i den här spalten. '+often:(rows?`${format(rows[activeColumn])} ${rows[activeColumn]===1?'rad':'rader'}. `:'')+(amount?`13 rätt här ger ungefär ${amount}. `:'')+often+(lacking?' Fler rader finns inte här, så resten läggs i spalterna intill.':'');
+      info.textContent=!stats.counts[activeColumn]?'Dina tecken och regler ger inga rader i den här spalten. '+often:(rows?`${format(rows[activeColumn])} ${rows[activeColumn]===1?'rad':'rader'}. `:'')+(amount?`13 rätt här ger ungefär ${amount}. `:'')+often+(lacking?' Fler rader finns inte här, så resten läggs i spalterna intill.':rows&&rows[activeColumn]>=stats.counts[activeColumn]?' Fler rader finns inte här.':` Här finns ${format(stats.counts[activeColumn])} ${stats.counts[activeColumn]===1?'rad':'rader'} att välja bland.`);
       return;
     }
     if(!total){info.textContent='Alla dina spalter är nere på noll. Dra upp minst en.';return}
@@ -418,6 +419,13 @@
       const product=current();
       if(!product.spread){const view=spreadView();if(view.message)return null;product.spread=view.values.map(v=>v<2?0:Math.round(v))}
       return product.spread;
+    };
+    // A column stops where its rows run out, so the numbers on screen are the numbers you get.
+    const setHeight=(values,i,value)=>{
+      const {stats}=spreadView(),target=Math.min(Number(current().target)||0,MAX_ROWS),available=stats.counts[i];
+      const others=inUse(values,stats.counts).reduce((sum,v,k)=>k===i?sum:sum+v,0);
+      const limit=others>0&&target>available?others*available/(target-available):100;
+      values[i]=value<2?0:Math.min(100,limit,value);
     };
     const changed=()=>{if(result||busy)invalidate();else renderSpread()};
     for(let i=0;i<COLUMNS;i++){
@@ -444,7 +452,7 @@
         if(!drag.moved&&Math.abs(distance)<3)return;
         const values=editable();if(!values)return;
         const value=Math.round(drag.value+distance/drag.height*100);
-        drag.moved=true;values[i]=value<2?0:Math.min(100,value);activeColumn=i;changed();
+        drag.moved=true;setHeight(values,i,value);activeColumn=i;changed();
       });
       const finish=event=>{
         if(drag?.id!==event.pointerId)return;
@@ -456,7 +464,7 @@
         const step={ArrowUp:5,ArrowRight:5,ArrowDown:-5,ArrowLeft:-5,PageUp:20,PageDown:-20,Home:-100,End:100}[event.key];
         if(!step)return;
         const values=editable();if(!values)return;
-        event.preventDefault();values[i]=Math.max(0,Math.min(100,Math.round(values[i]+step)));activeColumn=i;changed();persist();
+        event.preventDefault();setHeight(values,i,Math.round(values[i]+step));activeColumn=i;changed();persist();
       });
       // A tap anywhere on a column only shows its numbers.
       column.addEventListener('click',()=>{column.focus({preventScroll:true});activeColumn=i;renderSpread()});
@@ -534,33 +542,58 @@
     const width=(high-low)/COLUMNS;
     return width>1e-9?{high,width,column:sum=>Math.max(0,Math.min(COLUMNS-1,Math.floor((high-sum)/width)))}:null;
   }
-  // Rows per column and their average public log share, before the user's rules.
-  // Two halves combined with binary search, so 1.6 million rows stay instant on a phone.
-  function columnStats(product,model){
+  function constraintsOf(product){
+    const all=Array.from({length:13},(_,i)=>i);
+    return [...SIGNS.map(sign=>({name:'Antal '+sign,indices:all,signs:[sign],min:Number(product.global[sign].min),max:Number(product.global[sign].max)})),
+      ...product.rules.map(rule=>({name:rule.name||'Egen regel',indices:rule.matches.map(number=>number-1),signs:rule.signs,min:Number(rule.min),max:Number(rule.max)}))];
+  }
+  // Rows per column that pass the user's rules, and their average public log share.
+  // Two halves combined with binary search, so 1.6 million rows stay fast on a phone.
+  function columnStats(signs,model,constraints=[]){
     const scale=columnScale(model);
     if(!scale)return null;
+    // Unfinished rules are reported when rows are created; here they are left out.
+    const rules=constraints.filter(c=>c.indices.length&&c.signs.length&&c.min<=c.max&&(c.min>0||c.max<c.indices.length));
+    // Rows with the same number of hits per rule are kept together, so each rule is checked per group.
     const half=(from,to)=>{
-      let rows=[[0,0]];
-      for(let i=from;i<to;i++)rows=rows.flatMap(([c,f])=>product.matches[i].signs.map(s=>{const k=SIGNS.indexOf(s);return [c+model.chance[i][k],f+model.folk[i][k]]}));
-      return rows;
+      let rows=[{chance:0,folk:0,hits:rules.map(()=>0)}];
+      for(let i=from;i<to;i++)rows=rows.flatMap(row=>signs[i].map(sign=>{const k=SIGNS.indexOf(sign);return {chance:row.chance+model.chance[i][k],folk:row.folk+model.folk[i][k],hits:row.hits.map((n,c)=>n+(rules[c].indices.includes(i)&&rules[c].signs.includes(sign)?1:0))}}));
+      const groups=new Map();
+      for(const row of rows){const key=row.hits.join();if(!groups.has(key))groups.set(key,[]);groups.get(key).push(row)}
+      return [...groups.values()];
     };
-    const first=half(0,7),second=half(7,13).sort((a,b)=>b[0]-a[0]),prefix=[0],likely=[0];
-    for(const [c,f] of second){prefix.push(prefix[prefix.length-1]+f);likely.push(likely[likely.length-1]+Math.exp(c))}
+    const first=half(0,7),second=half(7,13).map(rows=>{
+      rows.sort((a,b)=>b.chance-a.chance);
+      const folk=[0],likely=[0];
+      for(const row of rows){folk.push(folk[folk.length-1]+row.folk);likely.push(likely[likely.length-1]+Math.exp(row.chance))}
+      return {rows,folk,likely,hits:rows[0].hits};
+    });
     const counts=Array(COLUMNS).fill(0),logs=Array(COLUMNS).fill(0),chances=Array(COLUMNS).fill(0);
-    for(const [chance,folk] of first){
-      let start=0;
-      for(let column=0;column<COLUMNS&&start<second.length;column++){
-        let a=start,b=second.length;
-        while(a<b){const mid=(a+b)>>1;if(scale.column(chance+second[mid][0])>column)b=mid;else a=mid+1}
-        counts[column]+=a-start;logs[column]+=(a-start)*folk+prefix[a]-prefix[start];chances[column]+=Math.exp(chance)*(likely[a]-likely[start]);start=a;
+    for(const start of first)for(const end of second){
+      if(!rules.every((c,i)=>{const n=start[0].hits[i]+end.hits[i];return n>=c.min&&n<=c.max}))continue;
+      for(const row of start){
+        let from=0;
+        while(from<end.rows.length){
+          const column=scale.column(row.chance+end.rows[from].chance);
+          let a=from+1,b=end.rows.length;
+          while(a<b){const mid=(a+b)>>1;if(scale.column(row.chance+end.rows[mid].chance)>column)b=mid;else a=mid+1}
+          counts[column]+=a-from;logs[column]+=(a-from)*row.folk+end.folk[a]-end.folk[from];chances[column]+=Math.exp(row.chance)*(end.likely[a]-end.likely[from]);from=a;
+        }
       }
     }
     return {counts,chances,logs:logs.map((sum,i)=>counts[i]?sum/counts[i]:0)};
   }
+  // The chart redraws on every finger movement, but the rows only change with signs, rules or odds.
+  let statsCache={};
+  function productStats(product,model){
+    const signs=product.matches.map(m=>m.signs),constraints=constraintsOf(product),key=JSON.stringify([signs,constraints]);
+    if(statsCache.key!==key||statsCache.fixture!==model.fixture)statsCache={key,fixture:model.fixture,stats:columnStats(signs,model,constraints)};
+    return statsCache.stats;
+  }
   // Chance that the correct row lands in each column, counting every row on the coupon.
   const chanceCache=new WeakMap();
   function columnChances(model){
-    if(!chanceCache.has(model.fixture))chanceCache.set(model.fixture,columnStats({matches:model.chance.map(()=>({signs:SIGNS}))},model)?.chances||null);
+    if(!chanceCache.has(model.fixture))chanceCache.set(model.fixture,columnStats(model.chance.map(()=>SIGNS),model)?.chances||null);
     return chanceCache.get(model.fixture);
   }
   // Heights drawn in columns without any rows don't count.
@@ -587,15 +620,13 @@
     if(!model){if(product.spread)throw Error('Radfördelning: odds saknas just nu. Tryck på Återställ för att skapa rader ändå.');return null}
     const scale=columnScale(model);
     if(!scale)return null;
-    const values=product.spread&&inUse(product.spread,columnStats(product,model).counts);
-    if(values&&!values.some(v=>v>0))throw Error('Radfördelning: dra upp minst en spalt där du har rader.');
+    const counts=productStats(product,model).counts,values=product.spread&&inUse(product.spread,counts);
+    if(values&&counts.some(n=>n)&&!values.some(v=>v>0))throw Error('Radfördelning: dra upp minst en spalt där du har rader.');
     return {values,columnOf:row=>{let sum=0;for(let i=0;i<13;i++)sum+=model.chance[i][SIGNS.indexOf(row[i])];return scale.column(sum)}};
   }
   function compile(product){
     const choices=product.matches.map((m,i)=>{if(!m.signs.length)throw Error('Välj minst ett tecken för match '+(i+1)+'.');return SIGNS.filter(s=>m.signs.includes(s))});
-    const constraints=[];
-    for(const sign of SIGNS)constraints.push({name:'Antal '+sign,indices:Array.from({length:13},(_,i)=>i),signs:[sign],min:Number(product.global[sign].min),max:Number(product.global[sign].max)});
-    for(const rule of product.rules)constraints.push({name:rule.name||'Egen regel',indices:rule.matches.map(number=>number-1),signs:rule.signs,min:Number(rule.min),max:Number(rule.max)});
+    const constraints=constraintsOf(product);
     for(const c of constraints){
       if(!c.indices.length)throw Error(c.name+': välj minst en match.');
       if(!c.signs.length)throw Error(c.name+': välj minst ett tecken.');
