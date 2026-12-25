@@ -212,7 +212,7 @@ html[data-theme="modern"][data-product] .match-list .match-row:nth-child(n+2){bo
 html[data-theme="modern"] .match-list .round-closed-note{margin:0;border:0}
 
 /* Radfördelning */
-html[data-theme="modern"] .spread{--halo:var(--bg);--guide:#ffc857;--bar:var(--acc);--line:var(--card-line);padding:2px 0 0;color:#fff}
+html[data-theme="modern"] .spread{--grip:#fff;--halo:var(--bg);--guide:#ffc857;--bar:var(--acc);--line:var(--card-line);padding:2px 0 0;color:#fff}
 html[data-theme="modern"] .spread-bar{border-radius:4px 4px 0 0}
 html[data-theme="modern"] .spread-axis{color:var(--mut)}
 html[data-theme="modern"] .settings-panel .spread-info{margin-top:10px}

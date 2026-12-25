@@ -372,14 +372,15 @@
     chart.classList.toggle('disabled',Boolean(view.message));
     $('spread-reset').hidden=!custom;
     const wanted=rows?rows.reduce((a,b)=>a+b,0):0;
-    let short=false;
+    chart.classList.toggle('has-active',activeColumn>=0&&!view.message);
+    let short=false,lacking=false;
     const chances=model?columnChances(model):null,line=chart.querySelector('.spread-line');
     line.toggleAttribute('hidden',!chances);
     if(chances){const top=Math.max(...chances);line.firstElementChild.setAttribute('points',chances.map((v,i)=>`${(i+.5)*100/COLUMNS},${(100-v*85/top).toFixed(2)}`).join(' '))}
     chart.querySelectorAll('.spread-column').forEach((column,i)=>{
       const value=values?values[i]:0,ideal=total?value/total*wanted:0;
       const filled=!custom||!rows||rows[i]>=Math.floor(ideal)?1:rows[i]/ideal;
-      if(filled<1)short=true;
+      if(filled<1){short=true;if(i===activeColumn)lacking=true}
       const empty=!view.message&&!stats.counts[i];
       column.classList.toggle('empty',empty);
       const label=view.message||empty?'':rows?format(rows[i]):total?Math.round(value/total*100)+'%':'0';
@@ -397,7 +398,7 @@
     if(activeColumn>=0){
       const amount=kronor(activeColumn),percent=chances[activeColumn]*100;
       const often=`Rätt rad hamnar här ${percent<1?'mindre än 1':'ungefär '+Math.round(percent)} % av gångerna.`;
-      info.textContent=!stats.counts[activeColumn]?'Dina tecken ger inga rader i den här spalten. '+often:(rows?`${format(rows[activeColumn])} ${rows[activeColumn]===1?'rad':'rader'}. `:'')+(amount?`13 rätt här ger ungefär ${amount}. `:'')+often;
+      info.textContent=!stats.counts[activeColumn]?'Dina tecken ger inga rader i den här spalten. '+often:(rows?`${format(rows[activeColumn])} ${rows[activeColumn]===1?'rad':'rader'}. `:'')+(amount?`13 rätt här ger ungefär ${amount}. `:'')+often+(lacking?' Fler rader finns inte här, så resten läggs i spalterna intill.':'');
       return;
     }
     if(!total){info.textContent='Alla dina spalter är nere på noll. Dra upp minst en.';return}
@@ -415,26 +416,10 @@
     // Returns the heights to edit; the first touch starts from the shape on screen.
     const editable=()=>{
       const product=current();
-      if(!product.spread){const view=spreadView();if(view.message)return null;product.spread=view.values.slice()}
+      if(!product.spread){const view=spreadView();if(view.message)return null;product.spread=view.values.map(v=>v<2?0:Math.round(v))}
       return product.spread;
     };
     const changed=()=>{if(result||busy)invalidate();else renderSpread()};
-    let pointer=null,lastColumn=0,lastValue=0;
-    const locate=event=>{
-      const rect=chart.getBoundingClientRect(),first=chart.firstElementChild.getBoundingClientRect(),area=chart.firstElementChild.lastElementChild.getBoundingClientRect();
-      const column=Math.max(0,Math.min(COLUMNS-1,Math.floor((event.clientX-rect.left)/rect.width*COLUMNS)));
-      const height=Math.round((first.bottom-event.clientY)/area.height*100);
-      return {column,value:height<4?0:Math.min(100,height)};
-    };
-    const paint=(event,start)=>{
-      const values=editable();if(!values)return;
-      const {column,value}=locate(event);
-      if(start){lastColumn=column;lastValue=value}
-      // Fill in columns that a quick swipe jumped over.
-      const steps=Math.abs(column-lastColumn),direction=Math.sign(column-lastColumn);
-      for(let step=steps?1:0;step<=steps;step++)values[lastColumn+direction*step]=steps?Math.round(lastValue+(value-lastValue)*step/steps):value;
-      lastColumn=column;lastValue=value;activeColumn=column;changed();
-    };
     for(let i=0;i<COLUMNS;i++){
       const column=document.createElement('div');column.className='spread-column';
       column.setAttribute('role','slider');column.setAttribute('aria-orientation','vertical');column.setAttribute('aria-valuemin','0');column.setAttribute('aria-valuemax','100');
@@ -443,28 +428,45 @@
       const area=document.createElement('span');area.className='spread-area';
       const bar=document.createElement('span');bar.className='spread-bar';area.append(bar);
       column.append(label,area);
+      // Only the top of a column can be dragged, so the page still scrolls when a finger lands on the chart.
+      const handle=document.createElement('span');handle.className='spread-handle';column.append(handle);
+      let drag=null;
+      handle.addEventListener('pointerdown',event=>{
+        if(event.button!==0||drag||column.classList.contains('empty')||chart.classList.contains('disabled'))return;
+        event.preventDefault();
+        drag={id:event.pointerId,y:event.clientY,value:spreadView().values[i],height:area.getBoundingClientRect().height,moved:false};
+        try{handle.setPointerCapture(event.pointerId)}catch{}
+        activeColumn=i;renderSpread();
+      });
+      handle.addEventListener('pointermove',event=>{
+        if(drag?.id!==event.pointerId)return;
+        const distance=drag.y-event.clientY;
+        if(!drag.moved&&Math.abs(distance)<3)return;
+        const values=editable();if(!values)return;
+        const value=Math.round(drag.value+distance/drag.height*100);
+        drag.moved=true;values[i]=value<2?0:Math.min(100,value);activeColumn=i;changed();
+      });
+      const finish=event=>{
+        if(drag?.id!==event.pointerId)return;
+        const moved=drag.moved;drag=null;
+        if(moved){activeColumn=-1;renderSpread();persist()}else column.focus({preventScroll:true});
+      };
+      handle.addEventListener('pointerup',finish);handle.addEventListener('pointercancel',finish);
       column.addEventListener('keydown',event=>{
         const step={ArrowUp:5,ArrowRight:5,ArrowDown:-5,ArrowLeft:-5,PageUp:20,PageDown:-20,Home:-100,End:100}[event.key];
         if(!step)return;
         const values=editable();if(!values)return;
         event.preventDefault();values[i]=Math.max(0,Math.min(100,Math.round(values[i]+step)));activeColumn=i;changed();persist();
       });
-      column.addEventListener('focus',()=>{if(pointer===null&&column.matches(':focus-visible')){activeColumn=i;renderSpread()}});
-      column.addEventListener('blur',()=>{if(pointer===null){activeColumn=-1;renderSpread()}});
+      // A tap anywhere on a column only shows its numbers.
+      column.addEventListener('click',()=>{column.focus({preventScroll:true});activeColumn=i;renderSpread()});
+      column.addEventListener('focus',()=>{activeColumn=i;renderSpread()});
+      column.addEventListener('blur',()=>{if(activeColumn===i){activeColumn=-1;renderSpread()}});
       chart.append(column);
     }
     const svg=name=>document.createElementNS('http://www.w3.org/2000/svg',name),line=svg('svg');
     line.classList.add('spread-line');line.setAttribute('viewBox','0 0 100 100');line.setAttribute('preserveAspectRatio','none');line.setAttribute('aria-hidden','true');
     line.append(svg('polyline'));chart.append(line);
-    chart.addEventListener('pointerdown',event=>{
-      if(event.button!==0||pointer!==null||chart.classList.contains('disabled'))return;
-      event.preventDefault();pointer=event.pointerId;
-      try{chart.setPointerCapture(pointer)}catch{}
-      paint(event,true);
-    });
-    chart.addEventListener('pointermove',event=>{if(event.pointerId===pointer)paint(event,false)});
-    const finish=event=>{if(event.pointerId!==pointer)return;pointer=null;activeColumn=-1;renderSpread();persist()};
-    chart.addEventListener('pointerup',finish);chart.addEventListener('pointercancel',finish);
     $('spread-reset').addEventListener('click',()=>{current().spread=null;activeColumn=-1;invalidate()});
   }
   function renderRules(){

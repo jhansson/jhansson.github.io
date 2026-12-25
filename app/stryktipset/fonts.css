@@ -167,17 +167,17 @@ html[data-theme="retro"] .export-actions .step-label small{font-weight:400}
 .generate-button .step-label,.generate-button .step-no{margin-right:0}
 
 /* Radfördelning: draggable columns, most likely rows to the left */
-.spread{--halo:#ece1cb;--guide:#d0363c;--bar:#174472;--line:#315b85;padding:2px 12px 0}
-.spread-chart{display:flex;height:190px;border-bottom:2px solid var(--line);touch-action:none;cursor:ns-resize;user-select:none;-webkit-user-select:none}
+.spread{--grip:#e0a12b;--halo:#ece1cb;--guide:#d0363c;--bar:#174472;--line:#315b85;padding:2px 12px 0}
+.spread-chart{display:flex;height:190px;border-bottom:2px solid var(--line);user-select:none;-webkit-user-select:none}
 .spread-column{flex:1;min-width:0;display:flex;flex-direction:column;position:relative;padding:0 2px;box-sizing:border-box}
 .spread-column:focus{outline:none}
 .spread-column:focus-visible{outline:2px solid var(--bar);outline-offset:-1px}
 .spread-count{position:absolute;left:0;right:0;bottom:calc((100% - 22px)*var(--h,0));height:22px;line-height:22px;text-align:center;font-size:.82rem;font-weight:700;font-variant-numeric:tabular-nums;pointer-events:none}
 .spread-area{position:absolute;left:2px;right:2px;bottom:0;top:22px;display:flex;align-items:flex-end}
 .spread-bar{display:block;width:100%;height:var(--height,0);min-height:2px;background:linear-gradient(to top,var(--bar) var(--filled,100%),color-mix(in srgb,var(--bar) 28%,transparent) var(--filled,100%))}
-.spread-column.active .spread-bar{filter:brightness(1.25)}
-.spread-column.empty .spread-bar{opacity:.25}
-.spread-chart.disabled{opacity:.35;cursor:default;touch-action:auto}
+.spread-chart.has-active .spread-column:not(.active) .spread-bar{opacity:.5}
+.spread-column.empty .spread-bar{opacity:.25!important}
+.spread-chart.disabled{opacity:.35;}
 .spread-chart{position:relative}
 .spread-count{z-index:1;text-shadow:0 0 3px var(--halo),0 0 3px var(--halo),0 0 4px var(--halo),0 0 5px var(--halo)}
 .spread-line{position:absolute;left:0;top:22px;width:100%;height:calc(100% - 22px);overflow:visible;pointer-events:none}
@@ -189,5 +189,9 @@ html[data-theme="retro"] .export-actions .step-label small{font-weight:400}
 html .settings-panel .spread-info{min-height:2.8em;margin-top:10px}
 /* Keeps its space while hidden, so the chart never moves under the finger. */
 html #spread-reset[hidden]{display:inline-block;visibility:hidden}
+/* The visible edge is thin; the area that catches the finger also covers the number above it. */
+.spread-handle{position:absolute;left:0;right:0;bottom:calc((100% - 22px)*var(--h,0) - 14px);height:42px;z-index:2;touch-action:none;cursor:ns-resize}
+.spread-handle::after{content:'';position:absolute;left:2px;right:2px;bottom:11px;height:4px;border-radius:2px;background:var(--grip)}
+.spread-column.empty .spread-handle,.spread-chart.disabled .spread-handle{display:none}
 html[data-theme="retro"] .spread{color:#16375d;font-family:var(--f-sans)}
 html[data-theme="retro"][data-product="europatipset"] .spread{--bar:#245a3d;--line:#397954;color:#245a3d}
