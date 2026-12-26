@@ -29,7 +29,9 @@
       rules:[],spread:null,target:'',drawNumber:null
     };
   }
-  function numberInRange(value,fallback,min,max){const n=Number(value);return Number.isInteger(n)&&n>=min&&n<=max?n:fallback}
+  // An empty field is not 0.
+  const limitValue=value=>value===''||value==null?NaN:Number(value);
+  function numberInRange(value,fallback,min,max){const n=limitValue(value);return Number.isInteger(n)&&n>=min&&n<=max?n:fallback}
   function normalizeRuleMatches(raw){
     if(Array.isArray(raw))return [...new Set(raw.map(Number).filter(n=>Number.isInteger(n)&&n>=1&&n<=13))].sort((a,b)=>a-b);
     if(typeof raw==='string'){try{return parseMatches(raw).map(i=>i+1)}catch{return []}}
@@ -65,7 +67,7 @@
   let fixtureStatus='loading';
   let result=null,busy=false,runId=0;
   // True once rows were made for the coupon on screen, also after a change has made them out of date.
-  let madeRows=false;
+  let madeRows=false,lastRows=null;
   // Below this width Systemöversikt is a bar fixed to the bottom of the screen (see dock.css).
   const dockView=matchMedia('(max-width:950px)');
   const current=()=>app.products[app.activeProduct];
@@ -73,10 +75,17 @@
   function status(message,kind=''){const el=$('status');const show=Boolean(message)&&(kind==='error'||kind==='note'||busy);el.textContent=show?message:'';el.className='status'+(kind?' '+kind:'');el.hidden=!show}
   function invalidate(message='Inställningarna har ändrats. Skapa rader igen.',forget=false){
     if(busy)runId++;
-    result=null;if(forget){madeRows=false;clearDistribution()}else fadeDistribution();renderSpread();$('download').disabled=true;$('svenska-spel-link').classList.remove('ready');
+    result=null;if(forget){madeRows=false;lastRows=null;clearDistribution()}else fadeDistribution();renderSpread();$('download').disabled=true;$('svenska-spel-link').classList.remove('ready');
     $('eligible').textContent='—';$('guarantee').textContent='—';
     $('preview').textContent='Inga rader skapade ännu.';
     status(message);persist();updateDock();updateFolds();
+  }
+  // The page may be left open past the closing time: then the coupon is put away and old rows can't be downloaded.
+  let shownClosed=false;
+  function checkClosed(){
+    const closed=roundClosed();
+    if(closed!==shownClosed){if(closed)invalidate('',true);renderAll()}
+    return closed;
   }
   const matchesLeft=()=>roundClosed()?0:current().matches.filter(m=>!m.signs.length).length;
   function setDockOpen(open){
@@ -90,6 +99,7 @@
     overview.classList.toggle('needs-signs',left>0);
     overview.classList.toggle('has-rows',madeRows);
     document.documentElement.classList.toggle('no-round',roundClosed());
+    $('generate').disabled=busy||roundClosed();
     if(!madeRows)setDockOpen(false);
     $('generate-text').textContent=left?`${left} ${left===1?'MATCH':'MATCHER'} KVAR`:dockView.matches&&busy?'SKAPAR …':again?'SKAPA OM':'SKAPA RADER';
     $('generate-icon').textContent=again?'refresh':'play_arrow';
@@ -101,7 +111,7 @@
   const rangeText=(min,max)=>min===max?String(min):min>0&&max<13?`${min}–${max}`:min>0?'minst '+min:'högst '+max;
   function foldSummary(key){
     if(key==='rules'){const count=current().rules.length;return count?count+(count===1?' regel':' regler'):''}
-    const active=SIGNS.filter(s=>Number(current().global[s].min)>0||Number(current().global[s].max)<13);
+    const active=SIGNS.filter(s=>limitValue(current().global[s].min)>0||limitValue(current().global[s].max)<13);
     if(active.length!==1)return active.length?active.length+' aktiva':'';
     const {min,max}=current().global[active[0]];
     return {'1':'Ettor','X':'Kryss','2':'Tvåor'}[active[0]]+' '+rangeText(Number(min),Number(max));
@@ -165,20 +175,30 @@
       if(!fixture||!Number.isInteger(fixture.drawNumber)||!Array.isArray(fixture.names)||fixture.names.length!==13||fixture.names.some(n=>typeof n!=='string'||!n.trim()))throw Error(name+': ofullständig matchlista.');
       incoming[name]=fixture;
     }
+    finishPendingPick();
     fixtures=incoming;fixtureStatus='live';
-    let activeRoundChanged=false;
+    let activeRoundChanged=false,namesChanged=false;
     for(const name of PRODUCTS){
       const product=app.products[name],fixture=incoming[name];
+      if(name===app.activeProduct&&product.matches.some((m,i)=>m.name!==fixture.names[i]))namesChanged=true;
       if(product.drawNumber!==fixture.drawNumber){
         const isNewRound=product.drawNumber!==null;
         if(isNewRound&&name===app.activeProduct)activeRoundChanged=true;
         product.matches.forEach((match,i)=>{match.name=fixture.names[i];if(isNewRound){match.signs=[];match.weights={}}});
         product.drawNumber=fixture.drawNumber;
-      }else if(product.matches.every(m=>!m.name.trim()))product.matches.forEach((m,i)=>m.name=fixture.names[i]);
+      }else product.matches.forEach((m,i)=>m.name=fixture.names[i]);
     }
-    persist();renderMatches();renderFixtureInfo();renderSpread();updateDock();
+    if(result)result.columns=countColumns(current(),result.rows);
+    persist();renderMatches();if(namesChanged)renderRules();renderFixtureInfo();renderSpread();updateDock();
     if(activeRoundChanged)invalidate('Ny omgång. Välj tecken och skapa rader igen.',true);
-    else if(result?.product===app.activeProduct)renderDistribution(result.rows);
+    else if(roundClosed())invalidate('',true);
+    else if(madeRows&&lastRows){
+      renderDistribution(lastRows);
+      if(!result){
+        fadeDistribution();
+        $('match-list').querySelectorAll('.pick:not(.selected)').forEach(button=>button.classList.remove('has-distribution'));
+      }
+    }
   }
   async function refreshFixtures(){
     fixtureStatus='loading';renderFixtureInfo();
@@ -370,7 +390,7 @@
   }
   function renderMatches(){
     const root=$('match-list');root.replaceChildren();
-    const closed=roundClosed();
+    const closed=shownClosed=roundClosed();
     document.querySelector('.matches-panel').classList.toggle('round-closed',closed);
     const researchBar=$('research-bar');if(closed&&researchBar)researchBar.hidden=true;
     if(closed){
@@ -584,7 +604,7 @@
       matchField.append(matchLegend,matchGrid);fields.append(matchField);
       const signLabel=document.createElement('div');signLabel.className='custom-sign-field';signLabel.textContent='Räkna tecken';const signs=document.createElement('div');signs.className='custom-signs';
       for(const s of SIGNS){const btn=document.createElement('button');btn.type='button';btn.textContent=s;btn.className='custom-sign'+(rule.signs.includes(s)?' selected':'');btn.setAttribute('aria-pressed',String(rule.signs.includes(s)));btn.addEventListener('click',()=>{rule.signs=SIGNS.filter(x=>x===s?!rule.signs.includes(x):rule.signs.includes(x));btn.classList.toggle('selected',rule.signs.includes(s));btn.setAttribute('aria-pressed',String(rule.signs.includes(s)));invalidate()});signs.append(btn)}signLabel.append(signs);fields.append(signLabel);
-      for(const key of ['min','max']){const label=document.createElement('label');label.textContent=key==='min'?'Min':'Max';const input=document.createElement('input');input.type='number';input.min=0;input.max=13;input.step=1;input.value=rule[key];const picker=makeMobileNumberSelect(input,0,13,value=>{rule[key]=value;invalidate()});label.append(input,picker);fields.append(label)}
+      for(const key of ['min','max']){const label=document.createElement('label');label.textContent=key==='min'?'Min':'Max';const input=document.createElement('input');input.type='number';input.min=0;input.max=13;input.step=1;input.value=rule[key];input.setAttribute('aria-label',(key==='min'?'Minst':'Högst')+' antal, '+rule.name);const picker=makeMobileNumberSelect(input,0,13,value=>{rule[key]=value;invalidate()});label.append(input,picker);fields.append(label)}
       card.append(top,fields);root.append(card);
     });
   }
@@ -622,8 +642,8 @@
   }
   function constraintsOf(product){
     const all=Array.from({length:13},(_,i)=>i);
-    return [...SIGNS.map(sign=>({name:'Antal '+sign,indices:all,signs:[sign],min:Number(product.global[sign].min),max:Number(product.global[sign].max)})),
-      ...product.rules.map(rule=>({name:rule.name||'Egen regel',indices:rule.matches.map(number=>number-1),signs:rule.signs,min:Number(rule.min),max:Number(rule.max)}))];
+    return [...SIGNS.map(sign=>({name:'Antal '+sign,indices:all,signs:[sign],min:limitValue(product.global[sign].min),max:limitValue(product.global[sign].max)})),
+      ...product.rules.map(rule=>({name:rule.name||'Egen regel',indices:rule.matches.map(number=>number-1),signs:rule.signs,min:limitValue(rule.min),max:limitValue(rule.max)}))];
   }
   // Rows per column that pass the user's rules, and their average public log share.
   // Two halves combined with binary search, so 1.6 million rows stay fast on a phone.
@@ -693,6 +713,13 @@
     }
     return rows;
   }
+  function countColumns(product,rows){
+    const model=spreadModel(product),scale=model&&columnScale(model);
+    if(!scale)return null;
+    const columns=Array(COLUMNS).fill(0);
+    for(const row of rows){let sum=0;for(let i=0;i<13;i++)sum+=model.chance[i][SIGNS.indexOf(row[i])];columns[scale.column(sum)]++}
+    return columns;
+  }
   function compileSpread(product){
     const model=spreadModel(product);
     if(!model){if(product.spread)throw Error('Radfördelning: odds saknas just nu. Tryck på Återställ för att skapa rader ändå.');return null}
@@ -709,7 +736,7 @@
       const fail=text=>{throw Object.assign(Error(c.name+text),{fold:index<SIGNS.length?'limits':'rules'})};
       if(!c.indices.length)fail(': välj minst en match.');
       if(!c.signs.length)fail(': välj minst ett tecken.');
-      if(!Number.isInteger(c.min)||!Number.isInteger(c.max)||c.min<0||c.max>13||c.min>c.max)fail(': kontrollera min och max.');
+      if(!Number.isInteger(c.min)||!Number.isInteger(c.max)||c.min<0||c.max>13||c.min>c.max)fail(Number.isNaN(c.min)||Number.isNaN(c.max)?': fyll i både min och max.':': kontrollera min och max.');
       const possible=c.indices.filter(i=>choices[i].some(s=>c.signs.includes(s))).length;
       const forced=c.indices.filter(i=>choices[i].every(s=>c.signs.includes(s))).length;
       if(c.min>possible||c.max<forced)fail(': regeln kan inte uppfyllas med valda tecken.');
@@ -795,7 +822,8 @@
     return 13-worstDistance;
   }
   async function generate(){
-    if(busy)return;
+    finishPendingPick();
+    if(busy||checkClosed())return;
     if(dockView.matches&&matchesLeft()){showNextMatchLeft();return}
     try{await createRows()}finally{updateDock()}
   }
@@ -805,15 +833,15 @@
     const target=Number($('target').value);
     if(!Number.isInteger(target)||target<1||target>MAX_ROWS){status('Ange ett antal mellan 1 och 500.','error');return}
     product.target=target;invalidate();busy=true;const token=++runId;$('generate').disabled=true;updateDock();status('Beräknar rader som klarar reglerna …');
-    const {choices,constraints,spread}=compiled,steer=spread?.values,pool=[],row=Array(13),stack=[{depth:0,next:0}];let visited=0,eligible=0;
+    const {choices,constraints,spread}=compiled,steer=spread?.values,pool=[],row=Array(13),stack=[{depth:0,next:0}];let visited=0,eligible=0,usable=0;
     // With a drawn distribution, sample each column on its own so that rare rows are not drowned out.
     const available=Array(COLUMNS).fill(0),samples=available.map(()=>[]);
     while(stack.length){
       const frame=stack[stack.length-1];
       if(frame.depth===13&&steer){
-        const column=spread.columnOf(row);
+        const column=spread.columnOf(row);eligible++;
         if(steer[column]>0){
-          eligible++;const seen=++available[column],sample=samples[column];
+          usable++;const seen=++available[column],sample=samples[column];
           if(sample.length<COLUMN_POOL)sample.push(row.slice());else{const slot=Math.floor(Math.random()*seen);if(slot<COLUMN_POOL)sample[slot]=row.slice()}
         }
         stack.pop();continue;
@@ -825,29 +853,31 @@
       if(++visited%10000===0){await new Promise(resolve=>setTimeout(resolve,0));if(token!==runId)break}
     }
     if(token!==runId){busy=false;$('generate').disabled=false;return}
+    if(!steer)usable=eligible;
     $('eligible').textContent=format(eligible);
-    if(!eligible){busy=false;$('generate').disabled=false;status(steer?'Inga rader i dina spalter uppfyller alla regler.':'Inga rader uppfyller alla regler.','error');if(!steer)revealFolds(['limits','rules'].filter(foldSummary));return}
+    if(!usable){busy=false;$('generate').disabled=false;status(eligible?'Inga rader i dina spalter uppfyller alla regler.':'Inga rader uppfyller alla regler.','error');if(!eligible)revealFolds(['limits','rules'].filter(foldSummary));return}
     const quota=steer?allocate(steer,available,target):null;
     if(quota)samples.forEach((sample,i)=>{if(quota[i])for(const item of sample)pool.push(item)});
     let rows;
-    if(eligible<=target)rows=pool;
+    if(usable<=target)rows=pool;
     else if(target<=200){status('Väljer spridda rader …');rows=await chooseDiverse(pool,target,product.matches,token,spread?.columnOf,quota)}
     else rows=quota?samples.flatMap((sample,i)=>chooseWeighted(sample,quota[i],product.matches)):chooseWeighted(pool,target,product.matches);
     if(token!==runId||!rows){busy=false;$('generate').disabled=false;return}
     status('Beräknar rättsgaranti …');
     const guarantee=await calculateGuarantee(rows,choices,token);
     busy=false;$('generate').disabled=false;if(token!==runId||guarantee===null)return;
-    const columns=spread?Array(COLUMNS).fill(0):null;if(columns)for(const item of rows)columns[spread.columnOf(item)]++;
-    result={product:productName,rows,columns};madeRows=true;renderDistribution(rows);renderSpread();
+    const columns=countColumns(product,rows);
+    result={product:productName,rows,columns};madeRows=true;lastRows=rows;renderDistribution(rows);renderSpread();
     $('guarantee').textContent=guarantee+' rätt';$('download').disabled=false;$('svenska-spel-link').classList.add('ready');
     $('preview').textContent=makeText(result,false);
-    status(eligible<target?`Endast ${format(eligible)} ${steer?'rader finns i dina spalter':'rader klarar reglerna'}. Alla valdes.`:'','note');
+    status(usable<target?`Endast ${format(usable)} ${usable===1?'rad':'rader'} ${steer?'finns i dina spalter':'klarar reglerna'}. ${usable===1?'Den':'Alla'} valdes.`:'','note');
   }
   function makeText(selection,windowsLineEndings=true,limit=Infinity){const lines=[selection.product,...selection.rows.slice(0,limit).map(row=>'E,'+row.join(','))];return lines.join(windowsLineEndings?'\r\n':'\n')+(windowsLineEndings?'\r\n':'')}
   function download(filename,content,mime){const url=URL.createObjectURL(new Blob([content],{type:mime}));const link=document.createElement('a');link.href=url;link.download=filename;document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),30000)}
 
   document.querySelectorAll('[data-product]').forEach(btn=>btn.addEventListener('click',()=>{
     if(btn.dataset.product===app.activeProduct)return;
+    finishPendingPick();
     app.activeProduct=btn.dataset.product;invalidate('Bytte till '+app.activeProduct+'. Skapa rader för den omgången.',true);renderAll();
   }));
   function setTheme(theme){
@@ -869,6 +899,8 @@
   $('dock-toggle').addEventListener('click',()=>setDockOpen(!$('overview').classList.contains('open')));
   $('overview').addEventListener('keydown',event=>{if(event.key==='Escape'&&$('overview').classList.contains('open')){setDockOpen(false);$('dock-toggle').focus()}});
   dockView.addEventListener('change',updateDock);
+  setInterval(checkClosed,10000);
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden)checkClosed()});
   document.querySelectorAll('.foldable').forEach(section=>{
     const key=section.dataset.fold;
     setFold(section,openFolds.includes(key));
@@ -878,7 +910,7 @@
       try{localStorage.setItem(FOLD_KEY,JSON.stringify(openFolds))}catch{}
     });
   });
-  $('download').addEventListener('click',()=>{if(!result)return;const slug=result.product==='Stryktipset'?'stryktipset':'europatipset';download(slug+'-enkelrader-'+todayStamp()+'.txt',makeText(result),'text/plain;charset=us-ascii')});
+  $('download').addEventListener('click',()=>{finishPendingPick();if(checkClosed()||!result)return;const slug=result.product==='Stryktipset'?'stryktipset':'europatipset';download(slug+'-enkelrader-'+todayStamp()+'.txt',makeText(result),'text/plain;charset=us-ascii')});
 
   buildSpread();renderAll();refreshFixtures();
   window.ReducerarenPicks={

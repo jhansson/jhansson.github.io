@@ -4,7 +4,7 @@
 (function(){
   'use strict';
   const PRODUCT_NAMES={stryktipset:'Stryktipset',europatipset:'Europatipset'};
-  let data=null,openIndex=-1,loadToken=0;
+  let data=null,dataSlug='',openIndex=-1,loadToken=0;
   const $=id=>document.getElementById(id);
 
   function h(tag,cls,text,...kids){
@@ -32,6 +32,8 @@
   }
   async function load(){
     const token=++loadToken,s=slug();
+    // Never show one game's research on the other game's matches while the new file loads.
+    if(s!==dataSlug){data=null;dataSlug=s;refresh()}
     let next=null;
     try{
       const draw=await currentDraw(s);
@@ -60,7 +62,7 @@
     const bar=$('research-bar');
     if(!bar)return;
     bar.replaceChildren();
-    if(!data||data.missing){bar.hidden=true;return}
+    if(!data||data.missing||document.querySelector('.matches-panel.round-closed')){bar.hidden=true;return}
     bar.hidden=false;
     if(data.missing||!data.overview){bar.hidden=true;return}
     const b=h('button','research-link','Omgångsöversikt'+(data.updatedAt?' (uppdaterad '+fmtDate(data.updatedAt)+')':''));
