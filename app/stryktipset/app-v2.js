@@ -5,6 +5,7 @@
   const SIGNS=['1','X','2'];
   const STORAGE_KEY='tips-reduceraren-v2';
   const LEGACY_KEY='stryktips-reduceraren-v1';
+  const FOLD_KEY='tips-reduceraren-open-sections';
   const THEME_KEY='tips-reduceraren-theme';
   const MAX_ROWS=500;
   const DEFAULT_WEIGHT=3,MIN_WEIGHT=1,MAX_WEIGHT=5;
@@ -63,15 +64,73 @@
   let fixtures={};
   let fixtureStatus='loading';
   let result=null,busy=false,runId=0;
+  // True once rows were made for the coupon on screen, also after a change has made them out of date.
+  let madeRows=false;
+  // Below this width Systemöversikt is a bar fixed to the bottom of the screen (see dock.css).
+  const dockView=matchMedia('(max-width:950px)');
   const current=()=>app.products[app.activeProduct];
   function persist(){try{localStorage.setItem(STORAGE_KEY,JSON.stringify(app))}catch{}}
   function status(message,kind=''){const el=$('status');const show=Boolean(message)&&(kind==='error'||kind==='note'||busy);el.textContent=show?message:'';el.className='status'+(kind?' '+kind:'');el.hidden=!show}
-  function invalidate(message='Inställningarna har ändrats. Skapa rader igen.'){
+  function invalidate(message='Inställningarna har ändrats. Skapa rader igen.',forget=false){
     if(busy)runId++;
-    result=null;clearDistribution();renderSpread();$('download').disabled=true;$('svenska-spel-link').classList.remove('ready');
+    result=null;if(forget){madeRows=false;clearDistribution()}else fadeDistribution();renderSpread();$('download').disabled=true;$('svenska-spel-link').classList.remove('ready');
     $('eligible').textContent='—';$('guarantee').textContent='—';
     $('preview').textContent='Inga rader skapade ännu.';
-    status(message);persist();
+    status(message);persist();updateDock();updateFolds();
+  }
+  const matchesLeft=()=>roundClosed()?0:current().matches.filter(m=>!m.signs.length).length;
+  function setDockOpen(open){
+    $('overview').classList.toggle('open',open);
+    $('dock-toggle').setAttribute('aria-expanded',String(open));
+    $('dock-toggle-text').textContent=open?'STÄNG':'LÄMNA IN';
+  }
+  function updateDock(){
+    const left=dockView.matches?matchesLeft():0,again=dockView.matches&&madeRows;
+    const overview=$('overview');
+    overview.classList.toggle('needs-signs',left>0);
+    overview.classList.toggle('has-rows',madeRows);
+    document.documentElement.classList.toggle('no-round',roundClosed());
+    if(!madeRows)setDockOpen(false);
+    $('generate-text').textContent=left?`${left} ${left===1?'MATCH':'MATCHER'} KVAR`:dockView.matches&&busy?'SKAPAR …':again?'SKAPA OM':'SKAPA RADER';
+    $('generate-icon').textContent=again?'refresh':'play_arrow';
+    $('generate-icon').hidden=left>0||(dockView.matches&&busy);
+  }
+  // Begränsningar and Egna regler can be folded on small screens. The heading always tells what is active.
+  let openFolds=[];
+  try{const saved=JSON.parse(localStorage.getItem(FOLD_KEY));if(Array.isArray(saved))openFolds=saved}catch{}
+  const rangeText=(min,max)=>min===max?String(min):min>0&&max<13?`${min}–${max}`:min>0?'minst '+min:'högst '+max;
+  function foldSummary(key){
+    if(key==='rules'){const count=current().rules.length;return count?count+(count===1?' regel':' regler'):''}
+    const active=SIGNS.filter(s=>Number(current().global[s].min)>0||Number(current().global[s].max)<13);
+    if(active.length!==1)return active.length?active.length+' aktiva':'';
+    const {min,max}=current().global[active[0]];
+    return {'1':'Ettor','X':'Kryss','2':'Tvåor'}[active[0]]+' '+rangeText(Number(min),Number(max));
+  }
+  function setFold(section,open){
+    section.classList.toggle('unfolded',open);
+    section.querySelector('.fold-toggle').setAttribute('aria-expanded',String(open));
+  }
+  function updateFolds(){
+    document.querySelectorAll('.foldable').forEach(section=>{
+      const text=foldSummary(section.dataset.fold);
+      section.querySelector('.fold-summary').textContent=text||'Inga';
+      section.classList.toggle('has-active',Boolean(text));
+    });
+  }
+  // Shows the rules behind an error, without changing what the user has chosen to keep open.
+  function revealFolds(keys){
+    if(!dockView.matches)return;
+    const sections=[...document.querySelectorAll('.foldable')].filter(section=>keys.includes(section.dataset.fold));
+    sections.forEach(section=>setFold(section,true));
+    sections[0]?.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+  }
+  function showNextMatchLeft(){
+    const row=$('match-list').querySelectorAll('.match-row')[current().matches.findIndex(m=>!m.signs.length)];
+    if(!row)return;
+    const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+    row.scrollIntoView({block:'center',behavior:calm?'auto':'smooth'});
+    row.classList.remove('pointed-out');void row.offsetWidth;row.classList.add('pointed-out');
+    row.querySelector('.pick')?.focus({preventScroll:true});
   }
 
   function renderHeader(){
@@ -117,8 +176,8 @@
         product.drawNumber=fixture.drawNumber;
       }else if(product.matches.every(m=>!m.name.trim()))product.matches.forEach((m,i)=>m.name=fixture.names[i]);
     }
-    persist();renderMatches();renderFixtureInfo();renderSpread();
-    if(activeRoundChanged)invalidate('Ny omgång. Välj tecken och skapa rader igen.');
+    persist();renderMatches();renderFixtureInfo();renderSpread();updateDock();
+    if(activeRoundChanged)invalidate('Ny omgång. Välj tecken och skapa rader igen.',true);
     else if(result?.product===app.activeProduct)renderDistribution(result.rows);
   }
   async function refreshFixtures(){
@@ -165,7 +224,8 @@
   }
   function setPickAppearance(btn,match,sign){
     const selected=match.signs.includes(sign),strength=match.weights[sign],weighted=strength!==undefined;
-    btn.className='pick'+(selected?' selected':'')+(weighted?' weighted':'');
+    const kept=selected&&btn.classList.contains('has-distribution');
+    btn.className='pick'+(selected?' selected':'')+(weighted?' weighted':'')+(kept?' has-distribution':'');
     btn.setAttribute('aria-pressed',String(selected));
     btn.dataset.baseLabel=`${sign}: ${weighted?'viktad '+weightLabel(strength):selected?'vald':'inte vald'}. Dubbeltryck växlar viktning, håll och dra ändrar styrkan.`;
     btn.dataset.baseTitle=weighted?'Viktad '+sign+' '+weightLabel(strength)+' · dubbeltryck för att ta bort':'Dubbeltryck för '+weightLabel(DEFAULT_WEIGHT)+' eller håll och dra';
@@ -176,7 +236,13 @@
     if(weighted){const star=document.createElement('span');star.className='star mi';star.textContent='star';star.setAttribute('aria-hidden','true');btn.append(star)}
     if(selected)btn.append(makeHandMark(Number(btn.dataset.matchIndex||0),sign,weighted));
   }
+  // After a change the last fill stays, faded, so the next rows can be compared with it.
+  function fadeDistribution(){
+    $('match-list').classList.add('stale');
+    $('match-list').querySelectorAll('.pick').forEach(button=>{button.setAttribute('aria-label',button.dataset.baseLabel);button.title=button.dataset.baseTitle});
+  }
   function clearDistribution(){
+    $('match-list').classList.remove('stale');
     $('match-list').querySelectorAll('.pick').forEach(button=>{
       button.classList.remove('has-distribution');
       button.style.removeProperty('--distribution');
@@ -185,6 +251,7 @@
     });
   }
   function renderDistribution(rows){
+    $('match-list').classList.remove('stale');
     const counts=Array.from({length:13},()=>[0,0,0]);
     for(const row of rows)for(let match=0;match<13;match++)counts[match][SIGNS.indexOf(row[match])]++;
     $('match-list').querySelectorAll('.match-row').forEach((matchRow,match)=>{
@@ -521,7 +588,7 @@
       card.append(top,fields);root.append(card);
     });
   }
-  function renderAll(){renderHeader();renderMatches();renderGlobals();renderSpread();renderRules()}
+  function renderAll(){renderHeader();renderMatches();renderGlobals();renderSpread();renderRules();updateDock();updateFolds()}
 
   function parseMatches(text){
     const result=new Set(),parts=text.replace(/\s/g,'').split(',');
@@ -638,14 +705,15 @@
   function compile(product){
     const choices=product.matches.map((m,i)=>{if(!m.signs.length)throw Error('Välj minst ett tecken för match '+(i+1)+'.');return SIGNS.filter(s=>m.signs.includes(s))});
     const constraints=constraintsOf(product);
-    for(const c of constraints){
-      if(!c.indices.length)throw Error(c.name+': välj minst en match.');
-      if(!c.signs.length)throw Error(c.name+': välj minst ett tecken.');
-      if(!Number.isInteger(c.min)||!Number.isInteger(c.max)||c.min<0||c.max>13||c.min>c.max)throw Error(c.name+': kontrollera min och max.');
+    constraints.forEach((c,index)=>{
+      const fail=text=>{throw Object.assign(Error(c.name+text),{fold:index<SIGNS.length?'limits':'rules'})};
+      if(!c.indices.length)fail(': välj minst en match.');
+      if(!c.signs.length)fail(': välj minst ett tecken.');
+      if(!Number.isInteger(c.min)||!Number.isInteger(c.max)||c.min<0||c.max>13||c.min>c.max)fail(': kontrollera min och max.');
       const possible=c.indices.filter(i=>choices[i].some(s=>c.signs.includes(s))).length;
       const forced=c.indices.filter(i=>choices[i].every(s=>c.signs.includes(s))).length;
-      if(c.min>possible||c.max<forced)throw Error(c.name+': regeln kan inte uppfyllas med valda tecken.');
-    }
+      if(c.min>possible||c.max<forced)fail(': regeln kan inte uppfyllas med valda tecken.');
+    });
     return {choices,constraints,spread:compileSpread(product)};
   }
   function passesPrefix(row,depth,constraints,choices){
@@ -728,11 +796,15 @@
   }
   async function generate(){
     if(busy)return;
+    if(dockView.matches&&matchesLeft()){showNextMatchLeft();return}
+    try{await createRows()}finally{updateDock()}
+  }
+  async function createRows(){
     const productName=app.activeProduct,product=current();
-    let compiled;try{compiled=compile(product)}catch(error){status(error.message,'error');return}
+    let compiled;try{compiled=compile(product)}catch(error){status(error.message,'error');if(error.fold)revealFolds([error.fold]);return}
     const target=Number($('target').value);
     if(!Number.isInteger(target)||target<1||target>MAX_ROWS){status('Ange ett antal mellan 1 och 500.','error');return}
-    product.target=target;invalidate();busy=true;const token=++runId;$('generate').disabled=true;status('Beräknar rader som klarar reglerna …');
+    product.target=target;invalidate();busy=true;const token=++runId;$('generate').disabled=true;updateDock();status('Beräknar rader som klarar reglerna …');
     const {choices,constraints,spread}=compiled,steer=spread?.values,pool=[],row=Array(13),stack=[{depth:0,next:0}];let visited=0,eligible=0;
     // With a drawn distribution, sample each column on its own so that rare rows are not drowned out.
     const available=Array(COLUMNS).fill(0),samples=available.map(()=>[]);
@@ -754,7 +826,7 @@
     }
     if(token!==runId){busy=false;$('generate').disabled=false;return}
     $('eligible').textContent=format(eligible);
-    if(!eligible){busy=false;$('generate').disabled=false;status(steer?'Inga rader i dina spalter uppfyller alla regler.':'Inga rader uppfyller alla regler.','error');return}
+    if(!eligible){busy=false;$('generate').disabled=false;status(steer?'Inga rader i dina spalter uppfyller alla regler.':'Inga rader uppfyller alla regler.','error');if(!steer)revealFolds(['limits','rules'].filter(foldSummary));return}
     const quota=steer?allocate(steer,available,target):null;
     if(quota)samples.forEach((sample,i)=>{if(quota[i])for(const item of sample)pool.push(item)});
     let rows;
@@ -766,7 +838,7 @@
     const guarantee=await calculateGuarantee(rows,choices,token);
     busy=false;$('generate').disabled=false;if(token!==runId||guarantee===null)return;
     const columns=spread?Array(COLUMNS).fill(0):null;if(columns)for(const item of rows)columns[spread.columnOf(item)]++;
-    result={product:productName,rows,columns};renderDistribution(rows);renderSpread();
+    result={product:productName,rows,columns};madeRows=true;renderDistribution(rows);renderSpread();
     $('guarantee').textContent=guarantee+' rätt';$('download').disabled=false;$('svenska-spel-link').classList.add('ready');
     $('preview').textContent=makeText(result,false);
     status(eligible<target?`Endast ${format(eligible)} ${steer?'rader finns i dina spalter':'rader klarar reglerna'}. Alla valdes.`:'','note');
@@ -776,7 +848,7 @@
 
   document.querySelectorAll('[data-product]').forEach(btn=>btn.addEventListener('click',()=>{
     if(btn.dataset.product===app.activeProduct)return;
-    app.activeProduct=btn.dataset.product;invalidate('Bytte till '+app.activeProduct+'. Skapa rader för den omgången.');renderAll();
+    app.activeProduct=btn.dataset.product;invalidate('Bytte till '+app.activeProduct+'. Skapa rader för den omgången.',true);renderAll();
   }));
   function setTheme(theme){
     document.documentElement.dataset.theme=theme;
@@ -785,15 +857,27 @@
   }
   document.querySelectorAll('[data-theme-choice]').forEach(btn=>btn.addEventListener('click',()=>setTheme(btn.dataset.themeChoice)));
   setTheme(document.documentElement.dataset.theme==='modern'?'modern':'retro');
-  $('reset-signs').addEventListener('click',()=>{current().matches.forEach(m=>{m.signs=[];m.weights={}});renderMatches();invalidate('Alla tecken rensade. Välj minst ett per match.')});
+  $('reset-signs').addEventListener('click',()=>{current().matches.forEach(m=>{m.signs=[];m.weights={}});renderMatches();invalidate('Alla tecken rensade. Välj minst ett per match.',true)});
   $('refresh-fixture').addEventListener('click',refreshFixtures);
   for(let n=1;n<=MAX_ROWS;n++){
-    const option=document.createElement('option');option.value=String(n);option.textContent=String(n);$('target-picker').append(option);
+    const option=document.createElement('option');option.value=String(n);option.textContent=n===1?'1 rad':n+' rader';$('target-picker').append(option);
   }
   $('target').addEventListener('input',()=>{$('target-picker').value=$('target').value;current().target=$('target').value;invalidate()});
   $('target-picker').addEventListener('change',()=>{$('target').value=$('target-picker').value;current().target=$('target-picker').value;invalidate()});
   $('add-rule').addEventListener('click',()=>{current().rules.push({id:id(),name:'Ny regel',matches:[],signs:['X'],min:0,max:2});renderRules();invalidate()});
   $('generate').addEventListener('click',generate);
+  $('dock-toggle').addEventListener('click',()=>setDockOpen(!$('overview').classList.contains('open')));
+  $('overview').addEventListener('keydown',event=>{if(event.key==='Escape'&&$('overview').classList.contains('open')){setDockOpen(false);$('dock-toggle').focus()}});
+  dockView.addEventListener('change',updateDock);
+  document.querySelectorAll('.foldable').forEach(section=>{
+    const key=section.dataset.fold;
+    setFold(section,openFolds.includes(key));
+    section.querySelector('.fold-toggle').addEventListener('click',()=>{
+      const open=!section.classList.contains('unfolded');setFold(section,open);
+      openFolds=[...openFolds.filter(k=>k!==key),...(open?[key]:[])];
+      try{localStorage.setItem(FOLD_KEY,JSON.stringify(openFolds))}catch{}
+    });
+  });
   $('download').addEventListener('click',()=>{if(!result)return;const slug=result.product==='Stryktipset'?'stryktipset':'europatipset';download(slug+'-enkelrader-'+todayStamp()+'.txt',makeText(result),'text/plain;charset=us-ascii')});
 
   buildSpread();renderAll();refreshFixtures();

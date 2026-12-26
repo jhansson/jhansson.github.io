@@ -1,0 +1,124 @@
+/* Page order and Systemöversikt placement. Loaded last.
+   Wide screens: coupon and settings to the left, Systemöversikt follows along to the right.
+   Phones and tablets (950px and down, same limit as dockView in app-v2.js): Systemöversikt is a bar at the bottom. */
+.main-col{min-width:0;display:grid;gap:17px;align-content:start}
+html[data-theme="modern"] .main-col{gap:30px}
+html[data-theme="retro"] .main-col{gap:0;border-right:2px dashed #c2393d}
+html[data-theme="retro"] .main-col .matches-panel{border-right:0;border-bottom:0}
+html[data-theme="retro"] .main-col .settings-col{padding-left:9px}
+.dock-toggle,.fold-toggle{display:none}
+
+/* The previous fill stays, faded, until new rows are made */
+.match-list.stale .distribution-fill{opacity:.38}
+.match-row.pointed-out{animation:pointed-out 1.6s ease-out}
+@keyframes pointed-out{0%,55%{box-shadow:inset 0 0 0 2px var(--point,#d0363c)}100%{box-shadow:inset 0 0 0 2px transparent}}
+html[data-theme="modern"]{--point:var(--acc)}
+
+@media(min-width:1200px){
+  html[data-theme] .settings-col{display:grid;grid-template-columns:1fr 1fr;align-items:start;column-gap:16px}
+  html[data-theme] .settings-col .panel:last-child{grid-column:1/-1}
+}
+@media(min-width:951px){
+  .overview-col{align-self:stretch;align-content:start}
+  .overview{position:sticky;top:12px;max-height:calc(100vh - 24px)}
+  html[data-theme] .overview{overflow:auto}
+}
+
+@media(max-width:950px){
+  html{scroll-padding-bottom:90px}
+  html[data-theme] .content-grid{display:block}
+  html[data-theme="retro"] .main-col{border-right:0}
+  html[data-theme="retro"] .main-col .settings-col{padding-left:14px}
+  html[data-theme] .settings-col .panel:last-child{grid-column:1/-1}
+  html[data-theme] .site-shell{padding-bottom:calc(92px + env(safe-area-inset-bottom,0px))}
+  html[data-theme] .overview-col{display:block;padding:0;margin:0}
+  /* Begränsningar and Egna regler: the whole heading opens and closes them */
+  .foldable:not(.unfolded)>:not(.panel-heading){display:none!important}
+  .foldable .panel-heading{position:relative}
+  html[data-theme] .foldable .fold-toggle{display:inline-flex;align-items:center;gap:5px;margin-left:auto;padding:0;border:0;background:none;color:inherit;font-family:var(--f-sans);font-size:.92rem;font-weight:400;white-space:nowrap;cursor:pointer}
+  .fold-toggle::after{content:"";position:absolute;inset:0}
+  html[data-theme] .foldable .fold-toggle:focus-visible{outline:none}
+  .fold-toggle:focus-visible::after{outline:2px solid currentColor;outline-offset:-4px}
+  .fold-summary{opacity:.75}
+  .has-active .fold-summary{opacity:1;font-weight:700;padding:2px 9px;border-radius:3px;background:#fff0d4;color:#173b66}
+  .fold-toggle .mi{font-size:1.5rem;transform:rotate(180deg);transition:transform .15s}
+  .unfolded .fold-toggle .mi{transform:none}
+  html[data-theme="retro"][data-product="europatipset"] .has-active .fold-summary{color:#245a3d}
+  html[data-theme="modern"] .foldable .fold-toggle{font-family:var(--m-sans);color:var(--tx);font-size:.88rem}
+  html[data-theme="modern"] .has-active .fold-summary{border-radius:999px;background:var(--acc);color:var(--acc-ink)}
+  html[data-theme="modern"] .foldable:not(.unfolded) .panel-heading{padding-bottom:0}
+  html[data-theme="modern"] .settings-col{gap:22px}
+  html[data-theme] .main-col,html[data-theme="modern"] .settings-col{grid-template-columns:minmax(0,1fr)}
+  html[data-theme] .foldable h2{white-space:nowrap}
+
+  .no-round .overview-col{display:none!important}
+
+  html[data-theme] .overview-col .overview{
+    --edge:#20517b;
+    position:fixed;left:0;right:0;bottom:0;z-index:60;margin:0;
+    max-height:calc(100dvh - 24px);overflow:auto;overscroll-behavior:contain;
+    border:0;border-top:2px solid var(--edge);border-radius:0;
+    background:#f3e5c9;box-shadow:0 -5px 16px #0003;
+  }
+  html[data-theme="retro"][data-product="europatipset"] .overview-col .overview{--edge:#397954}
+  html[data-theme="modern"] .overview-col .overview{--edge:var(--acc-line);background:var(--panel-deep);box-shadow:0 -8px 22px #0008}
+  /* Same worn paper as the page, fixed to the bar */
+  html[data-theme="retro"] .overview-body::after{content:"";position:absolute;inset:0;pointer-events:none;background:url("paper-texture.jpg") left top / 1024px 1024px repeat;opacity:.45;mix-blend-mode:multiply}
+  html[data-theme] .overview .overview-heading{display:none}
+  html[data-theme] .overview .overview-body{
+    position:relative;display:grid;grid-template-columns:auto minmax(0,1fr);gap:9px;align-items:center;
+    max-width:640px;margin:0 auto;padding:8px 10px calc(9px + env(safe-area-inset-bottom,0px));
+  }
+  html[data-theme] .overview.has-rows .overview-body{grid-template-columns:auto minmax(0,1fr) auto}
+  html[data-theme] .overview .overview-body>*{grid-column:1/-1;margin:0}
+  html .overview:not(.open) .overview-body>:not(.target-row,.generate-button,.dock-toggle,.status){display:none}
+  html .overview .overview-body>.status{order:-4}
+  html .overview .overview-body>.status:not(.error,.note){display:none}
+
+  html[data-theme] .overview .overview-body>.target-row{order:-3;grid-column:auto;display:block;min-height:0;padding:0;border:0;background:none}
+  html[data-theme] .overview .target-row>span,html[data-theme] .overview .target-row>input{display:none}
+  html[data-theme] .overview .target-row .mobile-number-select{display:block;width:112px;height:48px;min-height:0;margin:0;padding:0 8px;font-size:.98rem}
+  html[data-theme] .overview .overview-body>.generate-button{order:-2;grid-column:auto;height:48px;min-height:0;padding:0 8px;font-size:1.02rem;letter-spacing:.03em;white-space:nowrap}
+  html[data-theme="retro"] .overview .overview-body>.generate-button{box-shadow:0 3px 0 #8d242a}
+  html[data-theme] .overview .step-no{display:none}
+  html[data-theme] .overview .generate-button .step-label{padding:0}
+  .generate-button .mi[hidden]{display:none}
+
+  /* Not ready yet: points to the matches instead of looking like the main action */
+  html[data-theme] .overview.needs-signs .overview-body>.generate-button{background:transparent;color:#174472;border:1.5px solid #20517b;box-shadow:none}
+  html[data-theme="retro"][data-product="europatipset"] .overview.needs-signs .overview-body>.generate-button{color:#245a3d;border-color:#397954}
+  html[data-theme="modern"] .overview.needs-signs .overview-body>.generate-button{color:var(--acc);border-color:var(--acc)}
+
+  html[data-theme] .overview.has-rows .dock-toggle{
+    order:-1;grid-column:auto;display:flex;align-items:center;justify-content:center;gap:3px;height:48px;padding:0 9px 0 11px;
+    border:1.5px solid #20517b;border-radius:4px;background:#194b80;color:#fff3d8;
+    font-family:var(--f-sans);font-weight:700;font-size:.94rem;letter-spacing:.02em;white-space:nowrap;cursor:pointer;
+  }
+  html[data-theme="retro"][data-product="europatipset"] .overview.has-rows .dock-toggle{background:#31704a;border-color:#2e6745}
+  html[data-theme="modern"] .overview.has-rows .dock-toggle{background:var(--card-2);border-color:var(--card-line);border-radius:8px;color:#fff;font-family:var(--m-sans);font-size:.88rem}
+  /* Inter is wider than the Retro font */
+  html[data-theme="modern"] .overview .overview-body>.generate-button{font-size:.92rem;letter-spacing:0;padding:0 4px}
+  html[data-theme="modern"] .overview .target-row .mobile-number-select{width:108px;padding:0 4px 0 6px;font-size:.88rem}
+  html[data-theme="modern"] .overview .overview-body>.stat-row{flex-direction:row;align-items:center;justify-content:space-between;min-height:52px}
+  .dock-toggle:focus-visible{outline:2px solid currentColor;outline-offset:-5px}
+  .dock-toggle .mi{transition:transform .15s}
+  .overview.open .dock-toggle .mi{transform:rotate(180deg)}
+}
+@media(max-width:480px){
+  html[data-theme="modern"] .settings-col .settings-panel h2{font-size:1.28rem}
+  html[data-theme="modern"] .foldable .fold-toggle{font-size:.82rem;gap:2px}
+}
+@media(max-width:360px){
+  html[data-theme="modern"] .settings-col .settings-panel h2{font-size:1.08rem}
+  html[data-theme="retro"] .settings-col .foldable .panel-heading{padding-left:9px;padding-right:7px;gap:6px}
+  html[data-theme="retro"] .settings-col .foldable .fold-toggle{font-size:.86rem;gap:2px}
+  html[data-theme="retro"] .foldable .fold-summary{padding-left:6px;padding-right:6px}
+  html[data-theme] .overview .overview-body{gap:6px;padding-left:7px;padding-right:7px}
+  html[data-theme] .overview .target-row .mobile-number-select{width:96px;font-size:.9rem}
+  html[data-theme] .overview .overview-body>.generate-button{font-size:.92rem;letter-spacing:0}
+  html[data-theme] .overview.has-rows .dock-toggle{font-size:.82rem;padding:0 5px 0 7px}
+  html[data-theme="modern"] .overview .target-row .mobile-number-select{width:92px;padding:0 1px 0 3px;font-size:.78rem}
+  html[data-theme="modern"] .overview .overview-body>.generate-button{font-size:.84rem;padding:0 2px}
+  html[data-theme="modern"] .overview.has-rows .dock-toggle{font-size:.76rem;padding:0 4px 0 6px}
+}
+@media(prefers-reduced-motion:reduce){.dock-toggle .mi,.fold-toggle .mi{transition:none}.match-row.pointed-out{animation-duration:.01s}}
