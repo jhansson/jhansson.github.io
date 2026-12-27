@@ -1,0 +1,1330 @@
+{
+  "product": "Europatipset",
+  "drawNumber": 2636,
+  "updatedAt": "2026-12-27T11:33:20+01:00",
+  "overview": {
+    "summary": "Tre matcher från Premier League, tre från Belgien, en från Portugal och sex från italienska Serie B. Fem av matcherna börjar 15:00, strax efter spelstopp 14:59, och resten sprids ut fram till kvällen. För många lag är det sista matchen före vinteruppehållet, och det märks på skadelistorna. De engelska och belgiska favoriterna ser rimliga ut, medan Serie B bjuder på flera matcher där nästan vad som helst kan hända.",
+    "points": [
+      "Tryggast ser Arsenal och Genk ut. Båda är överspelade, men inget annat tecken är nära i oddsen.",
+      "Därefter kommer Gent, som är obesegrat hemma i ligan, och Chelsea, som är klar favorit men ojämnt på bortaplan.",
+      "Mest överspelade favoriter, folket mot oddsen: Arezzo (59 % mot 44 %), Santa Clara (61 % mot 49 %), Genk (83 % mot 72 %) och Gent (70 % mot 61 %).",
+      "I Sampdoria–Verona håller folket på hemmalaget medan oddsen har Verona som knapp favorit.",
+      "Svårast att tippa: Südtirol–Carrarese, Sampdoria–Verona, Mechelen–Zulte Waregem och Cesena–Pisa.",
+      "Chansstatistiken sticker ut för flera lag. Både Manchester United och Nottingham Forest har fått klart färre poäng än spelet förtjänat, liksom Pisa, Empoli och Vicenza. Ascoli och Südtirol har i stället fått fler."
+    ]
+  },
+  "skrall": [
+    "Carrarese borta mot Südtirol: 23 % mot ca 35 % i oddsen. Sju raka matcher utan förlust.",
+    "Vicenza borta mot Arezzo: 17 % mot ca 28 %. Jumbon är hårt skadedrabbad, men Arezzo gör få mål.",
+    "Estrela da Amadora borta mot Santa Clara: 12 % mot ca 23 %. Santa Clara har bara vunnit två hemmamatcher i ligan.",
+    "Ascoli borta mot Cremonese: 16 % mot ca 26 %. Bara tre förluster på hela säsongen.",
+    "Verona borta mot Sampdoria: 28 % mot ca 38 %. Oddsfavorit, men med åtta spelare borta.",
+    "Nottingham Forest mot Manchester United: fem raka utan förlust mot ett lag som ligger sist."
+  ],
+  "caveats": [
+    "Streck och odds rör sig fram till spelstopp 14:59. Kontrollera den officiella kupongen.",
+    "Skadelägena bygger på presskonferenser och förhandsuppgifter. För de flesta matcherna är startelvorna inte kända före spelstopp.",
+    "Uppgifterna går isär om Jørgen Strand Larsen (Crystal Palace), João Pedro (Chelsea), Tibe De Vlieger och Michel-Ange Balikwisha (Gent) samt Jefferson Encada och Abraham Marcus (Estrela da Amadora).",
+    "Placeringarna räknar in lördagens matcher, och flera lag har en match mindre spelad. Därför kan de skilja sig från andra tabeller.",
+    "I Serie B ligger lagen mycket tätt. Bara två poäng skiljer nian Pisa från fjortonde laget Arezzo."
+  ],
+  "sources": [
+    "Svenska Spel",
+    "Everysport",
+    "ESPN",
+    "Sports Mole",
+    "The Hard Tackle",
+    "Last Word on Football",
+    "Little Big Red Dot",
+    "Voetbalfocus",
+    "Voetbalprimeur",
+    "Voetbalkrant",
+    "Bet-Experts",
+    "Soccernet NG",
+    "Sportsgambler",
+    "SAPO",
+    "PianetaSerieB",
+    "TuttoB",
+    "Pazzi di Fanta",
+    "Trivenetogoal",
+    "Cuore Grigiorosso",
+    "Pisanews",
+    "La Nazione",
+    "Calcio Catanzaro",
+    "PianetaEmpoli",
+    "Primocanale",
+    "GenovaToday",
+    "VeronaSera",
+    "Bottadiculo"
+  ],
+  "matches": [
+    {
+      "no": 1,
+      "match": "Crystal Palace - Arsenal",
+      "league": "Premier League",
+      "kickoff": "2026-12-27T20:00:00+01:00",
+      "tip": {
+        "sign": "2",
+        "why": "Serieledaren reser till ett lag under nedflyttningsstrecket, och det mesta pekar åt samma håll. Arsenal har förlorat en enda ligamatch på hela säsongen, medan Crystal Palace har släppt in flest mål i serien. Dessutom saknar Palace Jean-Philippe Mateta, som stått för en stor del av målen i december, och anfallskollegan Jørgen Strand Larsen är i bästa fall ett sent frågetecken.\n\nHelt utan motstånd blir det knappast. Palace är obesegrat i fem raka matcher i alla tävlingar och har fått ordning på hemmaspelet under Thomas Frank. Arsenal har å sin sida inte hållit nollan i ligan sedan början av november och har spelat oavgjort i de tre senaste bortamatcherna. Men Palace har också för vana att tappa sent, och mot ett lag med Arsenals bänk är det en farlig vana.\n\nFolket ligger några procentenheter över oddsen på tvåan, så något fynd är det inte. Det är ändå svårt att se var en hemmaseger skulle komma ifrån. En spik, för att kvalitetsskillnaden är stor och för att Palace saknar sin mest formstarka målskytt. Den som vill vara extra försiktig tar med krysset."
+      },
+      "summary": "Ettan mot nittonde laget. Arsenal leder ligan med 37 poäng och har en match mindre spelad än tvåan Manchester City. Palace har 12 poäng och den sämsta försvarsstatistiken i serien med 38 insläppta mål på 16 matcher. Formen har blivit bättre under Thomas Frank, men laget tappade 2–0 till 2–2 mot Sunderland senast och har återkommande problem i slutminuterna. Arsenal vinner sina matcher utan att övertyga defensivt.",
+      "form": {
+        "home": {
+          "name": "Crystal Palace",
+          "position": "19:e",
+          "points": "12",
+          "record": "3V 3O 10F",
+          "last": "OVOFF",
+          "text": "Hemma 2V 0O 5F med 11–17 i mål, alltså inte ett enda kryss på Selhurst Park i ligan. Obesegrat i de fem senaste matcherna i alla tävlingar, bland annat 2–1 mot Manchester United och 1–0 mot Sunderland i ligacupen. Laget släpper till chanser för 2,2 mål per match och skapar själv för drygt ett. Slutminuterna är ett stort bekymmer: ledningar har runnit ut i sanden flera gånger i december."
+        },
+        "away": {
+          "name": "Arsenal",
+          "position": "1:a",
+          "points": "37",
+          "record": "11V 4O 1F",
+          "last": "VVOOO",
+          "text": "Borta 4V 3O 1F med 9–7 i mål. De tre senaste bortamatcherna i ligan har alla slutat oavgjort, mot Newcastle, Brentford och Tottenham. Två raka hemmasegrar efter det, 4–1 mot Bournemouth och 3–2 mot Manchester United. Laget har släppt in mål i sex raka ligamatcher men ligger ändå under ett insläppt mål i snitt över säsongen."
+        }
+      },
+      "goals": {
+        "home": {
+          "xg": 1.15,
+          "xgc": 2.2,
+          "scored": 1.38,
+          "conceded": 2.38,
+          "h2h": 1.0,
+          "venue": 1.57
+        },
+        "away": {
+          "xg": 1.83,
+          "xgc": 1.12,
+          "scored": 1.75,
+          "conceded": 0.88,
+          "h2h": 2.2,
+          "venue": 1.13
+        }
+      },
+      "injuries": {
+        "home": [
+          "Jean-Philippe Mateta (hamstring) saknas flera veckor",
+          "Jørgen Strand Larsen (vrist): uppgifterna går isär, i bästa fall ett sent besked",
+          "Ismaïla Sarr, Ben Chilwell, Chadi Riad, Honest Ahanor, Quinten Timber och Cheick Doucouré saknas",
+          "Tyrick Mitchell och Walter Benítez är osäkra"
+        ],
+        "away": [
+          "Bukayo Saka saknas men är nära en comeback",
+          "Martin Zubimendi är tillbaka i spel sedan matchen mot Manchester United"
+        ]
+      },
+      "news": {
+        "home": [
+          "Mateta gjorde fem mål på de tre första ligamatcherna i december innan han skadade sig mot Sunderland.",
+          "Thomas Frank litar på att Eddie Nketiah kan ta över målskyttet. Nketiah har ett förflutet i Arsenal.",
+          "Dario Osorio gjorde båda målen i 2–2-matchen mot Sunderland."
+        ],
+        "away": [
+          "Mikel Arteta varnar för Palace och vill se laget hantera ledningar bättre efter två onödiga insläppta mål mot Manchester United.",
+          "Piero Hincapié har förlängt sitt kontrakt till 2032.",
+          "William Saliba kan ta tillbaka sin plats i backlinjen."
+        ],
+        "general": []
+      },
+      "h2h": "Arsenal har vunnit de fyra senaste mötena på Selhurst Park i ligan, senast 2–1 i maj. Palace har däremot tagit med sig kryss från Emirates både i april 2025 (2–2) och i ligacupen i december 2025 (1–1, Arsenal vidare på straffar).",
+      "market": {
+        "odds": [
+          9,
+          5,
+          1.41
+        ],
+        "implied": [
+          11,
+          20,
+          70
+        ],
+        "streck": [
+          7,
+          14,
+          79
+        ],
+        "note": "Arsenal är något överspelade, men favoritskapet är tydligt."
+      },
+      "sources": [
+        "Svenska Spel",
+        "ESPN",
+        "Sports Mole",
+        "Little Big Red Dot",
+        "Everysport"
+      ]
+    },
+    {
+      "no": 2,
+      "match": "Manchester United - Nottingham",
+      "league": "Premier League",
+      "kickoff": "2026-12-27T17:30:00+01:00",
+      "tip": {
+        "sign": "1",
+        "why": "Manchester United ligger allra sist när halva säsongen närmar sig, och ändå är laget favorit. Det går att förstå. Spelet har varit bättre än resultaten: United skapade klart mer än två förväntade mål både mot Crystal Palace och mot Arsenal, men förlorade båda. Bruno Fernandes är i form med två mål senast, och det är nu poängen måste komma.\n\nNottingham Forest är dock inget lag man vill möta just nu. Oliver Glasners gäng har fem raka matcher utan förlust, håller ihop bra bakåt och får dessutom tillbaka Murillo från avstängning. United saknar tre mittbackar och har inte vunnit mer än en av de åtta senaste matcherna. Forest har också vunnit här så sent som i december 2024.\n\nEttan är mest sannolik, men det är inget läge att lita blint på. Folket har dessutom tryckt upp United över vad oddsen säger. Helgardera om möjligt, annars 1X."
+      },
+      "summary": "Jumbon tar emot ett lag i form. United har bara två segrar på 16 ligamatcher och har förlorat fyra av de fem senaste, men chansstatistiken är bättre än tabellplaceringen. Forest är obesegrat i fem raka och har fem poäng ner till strecket. Skadeläget i Uniteds backlinje är fortsatt ansträngt, medan gästerna är nära full styrka.",
+      "form": {
+        "home": {
+          "name": "Manchester United",
+          "position": "20:e",
+          "points": "11",
+          "record": "2V 5O 9F",
+          "last": "FFVFF",
+          "text": "Hemma 2V 2O 3F med 13–16 i mål. Båda ligasegrarna har kommit på Old Trafford, mot nykomlingarna Ipswich (5–2) och Coventry (3–1). Senast blev det 1–2 mot Crystal Palace och 2–3 mot Arsenal, två matcher där laget skapade tillräckligt för poäng. Defensiven är det stora problemet: 35 insläppta mål på 16 matcher."
+        },
+        "away": {
+          "name": "Nottingham Forest",
+          "position": "13:e",
+          "points": "18",
+          "record": "4V 6O 6F",
+          "last": "VOOOV",
+          "text": "Borta 1V 4O 3F med 9–14 i mål. Fem raka matcher utan förlust, med segrar mot Chelsea (3–2) och Everton (2–1) och kryss mot Hull, Brighton och Sunderland. Laget har skapat chanser för 1,73 mål per match men bara gjort 17 på 16 matcher, så utdelningen har varit svag. Bakåt är Forest stabilt."
+        }
+      },
+      "goals": {
+        "home": {
+          "xg": 1.83,
+          "xgc": 1.76,
+          "scored": 1.31,
+          "conceded": 2.19,
+          "h2h": 1.6,
+          "venue": 1.86
+        },
+        "away": {
+          "xg": 1.73,
+          "xgc": 1.35,
+          "scored": 1.06,
+          "conceded": 1.31,
+          "h2h": 1.6,
+          "venue": 1.13
+        }
+      },
+      "injuries": {
+        "home": [
+          "Lisandro Martínez och Matthijs de Ligt är inte redo",
+          "Leny Yoro, Carlos Baleba, Benjamin Sesko och Manuel Ugarte saknas",
+          "Bryan Mbeumo hade en lindrig känning efter Arsenalmatchen men har tränat i veckan"
+        ],
+        "away": [
+          "Chris Wood (lår) och Nicolò Savona (knä) saknas",
+          "James McAtee och Nicolás Domínguez har tränat igen och kan finnas i truppen",
+          "Murillo är tillbaka efter avstängning"
+        ]
+      },
+      "news": {
+        "home": [
+          "Mauricio Pochettino har en seger på sina åtta första matcher.",
+          "Laget såg bättre ut efter bytet till trebackslinje i andra halvlek mot Arsenal, och det systemet kan komma från start."
+        ],
+        "away": [
+          "Dan Ndoye har gjort två mål och en assist på de två senaste ligamatcherna. Oliver Glasner lyfter framför allt hans löpningar bakom motståndarnas backlinje.",
+          "Liam Delap har hittat målformen i anfallet."
+        ],
+        "general": []
+      },
+      "h2h": "United vann 3–2 på Old Trafford i maj och mötet i november 2025 slutade 2–2. Forest vann båda ligamötena säsongen dessförinnan, 3–2 borta och 1–0 hemma.",
+      "market": {
+        "odds": [
+          2.12,
+          3.65,
+          3.55
+        ],
+        "implied": [
+          46,
+          27,
+          27
+        ],
+        "streck": [
+          54,
+          24,
+          22
+        ],
+        "note": "United är överspelade. Krysset och tvåan är något underspelade."
+      },
+      "upset": "Nottingham Forest tar poäng: 46 % av folket mot ca 54 % i oddsen.",
+      "sources": [
+        "Svenska Spel",
+        "The Hard Tackle",
+        "Last Word on Football",
+        "Sports Mole",
+        "Everysport"
+      ]
+    },
+    {
+      "no": 3,
+      "match": "Coventry - Chelsea",
+      "league": "Premier League",
+      "kickoff": "2026-12-27T15:00:00+01:00",
+      "tip": {
+        "sign": "2",
+        "why": "Frank Lampard tar emot sin gamla klubb, men det är ett Coventry som mest har fått slita på sistone. Laget släppte in sex mål hemma mot Aston Villa för två veckor sedan och räddade en poäng mot Bournemouth trots 6–22 i avslut. Chelsea har betydligt mer individuell kvalitet, inte minst med Cole Palmer, Morgan Rogers och Pedro Neto bakom anfallaren.\n\nHaken är att Chelsea sällan är att lita på. Bortafacit är två segrar på sju matcher, backlinjen är hårt drabbad och Levi Colwill är avstängd. Coventry har dessutom vunnit hälften av sina hemmamatcher och har aldrig spelat oavgjort på eget gräs i ligan den här säsongen. Fasta situationer med Gustavo Hamer bakom bollen är hemmalagets bästa vapen.\n\nTvåan är klart troligast, men folket har spelat Chelsea hårdare än oddsen motiverar. Vill man inte spika räcker det långt att halvgardera med ett kryss."
+      },
+      "summary": "Bottenlaget Coventry möter ett Chelsea som åkte på bakslag senast. Gästerna hade tagit sju poäng på tre matcher mot Crystal Palace, Liverpool och Manchester City innan det blev 0–2 hemma mot Aston Villa. Coventry har 16 poäng, varav tolv är tagna hemma. Chelsea är tydlig favorit men har problem i mittförsvaret.",
+      "form": {
+        "home": {
+          "name": "Coventry",
+          "position": "16:e",
+          "points": "16",
+          "record": "5V 1O 10F",
+          "last": "OFFVF",
+          "text": "Hemma 4V 0O 4F med 12–17 i mål. Har slagit Newcastle, Sunderland, Crystal Palace och Ipswich på eget gräs, men föll med 0–5 mot Brighton och 0–6 mot Aston Villa. Senast 1–1 borta mot Bournemouth efter en sen hörna. Försvaret läcker: av de engelska lagen på kupongen har bara Crystal Palace och Manchester United släppt in fler än Coventrys 34 mål."
+        },
+        "away": {
+          "name": "Chelsea",
+          "position": "10:a",
+          "points": "23",
+          "record": "7V 2O 7F",
+          "last": "FOVVF",
+          "text": "Borta 2V 1O 4F med 11–14 i mål. Bortasegrarna kom mot Fulham och Everton. Laget gör nästan två mål per match, mer än chanserna egentligen ger, men släpper in nästan lika många. Senast 0–2 hemma mot Aston Villa, efter 3–0 mot Liverpool och 3–3 borta mot Manchester City."
+        }
+      },
+      "goals": {
+        "home": {
+          "xg": 1.13,
+          "xgc": 1.87,
+          "scored": 1.06,
+          "conceded": 2.13,
+          "h2h": null,
+          "venue": 1.5
+        },
+        "away": {
+          "xg": 1.49,
+          "xgc": 1.52,
+          "scored": 1.88,
+          "conceded": 1.81,
+          "h2h": null,
+          "venue": 1.57
+        }
+      },
+      "injuries": {
+        "home": [
+          "Haji Wright, Taiwo Awoniyi och Josh Eccles saknas",
+          "Jack Rudoni (axel) är tveksam"
+        ],
+        "away": [
+          "Levi Colwill saknas (avstängd)",
+          "Reece James, Jorrel Hato, Aaron Anselmino och Emmanuel Emegha saknas",
+          "João Pedro är tillbaka i truppen men det är osäkert om han startar"
+        ]
+      },
+      "news": {
+        "home": [
+          "Lampard ville inte ge något rakt besked om Rudoni, som klev av efter en timme mot Bournemouth.",
+          "Tatsuhiro Sakamoto gjorde kvitteringen senast och kan belönas med en startplats."
+        ],
+        "away": [
+          "João Pedro gjorde comeback mot Aston Villa efter två månaders frånvaro.",
+          "Xabi Alonso är inte nöjd med tiondeplatsen och efterlyser en jämnare nivå.",
+          "Maxence Lacroix väntas starta i mittförsvaret efter lång tids frånvaro."
+        ],
+        "general": [
+          "Frank Lampard (Coventry) är tidigare spelare och tränare i Chelsea."
+        ]
+      },
+      "h2h": "Lagen har inte mötts i en tävlingsmatch sedan 2009, då Chelsea vann 2–0 i FA-cupen.",
+      "market": {
+        "odds": [
+          5.5,
+          4.4,
+          1.63
+        ],
+        "implied": [
+          18,
+          22,
+          60
+        ],
+        "streck": [
+          12,
+          20,
+          68
+        ],
+        "note": "Chelsea är överspelade med ungefär åtta procentenheter."
+      },
+      "upset": "Coventry vinner: 12 % av folket mot ca 18 % i oddsen.",
+      "sources": [
+        "Svenska Spel",
+        "The Hard Tackle",
+        "ESPN",
+        "Everysport"
+      ]
+    },
+    {
+      "no": 4,
+      "match": "Genk - Lommel SK",
+      "league": "Pro League",
+      "kickoff": "2026-12-27T16:00:00+01:00",
+      "tip": {
+        "sign": "1",
+        "why": "Limburgsderby inför nästan fullsatta läktare, och Genk är favorit med rätta. Hemma har laget vunnit fem av sju ligamatcher, och mot lag från den nedre halvan har det oftast blivit klara siffror. Lommel har gjort en riktigt fin höst som nykomling, men släpper till mycket chanser och har släppt in färre mål än spelet egentligen antyder.\n\nSamtidigt är Lommel inget lag som viker ner sig. På sju bortamatcher i ligan har det bara blivit en förlust, mot serieledaren Union SG. Tränaren Lee Johnson gör sin sista match före flytten till USA, och det kan ge en extra växel. Genk föll hemma mot OH Leuven i senaste hemmamatchen och kan sakna bästa målskytten Rafiu Durosinmi från start.\n\nEttan är ändå trygg nog för att vara en av de säkrare på kupongen, även om folket är lite väl förtjust. En möjlig spik. Den som är misstänksam kompletterar med krysset, eftersom Lommel har kryssat sig fram på bortaplan."
+      },
+      "summary": "Sexan Genk tar emot nykomlingen Lommel i ett derby. Genk är starkt på hemmaplan men ojämnt borta. Lommel har fler kryss än segrar och är svårslaget på resande fot, men har inte vunnit någon av de fem senaste ligamatcherna. Gästerna byter dessutom tränare efter matchen och har tappat vänsterbacken Shawn Adewoye.",
+      "form": {
+        "home": {
+          "name": "Genk",
+          "position": "6:a",
+          "points": "22",
+          "record": "6V 4O 5F",
+          "last": "VFOVF",
+          "text": "Hemma 5V 1O 1F med 16–6 i mål. Enda hemmaförlusten kom i senaste hemmamatchen, 0–2 mot OH Leuven. Vann 3–2 borta mot Charleroi förra helgen och slog ut Beerschot ur cupen med 4–0 tidigare i december. Skapar chanser för 1,84 mål per match och släpper till för 1,32."
+        },
+        "away": {
+          "name": "Lommel",
+          "position": "12:a",
+          "points": "18",
+          "record": "4V 6O 5F",
+          "last": "OOFFO",
+          "text": "Borta 2V 4O 1F med 10–12 i mål, där fem av de insläppta kom i en och samma match mot Union SG. Har inte vunnit sedan 2–0 mot Gent den 1 november. Senast 3–3 hemma mot La Louvière. Laget släpper till chanser för 1,86 mål per match men har bara släppt in 1,33 i snitt, vilket är svårt att hålla i längden."
+        }
+      },
+      "goals": {
+        "home": {
+          "xg": 1.84,
+          "xgc": 1.32,
+          "scored": 1.8,
+          "conceded": 1.47,
+          "h2h": null,
+          "venue": 2.29
+        },
+        "away": {
+          "xg": 1.19,
+          "xgc": 1.86,
+          "scored": 1.33,
+          "conceded": 1.33,
+          "h2h": null,
+          "venue": 1.43
+        }
+      },
+      "injuries": {
+        "home": [
+          "Rafiu Durosinmi (hamstring) har tränat men är inte helt återställd; start eller bänk avgörs sent",
+          "Kenan Haroun (knä) saknas"
+        ],
+        "away": [
+          "Shawn Adewoye saknas en längre tid",
+          "Sam De Grand och Henry Oware (hamstring) saknas"
+        ]
+      },
+      "news": {
+        "home": [
+          "Aaron Bibout är alternativet i anfallet om Durosinmi inte kan starta.",
+          "Timmy Simons ser framsteg hos Jeppe Erenbjerg, som ännu väntar på sitt första mål för klubben."
+        ],
+        "away": [
+          "Lee Johnson lämnar för New York City FC vid årsskiftet och leder laget för sista gången.",
+          "Don-Angelo Konadu är lagets främsta målskytt med sju mål."
+        ],
+        "general": [
+          "Det är sista omgången före vinteruppehållet i Belgien."
+        ]
+      },
+      "h2h": "Lagen har knappt mötts på senare år. Genk vann cupmötet i september 2018 med 4–0.",
+      "market": {
+        "odds": [
+          1.35,
+          5.75,
+          8.5
+        ],
+        "implied": [
+          72,
+          17,
+          11
+        ],
+        "streck": [
+          83,
+          12,
+          5
+        ],
+        "note": "Genk är överspelat med ungefär elva procentenheter."
+      },
+      "upset": "Lommel tar poäng: 17 % av folket mot ca 28 % i oddsen.",
+      "sources": [
+        "Svenska Spel",
+        "Soccernet NG",
+        "Sportsgambler",
+        "Everysport"
+      ]
+    },
+    {
+      "no": 5,
+      "match": "Gent - Royal Antwerp",
+      "league": "Pro League",
+      "kickoff": "2026-12-27T18:30:00+01:00",
+      "tip": {
+        "sign": "1",
+        "why": "På hemmaplan är Gent ett av ligans bästa lag. Sex segrar och ett kryss på sju ligamatcher, bara fyra insläppta mål och en 4–0-seger mot Anderlecht på meritlistan. Royal Antwerp har samtidigt haft en miserabel höst, bytt tränare och bara vunnit en bortamatch. Att mittfältsnavet Arthur Vermeeren är avstängd gör inte saken lättare för gästerna.\n\nDet som talar emot är Gents trend. En poäng på de tre senaste ligamatcherna, ett tungt schema med Europaspel och flera skadade i backlinjen. Dessutom har Antwerp vunnit de två senaste ligamötena i Gent, båda utan att släppa in mål. Antwerp fick äntligen en seger senast och åker dit utan större press.\n\nHemmastyrkan får väga tyngst och ettan ser bra ut. Folket har varit lite för generöst, så någon rabatt finns inte. Spikbar för den som behöver en, annars är en halvgardering med ett kryss naturligast."
+      },
+      "summary": "Gent är femma men har tappat fart: laget har bara vunnit en av de fem senaste ligamatcherna. Hemma är det däremot obesegrat i ligan. Antwerp ligger på femtonde plats och leds av en interimtränare efter att Marvin Compper fick gå i början av december. Segern mot OH Leuven senast bröt en svit på fem ligamatcher utan vinst.",
+      "form": {
+        "home": {
+          "name": "Gent",
+          "position": "5:a",
+          "points": "29",
+          "record": "9V 2O 4F",
+          "last": "FOFFV",
+          "text": "Hemma 6V 1O 0F med 14–4 i mål. Alla fyra ligaförluster har kommit borta. Senast 2–3 mot Westerlo efter att ha legat under med tre mål. Laget är vidare i Conference League och slog Brann med 2–0 den 17 december. Chansstatistiken är rätt försiktig, 1,43 förväntade mål framåt och 1,13 bakåt."
+        },
+        "away": {
+          "name": "Royal Antwerp",
+          "position": "15:e",
+          "points": "16",
+          "record": "4V 4O 7F",
+          "last": "VOFOO",
+          "text": "Borta 1V 2O 4F med 10–15 i mål. Den enda bortasegern kom i augusti mot jumbon Kortrijk. Slog OH Leuven med 1–0 senast men åkte ur cupen mot samma lag tidigare i december. Släpper till chanser för 1,96 mål per match, vilket hör till de sämsta siffrorna på kupongen."
+        }
+      },
+      "goals": {
+        "home": {
+          "xg": 1.43,
+          "xgc": 1.13,
+          "scored": 1.67,
+          "conceded": 1.0,
+          "h2h": 0.8,
+          "venue": 2.0
+        },
+        "away": {
+          "xg": 1.44,
+          "xgc": 1.96,
+          "scored": 1.53,
+          "conceded": 1.93,
+          "h2h": 1.2,
+          "venue": 1.43
+        }
+      },
+      "injuries": {
+        "home": [
+          "Christian Burgess och Mouhamed Ngom är långtidsskadade",
+          "Siebe Van der Heyden och Hyllarion Goore har börjat träna igen men är osäkra",
+          "Tibe De Vlieger och Michel-Ange Balikwisha: uppgifterna går isär om hur nära en comeback de är",
+          "Mathias Delorge är tveksam"
+        ],
+        "away": [
+          "Arthur Vermeeren är avstängd",
+          "Youssef Hamdaoui är skadad",
+          "Maxime Busi är tills vidare petad ur A-truppen",
+          "Oleksandr Zinchenko är inte spelklar förrän efter uppehållet"
+        ]
+      },
+      "news": {
+        "home": [
+          "Rik De Mil är nöjd med hösten trots många skador och vill inte ta risker med dem som är på väg tillbaka.",
+          "19-årige Josue Vergara gjorde båda målen mot Westerlo och är lagets bästa målskytt."
+        ],
+        "away": [
+          "Jelle Coen leder laget tillfälligt sedan den 6 december.",
+          "Klubben har värvat Oleksandr Zinchenko, som väntas debutera 2027.",
+          "18-årige Luis Narh gjorde segermålet mot OH Leuven i sin chans från start."
+        ],
+        "general": [
+          "Det är sista omgången före vinteruppehållet i Belgien."
+        ]
+      },
+      "h2h": "Bortalaget har vunnit de fem senaste ligamötena. Antwerp vann i Gent med 3–0 i maj 2025 och 2–0 i december 2025, medan Gent har vunnit tre gånger i Antwerpen under 2025.",
+      "market": {
+        "odds": [
+          1.57,
+          4.4,
+          5.8
+        ],
+        "implied": [
+          61,
+          22,
+          17
+        ],
+        "streck": [
+          70,
+          18,
+          12
+        ],
+        "note": "Gent är överspelat med ungefär nio procentenheter."
+      },
+      "upset": "Antwerp vinner: 12 % av folket mot ca 17 % i oddsen.",
+      "sources": [
+        "Svenska Spel",
+        "Voetbalfocus",
+        "Voetbalprimeur",
+        "Bet-Experts",
+        "Everysport"
+      ]
+    },
+    {
+      "no": 6,
+      "match": "Mechelen - Zulte Waregem",
+      "league": "Pro League",
+      "kickoff": "2026-12-27T19:15:00+01:00",
+      "tip": {
+        "sign": "2",
+        "why": "Två lag på väg åt olika håll. Zulte Waregem har lyft rejält sedan Steve Colpaert klev in tillfälligt i november, med åtta poäng på fyra ligamatcher och avancemang i cupen. Omställningsspelet är vasst och Tobias Hedl har redan åtta mål. Mechelen har bara tagit en poäng på de fem senaste och har ligans näst sämsta målskillnad.\n\nMechelen har samtidigt fått en ny tränare i Bernd Hollerbach, som gör sin första hemmamatch sedan han presenterades. Det brukar ge lite extra energi, och krysset mot Beveren senast var ett steg åt rätt håll. Zulte Waregem har dessutom svårt att hålla tätt på bortaplan och har inte slagit Mechelen sedan januari 2023.\n\nFolk och odds är helt överens här, så det finns inget värde att jaga åt något håll. Formen pekar mot en tvåa, men det är en öppen match mellan två lag som släpper in mål. Helgardera om det finns plats, annars X2."
+      },
+      "summary": "Mechelen ligger på sextonde plats och har det tungt framåt, med drygt ett mål per match. Zulte Waregem är nia och obesegrat i fyra raka ligamatcher. Bägge lagen har stått inför tränarfrågor under hösten: Hollerbach är ny i Mechelen, medan Zulte Waregem ska bestämma om interimtränaren Colpaert får fortsätta.",
+      "form": {
+        "home": {
+          "name": "Mechelen",
+          "position": "16:e",
+          "points": "13",
+          "record": "3V 4O 8F",
+          "last": "OFFFF",
+          "text": "Hemma 2V 1O 4F med 9–20 i mål. De två senaste hemmamatcherna slutade 1–5 mot Club Brügge och 0–4 mot Union SG, men det var också mot seriens två bästa lag. Senast 1–1 borta mot Beveren. Åkte ur cupen mot Rochefortoise i början av december. Bara 1,01 förväntade mål per match, lägst av de belgiska lagen på kupongen."
+        },
+        "away": {
+          "name": "Zulte Waregem",
+          "position": "9:a",
+          "points": "19",
+          "record": "5V 4O 6F",
+          "last": "OVVOF",
+          "text": "Borta 2V 3O 3F med 9–15 i mål. Obesegrat i fyra ligamatcher i rad: 2–2 mot Antwerp, 1–0 mot Lommel, 4–2 mot Standard Liège och 3–3 mot Cercle Brügge. Slog dessutom ut Cercle ur cupen med 3–0. Skapar mer än Mechelen och släpper till mindre."
+        }
+      },
+      "goals": {
+        "home": {
+          "xg": 1.01,
+          "xgc": 1.75,
+          "scored": 1.07,
+          "conceded": 2.2,
+          "h2h": 1.2,
+          "venue": 1.29
+        },
+        "away": {
+          "xg": 1.37,
+          "xgc": 1.42,
+          "scored": 1.53,
+          "conceded": 1.8,
+          "h2h": 1.0,
+          "venue": 1.13
+        }
+      },
+      "injuries": {
+        "home": [
+          "Adeshina Ayodele (korsband), Leo Hjelde (knä), Kobe Corbanie (hamstring), Massimo Decoene (ljumske) och Bouke Boersma saknas",
+          "Myron van Brederode är tillbaka i truppen"
+        ],
+        "away": [
+          "Inga kända nya avbräck"
+        ]
+      },
+      "news": {
+        "home": [
+          "Bernd Hollerbach har inte bestämt om laget ska spela med fyra eller fem backar och låter spelarna vara med och påverka.",
+          "Van Brederode är lagets bästa målskytt med fem mål.",
+          "Benito Ramans kontrakt är brutet."
+        ],
+        "away": [
+          "Steve Colpaert får besked före nyår om han blir ordinarie huvudtränare. Det här kan alltså vara hans sista match i rollen.",
+          "Tobias Hedl leder den interna skytteligan med åtta mål."
+        ],
+        "general": [
+          "Det är sista omgången före vinteruppehållet i Belgien."
+        ]
+      },
+      "h2h": "Mechelen vann med 2–1 hemma i februari och mötet dessförinnan slutade 1–1. Zulte Waregems senaste seger i mötena kom i januari 2023.",
+      "market": {
+        "odds": [
+          3,
+          3.65,
+          2.38
+        ],
+        "implied": [
+          32,
+          27,
+          41
+        ],
+        "streck": [
+          32,
+          27,
+          41
+        ],
+        "note": "Streck och odds ligger i princip lika. Inget tecken är tydligt under- eller överspelat."
+      },
+      "sources": [
+        "Svenska Spel",
+        "Bet-Experts",
+        "Voetbalkrant",
+        "Everysport"
+      ]
+    },
+    {
+      "no": 7,
+      "match": "Santa Clara - Estrela Amadora",
+      "league": "Primeira Liga",
+      "kickoff": "2026-12-27T16:30:00+01:00",
+      "tip": {
+        "sign": "1",
+        "why": "Santa Clara är höstens stora överraskning i Portugal. Fjärde plats, bara 13 insläppta mål på 15 matcher och ett försvar som få lag tagit sig igenom utan besvär. Nu väntar Estrela da Amadora, som ligger strax ovanför kvalplatserna och bara har en bortaseger i bagaget. På pappret är det en match som hemmalaget ska vinna.\n\nMen titta på siffrorna innan spiken slås i. Santa Clara har bara vunnit två av åtta hemmamatcher i ligan, de flesta poängen är tagna på resande fot. Skillnaden i skapade chanser mellan lagen är liten, och Estrela har stått upp bra mot tuffa motståndare med uddamålsförluster mot både Porto och Benfica. Lagens möten har dessutom varit målfattiga.\n\nEttan är rätt grundtecken, men folkets procent är långt över vad oddsen motiverar. Här finns en av kupongens tydligare fallgropar. Halvgardera med ett kryss."
+      },
+      "summary": "Överraskningslaget Santa Clara, fyra i ligan, tar emot fjortondeplacerade Estrela da Amadora på Azorerna. Hemmalaget är svårslaget men har kryssat i hälften av sina hemmamatcher. Estrela har det kämpigt poängmässigt trots ett spel som sett bättre ut än tabellen visar. Chansstatistiken är jämnare än de elva poängen som skiljer lagen åt.",
+      "form": {
+        "home": {
+          "name": "Santa Clara",
+          "position": "4:a",
+          "points": "26",
+          "record": "7V 5O 3F",
+          "last": "OFOVF",
+          "text": "Hemma 2V 4O 2F med 12–9 i mål. Inte vunnit någon av de tre senaste, men där finns ett 2–2 mot serieledaren Porto. Förlorade 0–2 mot jumbon Estoril i senaste bortamatchen. Borta har laget fem segrar, vilket är ovanligt starkt. Försvaret har burit säsongen med mindre än ett insläppt mål i snitt."
+        },
+        "away": {
+          "name": "Estrela da Amadora",
+          "position": "14:e",
+          "points": "15",
+          "record": "3V 6O 6F",
+          "last": "OFVOF",
+          "text": "Borta 1V 3O 3F med 12–14 i mål. Bortamatcherna brukar ge mål åt båda håll, till exempel 3–3 mot Rio Ave och 2–3 mot Porto. Senast 1–1 hemma mot Marítimo. Gör ungefär ett och ett halvt mål per match men släpper in fler än chanserna borde ge."
+        }
+      },
+      "goals": {
+        "home": {
+          "xg": 1.34,
+          "xgc": 1.12,
+          "scored": 1.4,
+          "conceded": 0.87,
+          "h2h": 0.25,
+          "venue": 1.5
+        },
+        "away": {
+          "xg": 1.21,
+          "xgc": 1.28,
+          "scored": 1.47,
+          "conceded": 1.8,
+          "h2h": 0.25,
+          "venue": 1.71
+        }
+      },
+      "injuries": {
+        "home": [
+          "Lucas Soares är skadad",
+          "Gonçalo Paciência klev av skadad senast och väntas saknas"
+        ],
+        "away": [
+          "Eddy Doué är avstängd",
+          "Max Scholze och Jeremy Arévalo är skadade",
+          "Jefferson Encada och Abraham Marcus: uppgifterna går isär, troligen borta"
+        ]
+      },
+      "news": {
+        "home": [
+          "Petit är nöjd med hösten men påpekar att poängen blir svårare att ta ju längre säsongen går."
+        ],
+        "away": [
+          "Pepa ser möjligheter eftersom Santa Clara har tagit fler poäng borta än hemma.",
+          "Mittbacken Luan Patrick väntas få fortsätta som högerback när de ordinarie alternativen är skadade."
+        ],
+        "general": []
+      },
+      "h2h": "Fyra ligamöten sedan hösten 2024 har gett två mållösa kryss och en 1–0-seger var. Estrela vann det senaste, i februari.",
+      "market": {
+        "odds": [
+          1.9,
+          3.45,
+          4
+        ],
+        "implied": [
+          49,
+          27,
+          23
+        ],
+        "streck": [
+          61,
+          27,
+          12
+        ],
+        "note": "Santa Clara är kraftigt överspelat, ungefär tolv procentenheter över oddsen."
+      },
+      "upset": "Estrela da Amadora vinner: 12 % av folket mot ca 23 % i oddsen.",
+      "sources": [
+        "Svenska Spel",
+        "Sports Mole",
+        "SAPO",
+        "Everysport"
+      ]
+    },
+    {
+      "no": 8,
+      "match": "Catanzaro - Empoli",
+      "league": "Serie B",
+      "kickoff": "2026-12-27T15:00:00+01:00",
+      "tip": {
+        "sign": "1",
+        "why": "Bottenstrid i Kalabrien, men hemma är Catanzaro ett helt annat lag än borta. Fem raka hemmamatcher utan förlust, med segrar mot Palermo, Avellino och Entella, säger en del om nivån på Ceravolo. Där väntar Empoli, som visserligen vann senast men dessförinnan gick fjorton matcher utan seger. På bortaplan har gästerna bara en trepoängare hittills.\n\nEmpolis seger mot Sampdoria var ändå viktig för självförtroendet, och tränaren Lorenzo Tonelli har fått laget att kämpa. Chansstatistiken skiljer inte mycket mellan lagen, och Catanzaro saknar avstängde Franky Tchaouna på mittfältet. Catanzaro släpper också in mål i nästan varje match, så gästerna lär få sina lägen.\n\nHemmaformen avgör till ettans fördel, och folk och odds är någorlunda överens. Det räcker inte riktigt för en spik i en så jämn division. Halvgardera med ett kryss."
+      },
+      "summary": "Femtonde laget möter nittonde. Catanzaro har fått fart på hemmaspelet och har bara förlorat en av de fem senaste matcherna. Empoli bröt en svit på fjorton raka utan seger genom att slå Sampdoria med 2–0, men har fortfarande bland de sämsta försvarssiffrorna i serien. En hemmaseger skulle ge Catanzaro rejäl luft nedåt.",
+      "form": {
+        "home": {
+          "name": "Catanzaro",
+          "position": "15:e",
+          "points": "20",
+          "record": "5V 5O 8F",
+          "last": "OFVOV",
+          "text": "Hemma 4V 2O 2F med 13–14 i mål, där sex av de insläppta kom i en enda match mot Ascoli i oktober. Sedan dess obesegrat på hemmaplan. Senast 1–1 mot Arezzo. Skapar chanser för 1,23 mål per match och släpper till för 1,62."
+        },
+        "away": {
+          "name": "Empoli",
+          "position": "19:e",
+          "points": "14",
+          "record": "3V 5O 10F",
+          "last": "VFFOO",
+          "text": "Borta 1V 3O 5F med 11–20 i mål. Den enda bortasegern kom i början av september mot Carrarese. Senaste bortamatchen slutade 3–4 mot Avellino. Laget har släppt in 34 mål på 18 matcher och har haft för vana att tappa i slutet av matcherna."
+        }
+      },
+      "goals": {
+        "home": {
+          "xg": 1.23,
+          "xgc": 1.62,
+          "scored": 1.33,
+          "conceded": 1.67,
+          "h2h": 1.2,
+          "venue": 1.63
+        },
+        "away": {
+          "xg": 1.08,
+          "xgc": 1.72,
+          "scored": 1.11,
+          "conceded": 1.89,
+          "h2h": 2.4,
+          "venue": 1.22
+        }
+      },
+      "injuries": {
+        "home": [
+          "Franky Tchaouna är avstängd",
+          "Solomon Loubao och Niccolò Postiglione är skadade",
+          "Simone Pafundi är tveksam"
+        ],
+        "away": [
+          "Cristian Cauz, Luca Magnino, Filippo Bandinelli och Joseph Ceesay är skadade"
+        ]
+      },
+      "news": {
+        "home": [
+          "Michele Mignani tycker att laget utvecklas och vill att det tar initiativet från start.",
+          "Pietro Iemmello väntas leda anfallet."
+        ],
+        "away": [
+          "Lorenzo Tonelli vill se samma hunger som mot Sampdoria och varnar för de sista tjugo minuterna, där laget tappat flera resultat."
+        ],
+        "general": [
+          "Det är sista omgången före vinteruppehållet i Serie B."
+        ]
+      },
+      "h2h": "Lagen vann varsin hemmamatch förra säsongen: Empoli med 1–0 i november 2025 och Catanzaro med 3–2 i mars.",
+      "market": {
+        "odds": [
+          1.83,
+          3.7,
+          3.95
+        ],
+        "implied": [
+          51,
+          25,
+          24
+        ],
+        "streck": [
+          58,
+          24,
+          18
+        ],
+        "note": "Catanzaro är något överspelat."
+      },
+      "upset": "Empoli vinner: 18 % av folket mot ca 24 % i oddsen.",
+      "sources": [
+        "Svenska Spel",
+        "PianetaSerieB",
+        "TuttoB",
+        "Calcio Catanzaro",
+        "PianetaEmpoli",
+        "Everysport"
+      ]
+    },
+    {
+      "no": 9,
+      "match": "Cesena - Pisa",
+      "league": "Serie B",
+      "kickoff": "2026-12-27T17:15:00+01:00",
+      "tip": {
+        "sign": "2",
+        "why": "Det här är en match mellan två lag som helst vill att året tar slut. Cesena har förlorat fyra raka och fick en rejäl uppläxning av sin egen tränare efter insatsen mot Padova. Pisa har gjort det bättre spelmässigt än poängmässigt: laget skapar mest av alla italienska lag på kupongen men har inte fått utdelning.\n\nDärför är tvåan logisk, men långt ifrån säker. Pisa föll med 1–4 mot Benevento senast, tappade målvakten Simone Scuffet och leds av Miguel Veloso, som troligen gör sin sista match på bänken. Cesena har trots allt bara förlorat två av nio hemmamatcher i ligan och måste visa en reaktion inför egen publik.\n\nPisa har mest kvalitet och hemmalagets självförtroende är i botten, så tvåan får det. Men osäkerheten är stor och kryss har varit vanligt för båda lagen. Helgardera om möjligt, annars X2."
+      },
+      "summary": "Två formsvaga lag med bara två poäng emellan. Cesena är trettonde lag efter fyra raka förluster, Pisa nia efter en vinst på de fem senaste. Pisa har klart bättre underliggande siffror och hade normalt legat i toppstriden på sina chanser. Tränarfrågan i Pisa är dock öppen och målvakten är utbytt.",
+      "form": {
+        "home": {
+          "name": "Cesena",
+          "position": "13:e",
+          "points": "22",
+          "record": "5V 7O 6F",
+          "last": "FFFFO",
+          "text": "Hemma 3V 4O 2F med 13–10 i mål. De två hemmaförlusterna har kommit i de två senaste hemmamatcherna, mot Carrarese (0–2) och Palermo (0–1). Bara ett gjort mål på de fyra senaste matcherna. Dessförinnan var laget stabilt, med 5–1 mot Ascoli som höjdpunkt i november."
+        },
+        "away": {
+          "name": "Pisa",
+          "position": "9:a",
+          "points": "24",
+          "record": "6V 6O 6F",
+          "last": "FOFVF",
+          "text": "Borta 3V 2O 4F med 11–12 i mål, men de tre senaste bortamatcherna mot Arezzo, Carrarese och Benevento har alla förlorats. Skapar chanser för 1,7 mål per match och släpper till för 1,19, en av seriens bästa balanser. Resultaten har inte följt med."
+        }
+      },
+      "goals": {
+        "home": {
+          "xg": 1.32,
+          "xgc": 1.43,
+          "scored": 1.17,
+          "conceded": 1.28,
+          "h2h": 0.75,
+          "venue": 1.44
+        },
+        "away": {
+          "xg": 1.7,
+          "xgc": 1.19,
+          "scored": 1.44,
+          "conceded": 1.44,
+          "h2h": 1.0,
+          "venue": 1.22
+        }
+      },
+      "injuries": {
+        "home": [
+          "Jonathan Klinsmann och Massimiliano Mangraviti saknas",
+          "Matteo Piacentini väntas saknas",
+          "Gianluca Frabotta och Dimitri Bisoli ser ut att vara tillbaka"
+        ],
+        "away": [
+          "Målvakten Simone Scuffet (ljumske) saknas, Alessandro Confente tar över",
+          "Mateus Lusuardi och Louis Buffon är skadade",
+          "Matteo Tramoni är tveksam"
+        ]
+      },
+      "news": {
+        "home": [
+          "Alessandro Diamanti var starkt kritisk till första halvlek mot Padova och vill se en reaktion.",
+          "Cristian Shpendi väntas starta centralt i anfallet."
+        ],
+        "away": [
+          "Miguel Veloso tog över efter Paolo Bianco i början av december och har tagit en poäng på två matcher. Klubben letar efter en ny tränare till våren.",
+          "Confente startade de elva första ligamatcherna, så målvaktsbytet är inget stort äventyr."
+        ],
+        "general": [
+          "Det är sista omgången före vinteruppehållet i Serie B."
+        ]
+      },
+      "h2h": "Säsongen 2024/25 vann Pisa hemma med 3–1 och returen i Cesena slutade 1–1. Cupmötet i augusti 2025 gick till Pisa på straffar efter 0–0.",
+      "market": {
+        "odds": [
+          3.2,
+          3.35,
+          2.16
+        ],
+        "implied": [
+          29,
+          28,
+          43
+        ],
+        "streck": [
+          24,
+          33,
+          43
+        ],
+        "note": "Tvåan är rätt värderad. Krysset är något överspelat och ettan något underspelad."
+      },
+      "upset": "Cesena vinner: 24 % av folket mot ca 29 % i oddsen.",
+      "sources": [
+        "Svenska Spel",
+        "Pisanews",
+        "La Nazione",
+        "PianetaSerieB",
+        "TuttoB",
+        "Everysport"
+      ]
+    },
+    {
+      "no": 10,
+      "match": "Cremonese - Ascoli",
+      "league": "Serie B",
+      "kickoff": "2026-12-27T15:00:00+01:00",
+      "tip": {
+        "sign": "1",
+        "why": "Cremonese har en trupp som egentligen hör hemma högre upp, men laget har fastnat i kryssträsket med fyra raka oavgjorda. Kapaciteten finns, det visade inte minst cupsegern borta mot Como i början av december. Nu kommer dessutom Federico Bonazzoli, Michele Collocolo och målvakten Andrea Fulignati tillbaka, och det kan vara precis vad som behövs.\n\nAscoli är å andra sidan nykomlingen som vägrar vika sig. Sjätte plats, bara tre förluster på hela hösten och ett anfall som gör fler mål än Cremoneses. Chansstatistiken antyder visserligen att laget har haft lite flyt, och försvarsgeneralen Nicholas Rizzo är avstängd. Men hemma har Cremonese bara vunnit två av åtta matcher.\n\nOddsen håller Cremonese som favorit och ettan är rimlig, men den här matchen luktar kryss lång väg. Ascoli är dessutom det mest underspelade tecknet. Halvgardera med ett kryss, och helgardera om det finns utrymme."
+      },
+      "summary": "Cremonese åkte ur Serie A i våras och ligger på tolfte plats, medan nykomlingen Ascoli är sexa. Hemmalaget har spelat fyra raka kryss, och hemmaplanen har inte varit någon styrka. Ascoli har kryssat i hälften av sina matcher. Det talar för en jämn match, även om hemmalaget har den mest meriterade truppen.",
+      "form": {
+        "home": {
+          "name": "Cremonese",
+          "position": "12:a",
+          "points": "22",
+          "record": "5V 7O 6F",
+          "last": "OOOOV",
+          "text": "Hemma 2V 3O 3F med 8–9 i mål. Obesegrat i fem raka ligamatcher men fyra av dem har slutat oavgjort, senast 2–2 borta mot Verona. Vann även 2–0 borta mot Como i cupen den 2 december. På hemmaplan har anfallet hackat, med ett mål i snitt."
+        },
+        "away": {
+          "name": "Ascoli",
+          "position": "6:a",
+          "points": "27",
+          "record": "6V 9O 3F",
+          "last": "FOOOV",
+          "text": "Borta 2V 4O 2F med 12–11 i mål, varav sex kom i segern mot Catanzaro. Tre kryss och en förlust på de fyra senaste, med 0–2 hemma mot Modena senast. Laget släpper till chanser för 1,62 mål per match men har bara släppt in 1,22, så försvarssiffrorna är bättre än spelet."
+        }
+      },
+      "goals": {
+        "home": {
+          "xg": 1.23,
+          "xgc": 1.45,
+          "scored": 1.28,
+          "conceded": 1.22,
+          "h2h": 1.2,
+          "venue": 1.0
+        },
+        "away": {
+          "xg": 1.61,
+          "xgc": 1.62,
+          "scored": 1.56,
+          "conceded": 1.22,
+          "h2h": 0.8,
+          "venue": 1.5
+        }
+      },
+      "injuries": {
+        "home": [
+          "Fabio Gerli (lår), Alessandro Vogliacco, Salvatore Elia, Alberto Grassi, Tommaso Barbieri och Milan Djuric saknas",
+          "Bonazzoli, Collocolo och Fulignati är tillbaka"
+        ],
+        "away": [
+          "Nicholas Rizzo är avstängd",
+          "Gabriele Gori (vad) och Manuel Alagna är skadade"
+        ]
+      },
+      "news": {
+        "home": [
+          "Fabio Pecchia väljer mellan David Stückler och Bonazzoli längst fram, eller båda två.",
+          "Simone Pontisso känner sig allt bättre efter sin långa frånvaro med en fotledsskada."
+        ],
+        "away": [
+          "Francesco Tomei sammanfattar 2026 som ett underbart år, med uppflyttning och en plats på övre halvan.",
+          "Matteo Brunori är lagets bästa målskytt."
+        ],
+        "general": [
+          "Det är sista omgången före vinteruppehållet i Serie B."
+        ]
+      },
+      "h2h": "Tre av de fem senaste mötena har slutat oavgjort. Det senaste, i februari 2024, blev 0–0.",
+      "market": {
+        "odds": [
+          1.92,
+          3.7,
+          3.6
+        ],
+        "implied": [
+          49,
+          25,
+          26
+        ],
+        "streck": [
+          52,
+          32,
+          16
+        ],
+        "note": "Ettan är rimligt spelad. Krysset är överspelat och tvåan underspelad med ungefär tio procentenheter."
+      },
+      "upset": "Ascoli vinner: 16 % av folket mot ca 26 % i oddsen.",
+      "sources": [
+        "Svenska Spel",
+        "Cuore Grigiorosso",
+        "PianetaSerieB",
+        "TuttoB",
+        "Pazzi di Fanta",
+        "Everysport"
+      ]
+    },
+    {
+      "no": 11,
+      "match": "Sampdoria - Verona",
+      "league": "Serie B",
+      "kickoff": "2026-12-27T19:30:00+01:00",
+      "tip": {
+        "sign": "2",
+        "why": "Folket och oddsen är oense, och det gör matchen till en av kupongens mest intressanta. Folket lutar åt Sampdoria, oddsen åt Verona. Sampdorias hemmafacit är värt respekt med fem segrar på åtta matcher, och Luigi Ferraris är en svår plats att åka till. Men Stefan Gartenmann är avstängd och trebackslinjen måste överges.\n\nVerona skapar mer och har Daniel Mosquera, som med tolv mål är med och slåss om skytteligan. Problemet är att laget sällan stänger matcher. Bara en bortaseger, en sent tappad ledning så sent som i förra matchen och en skadelista som är lång som en julönskelista med åtta man borta. Det gör favoritskapet skört.\n\nTvåan får det på chanserna och för att Sampdoria föll platt mot Empoli senast, men marginalen är minimal. Verona är dessutom underspelat, så här finns värde för den som vågar. Helgardera om möjligt, annars 12 eftersom Sampdoria knappt spelar oavgjort."
+      },
+      "summary": "Två klassiska klubbar mitt i tabellen med en poäng emellan. Sampdoria är starkt hemma och svagt borta, och har noll kryss på hemmaplan. Verona har fler kryss än segrar och bara en vinst på bortaplan. Bägge lagen har många frånvarande, men Verona har de vassare underliggande siffrorna framåt.",
+      "form": {
+        "home": {
+          "name": "Sampdoria",
+          "position": "10:a",
+          "points": "23",
+          "record": "7V 2O 9F",
+          "last": "FVVFF",
+          "text": "Hemma 5V 0O 3F med 13–9 i mål, bland annat 1–0 mot topplaget Modena i december. Förlorade 0–2 mot nästjumbon Empoli senast. Släpper till få chanser, 1,07 förväntade mål emot, men har ändå släppt in 27 mål på 18 matcher."
+        },
+        "away": {
+          "name": "Verona",
+          "position": "11:a",
+          "points": "22",
+          "record": "5V 7O 6F",
+          "last": "OFVOO",
+          "text": "Borta 1V 3O 4F med 8–12 i mål. Bortasegern kom mot Juve Stabia i slutet av oktober. Senast 2–2 hemma mot Cremonese efter att ha släppt in kvitteringen i slutet. Skapar chanser för 1,68 mål per match, bland de bättre siffrorna i serien."
+        }
+      },
+      "goals": {
+        "home": {
+          "xg": 1.36,
+          "xgc": 1.07,
+          "scored": 1.11,
+          "conceded": 1.5,
+          "h2h": 1.8,
+          "venue": 1.63
+        },
+        "away": {
+          "xg": 1.68,
+          "xgc": 1.22,
+          "scored": 1.5,
+          "conceded": 1.33,
+          "h2h": 1.0,
+          "venue": 1.0
+        }
+      },
+      "injuries": {
+        "home": [
+          "Stefan Gartenmann är avstängd",
+          "Nikola Sekulov, Mattia Viti, Danel Sinani, Manuel Cicconi, Karim Diop och Alessandro Di Pardo är skadade",
+          "Salvatore Esposito, Insigne och Yari Verschaeren är tillbaka men väntas börja på bänken"
+        ],
+        "away": [
+          "Tomáš Suslov, Antoine Bernède, Andrea Le Borgne, Domagoj Bradarić, Mattia Compagnon, Seid Korać, Leorat Bega och Fallou Cham saknas"
+        ]
+      },
+      "news": {
+        "home": [
+          "Luca D'Angelo bekräftar att det blir fyrbackslinje när Gartenmann är borta.",
+          "Bjørn Meijer får förtroendet på vänsterkanten efter sin långa skadefrånvaro."
+        ],
+        "away": [
+          "Daniel Mosquera har gjort tolv mål och efterlyser ett starkare Verona i jakten på playoff.",
+          "Svensken Amin Sarr är tillbaka i truppen men väntas inte starta.",
+          "Suslov skadade sig igen efter bara 35 minuter i sin comeback."
+        ],
+        "general": [
+          "Det är sista omgången före vinteruppehållet i Serie B."
+        ]
+      },
+      "h2h": "Lagen har inte mötts sedan våren 2023, då Sampdoria vann med 3–1 hemma i Serie A. Verona vann hemma tidigare samma säsong med 2–1.",
+      "market": {
+        "odds": [
+          2.88,
+          3.15,
+          2.45
+        ],
+        "implied": [
+          32,
+          30,
+          38
+        ],
+        "streck": [
+          46,
+          26,
+          28
+        ],
+        "note": "Folket håller på Sampdoria, oddsen på Verona. Tvåan är underspelad med ungefär tio procentenheter."
+      },
+      "upset": "Verona vinner: 28 % av folket mot ca 38 % i oddsen, trots att det är oddsfavorit.",
+      "sources": [
+        "Svenska Spel",
+        "PianetaSerieB",
+        "Primocanale",
+        "GenovaToday",
+        "VeronaSera",
+        "TuttoB",
+        "Everysport"
+      ]
+    },
+    {
+      "no": 12,
+      "match": "SS Arezzo - Vicenza",
+      "league": "Serie B",
+      "kickoff": "2026-12-27T15:00:00+01:00",
+      "tip": {
+        "sign": "1",
+        "why": "Arezzo har hittat rätt i december med sju poäng på tre matcher och får nu besök av seriens jumbo. Vicenza har inte vunnit på tio omgångar, släpper in två mål i snitt och kommer till spel med ett decimerat manskap. Sju spelare är borta och Davide Dionigi har fått fylla på med juniorer. Tränarens jobb sägs dessutom hänga löst.\n\nAllt det talar för ettan, men glöm inte vem favoriten är. Arezzo är själv nykomling, har den svagaste chansproduktionen av hemmalagen i Serie B på kupongen och har bara vunnit två av åtta hemmamatcher. Det är ett lag som vinner med ett mål när det vinner, och då behövs inte mycket för att det ska bli kryss.\n\nEttan är rätt väg att gå, men folket har dragit iväg klart längre än oddsen. En del av det beror nog på Vicenzas skadelista, men så stor är skillnaden knappast. Halvgardera med ett kryss."
+      },
+      "summary": "Nykomlingen Arezzo på fjortonde plats möter jumbon Vicenza. Hemmalaget är formstarkt och har alla spelare tillbaka i träning. Vicenza har bara tagit tre poäng på de tio senaste matcherna och åker dit med stora luckor i truppen. Arezzo är ändå inget målstarkt lag, och de flesta matcherna avgörs på små marginaler.",
+      "form": {
+        "home": {
+          "name": "Arezzo",
+          "position": "14:e",
+          "points": "22",
+          "record": "6V 4O 8F",
+          "last": "OVVFV",
+          "text": "Hemma 2V 3O 3F med 7–12 i mål. Obesegrat i de fyra senaste hemmamatcherna, med segrar mot både Pisa och Cesena. Senast 1–1 borta mot Catanzaro. Har gjort 15 mål på 18 matcher och gör sällan mer än ett eller två. Fyra av sex segrar har kommit på bortaplan."
+        },
+        "away": {
+          "name": "Vicenza",
+          "position": "20:e",
+          "points": "12",
+          "record": "2V 6O 10F",
+          "last": "FFFOO",
+          "text": "Borta 1V 4O 4F med 12–17 i mål. Den enda bortasegern kom mot Empoli i oktober. Tre raka förluster mot Mantova, Sampdoria och Südtirol. Bortasiffrorna är ändå bättre än hemmasiffrorna, och fyra bortakryss visar att laget kan bita sig fast."
+        }
+      },
+      "goals": {
+        "home": {
+          "xg": 1.03,
+          "xgc": 1.6,
+          "scored": 0.83,
+          "conceded": 1.61,
+          "h2h": 1.33,
+          "venue": 0.88
+        },
+        "away": {
+          "xg": 1.06,
+          "xgc": 1.88,
+          "scored": 1.11,
+          "conceded": 2.0,
+          "h2h": 2.33,
+          "venue": 1.33
+        }
+      },
+      "injuries": {
+        "home": [
+          "Inga kända skador; Fabio Caserta uppger att alla är tillbaka i träning"
+        ],
+        "away": [
+          "Mattia Valoti är avstängd",
+          "Filippo Alessio, Armand Rada, Claudio Morra, Silvio Merkaj, Giulio Pellizzari och Giuseppe Cuomo är skadade",
+          "Sandon är tillbaka efter avstängning och Frank Tsadjout är åter i truppen"
+        ]
+      },
+      "news": {
+        "home": [
+          "Caserta varnar för att underskatta jumbon och räknar med en tuff match."
+        ],
+        "away": [
+          "Davide Dionigi har kallat upp fyra juniorer för att fylla truppen.",
+          "Dionigis framtid som tränare är ifrågasatt i italienska medier, men själv säger han sig vara lugn."
+        ],
+        "general": [
+          "Det är sista omgången före vinteruppehållet i Serie B."
+        ]
+      },
+      "h2h": "Lagen möttes i Serie C i maj, då Vicenza vann borta med 5–2. Dessförinnan har de inte mötts sedan säsongen 2014/15.",
+      "market": {
+        "odds": [
+          2.14,
+          3.25,
+          3.35
+        ],
+        "implied": [
+          44,
+          29,
+          28
+        ],
+        "streck": [
+          59,
+          24,
+          17
+        ],
+        "note": "Arezzo är kraftigt överspelat, ungefär femton procentenheter över oddsen."
+      },
+      "upset": "Vicenza vinner: 17 % av folket mot ca 28 % i oddsen.",
+      "sources": [
+        "Svenska Spel",
+        "Trivenetogoal",
+        "PianetaSerieB",
+        "TuttoB",
+        "Everysport"
+      ]
+    },
+    {
+      "no": 13,
+      "match": "Südtirol  - Carrarese",
+      "league": "Serie B",
+      "kickoff": "2026-12-27T15:00:00+01:00",
+      "tip": {
+        "sign": "2",
+        "why": "Svårare än så här blir det knappt. Femman mot sjuan, en poäng emellan och två lag i sitt livs form. Südtirol har vunnit tre raka utan att släppa in ett mål och förlorar nästan aldrig hemma. Carrarese är obesegrat i sju omgångar och har fem segrar på vägen dit. Oddsen kan knappt skilja tecknen åt.\n\nGår man på spelet lutar det svagt åt gästerna. Carrarese skapar lite mer och släpper till mindre, medan Südtirol har fått ut fler poäng än chanserna egentligen motiverat. Davide Possanzini medger själv att laget har haft lite medvind på slutet. Samtidigt är Südtirol tryggt på Druso med fem insläppta mål på nio matcher, och lagens tre senaste möten har alla slutat oavgjort.\n\nFolket har fastnat för krysset och glömt bort tvåan, som oddsmässigt är det mest sannolika tecknet. Därför blir det en tvåa, men utan någon större övertygelse. Helgardera om möjligt, annars X2."
+      },
+      "summary": "Ett lågmält toppmöte i Serie B mellan två av de mest formstarka lagen i serien. Südtirol är femma och har släppt in få mål hemma. Carrarese är sjua och har inte förlorat sedan början av november. Matcherna brukar vara målfattiga för båda lagen, och historiken mellan dem är full av kryss.",
+      "form": {
+        "home": {
+          "name": "Südtirol",
+          "position": "5:a",
+          "points": "28",
+          "record": "7V 7O 4F",
+          "last": "VVVOF",
+          "text": "Hemma 4V 4O 1F med 8–5 i mål. Tre raka segrar utan insläppt mål, mot Empoli, Verona och Vicenza. Enda hemmaförlusten kom mot Mantova i november. Laget har tagit klart fler poäng än chanserna motiverar, med 1,26 förväntade mål framåt och 1,5 bakåt."
+        },
+        "away": {
+          "name": "Carrarese",
+          "position": "7:a",
+          "points": "27",
+          "record": "8V 3O 7F",
+          "last": "OOVVV",
+          "text": "Borta 3V 2O 3F med 9–9 i mål. Sju raka matcher utan förlust, varav fem segrar. De två senaste har slutat oavgjort, 2–2 borta mot Cremonese och 1–1 hemma mot Avellino. Bara ett insläppt mål per match över säsongen, och en sund balans i chansstatistiken."
+        }
+      },
+      "goals": {
+        "home": {
+          "xg": 1.26,
+          "xgc": 1.5,
+          "scored": 1.11,
+          "conceded": 1.06,
+          "h2h": 0.8,
+          "venue": 0.89
+        },
+        "away": {
+          "xg": 1.4,
+          "xgc": 1.2,
+          "scored": 1.17,
+          "conceded": 1.0,
+          "h2h": 1.0,
+          "venue": 1.13
+        }
+      },
+      "injuries": {
+        "home": [
+          "Reservmålvakten Alessio Cragno är avstängd",
+          "Hamza El Kaouakibi, Marco Varnier och Kevin Zeroli är skadade",
+          "Alvin Okoro är tillbaka i truppen"
+        ],
+        "away": [
+          "Nicholas Bonfanti är tveksam",
+          "Rouhi har en känning men väntas kunna spela"
+        ]
+      },
+      "news": {
+        "home": [
+          "Davide Possanzini väntas behålla samma startelva som slog Vicenza, med Mixtur längst fram.",
+          "Tränaren tycker att laget har haft mer tur på sistone och vill undvika att dras med för mycket i medgången."
+        ],
+        "away": [
+          "Guido Pagliuca ser ut att ha hittat sin elva, med Rubino och Abiuso som anfallspar."
+        ],
+        "general": [
+          "Det är sista omgången före vinteruppehållet i Serie B."
+        ]
+      },
+      "h2h": "De tre senaste mötena har alla slutat oavgjort: 2–2, 1–1 och 0–0. Carrareses senaste seger kom hemma i augusti 2024 med 2–0.",
+      "market": {
+        "odds": [
+          2.8,
+          2.95,
+          2.65
+        ],
+        "implied": [
+          33,
+          32,
+          35
+        ],
+        "streck": [
+          38,
+          39,
+          23
+        ],
+        "note": "Krysset och ettan är överspelade. Tvåan är underspelad med ungefär tolv procentenheter."
+      },
+      "upset": "Carrarese vinner: 23 % av folket mot ca 35 % i oddsen.",
+      "sources": [
+        "Svenska Spel",
+        "PianetaSerieB",
+        "Bottadiculo",
+        "TuttoB",
+        "Everysport"
+      ]
+    }
+  ]
+}
